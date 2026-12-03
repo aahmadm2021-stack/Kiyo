@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:layout_marginTop="22dp" android:layoutDirection="0" style="@style/AccountKit.Container">
+  <com.facebook.accountkit.ui.AccountKitSpinner android:textAppearance="?attr/0x01010040" android:id="@id/com_accountkit_country_code" android:background="@res/0x00000000" android:layout_width="-2" android:layout_height="-2">
+  </com.facebook.accountkit.ui.AccountKitSpinner>
+  <Space android:layout_width="@dimen/com_accountkit_input_spacing" android:layout_height="0dp">
+  </Space>
+  <EditText android:id="@id/com_accountkit_phone_number" android:layout_width="0dp" android:layout_height="-2" android:maxLines="1" android:ems="10" android:maxLength="21" android:layout_weight="1" android:imeOptions="0x5" style="@style/AccountKit.InputText">
+  </EditText>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

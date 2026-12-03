@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/layout_container" android:padding="@dimen/dp_4" android:layout_width="@dimen/dp_200" android:layout_height="-2">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/avatar" android:layout_width="@dimen/dp_45" android:layout_height="@dimen/dp_45" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <LinearLayout android:layout_gravity="0x10" android:orientation="1" android:layout_width="-2" android:layout_height="-2">
+    <androidx.appcompat.widget.AppCompatTextView android:textStyle="0x1" android:textColor="@color/text_color_primary" android:id="@id/tip_text" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_8" android:layout_marginRight="@dimen/dp_8" android:text="@string/im_you_attention_ta" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_8">
+    </androidx.appcompat.widget.AppCompatTextView>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_12" android:textColor="#ffa3a3a3" android:id="@id/nick" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_8" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_8" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_8">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </LinearLayout>
+</LinearLayout>

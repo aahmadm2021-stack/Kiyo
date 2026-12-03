@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="@dimen/dp_78">
+  <com.juxiao.androidx.widget.DrawableTextView android:textColor="@color/color_fffa5e70" android:gravity="0x1" android:id="@id/tv_win_bg" android:visibility="2" android:layout_width="@dimen/dp_37" android:layout_height="@dimen/dp_17" android:layout_marginEnd="@dimen/dp_16" app:drawableType="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:leftBottomRadius="@dimen/dp_4" app:rightBottomRadius="@dimen/dp_4" app:solidColor="@color/color_1afa5e70">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <TextView android:textColor="@color/color_fffa5e70" android:gravity="0x11" android:id="@id/tv_win" android:visibility="2" android:layout_width="@dimen/dp_37" android:layout_height="-2" android:text="won" app:layout_constraintBottom_toBottomOf="@id/tv_win_bg" app:layout_constraintEnd_toEndOf="@id/tv_win_bg" app:layout_constraintStart_toStartOf="@id/tv_win_bg">
+  </TextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/img_avatar" android:layout_width="@dimen/dp_44" android:layout_height="@dimen/dp_44" android:contentDescription="@res/0x00000000" android:layout_marginStart="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_16" android:textColor="@color/color_ff2e2e2e" android:id="@id/tv_user_name" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:textDirection="5" android:layout_marginStart="@dimen/dp_22" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toEndOf="@id/img_avatar" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_16" android:textColor="@color/color_ff2e2e2e" android:gravity="0x11" android:id="@id/tv_gift_income" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:drawablePadding="@dimen/dp_6" android:drawableStart="@mipmap/ic_room_game_bill" android:layout_marginEnd="@dimen/dp_16" app:layout_constraintBottom_toTopOf="@id/gift_date" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_chainStyle="2">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_10" android:textColor="@color/color_999999" android:gravity="0x11" android:id="@id/gift_date" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_5" android:includeFontPadding="false" android:textDirection="5" android:layout_marginEnd="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@id/tv_gift_income">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <View android:id="@id/view" android:background="@color/common_divider_color" android:layout_width="-1" android:layout_height="1px" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/dp_15" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+  </View>
+</androidx.constraintlayout.widget.ConstraintLayout>

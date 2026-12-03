@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:orientation="0" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:layout_width="-1" android:layout_height="-2" android:layout_below="@id/micro_container" android:paddingVertical="@dimen/dp_10">
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:textColor="@color/color_theme" android:gravity="0x10" android:id="@id/tv_nick" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:includeFontPadding="false" android:maxLength="6">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@res/0x0106000b" android:gravity="0x10" android:id="@id/tv_content" android:visibility="0" android:layout_width="-2" android:layout_height="-2" android:text="@string/room_send_to" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_4">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@color/color_theme" android:gravity="0x10" android:id="@id/tv_nick_target" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:includeFontPadding="false" android:maxLength="6" android:layout_marginStart="@dimen/dp_4">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@res/0x0106000b" android:gravity="0x10" android:id="@id/tv_gift" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_gift_number" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_2">
+  </androidx.appcompat.widget.AppCompatTextView>
+</merge>

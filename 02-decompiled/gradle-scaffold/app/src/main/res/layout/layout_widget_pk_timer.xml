@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x1" android:orientation="1" android:layout_width="-2" android:layout_height="-2" android:animateLayoutChanges="true">
+  <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/white" android:id="@id/tv_pk_timer" android:tag="layout/layout_widget_pk_timer_0" android:padding="@dimen/dp_4" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:textDirection="5" app:drawableStartCompat="@mipmap/ic_pk_timer_start">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_8" android:textColor="@color/white" android:id="@id/tv_penalty" android:tag="layout/layout_widget_pk_timer_1" android:paddingLeft="@dimen/dp_9" android:paddingRight="@dimen/dp_9" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_1" android:text="@string/pk_penalty_time" android:includeFontPadding="false" android:textDirection="5" android:paddingHorizontal="@dimen/dp_9">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_12" android:textStyle="0x1" android:textColor="@color/white" android:layout_gravity="0x1" android:id="@id/tv_penalty_timer" android:tag="layout/layout_widget_pk_timer_2" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_2" android:includeFontPadding="false" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" style="@style/AccountKit.Container">
+  <com.facebook.accountkit.ui.WhatsAppButton android:enabled="false" android:id="@id/com_accountkit_use_whatsapp_button" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="@dimen/com_accountkit_vertical_spacer_small_height" android:text="@string/com_accountkit_button_use_whatsapp_icon" style="@style/AccountKit.Button">
+  </com.facebook.accountkit.ui.WhatsAppButton>
+  <Button android:enabled="false" android:id="@id/com_accountkit_next_button" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_button_next" style="@style/AccountKit.Button">
+  </Button>
+  <TextView android:gravity="0x1" android:id="@id/com_accountkit_text" android:paddingTop="@dimen/com_accountkit_space_medium" android:visibility="2" android:layout_width="-1" android:layout_height="-2" style="@style/AccountKit.AgreementText">
+  </TextView>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="64dp">
+  <RelativeLayout android:id="@id/os_bgimage_notif_bgimage_align_layout" android:paddingLeft="0dp" android:paddingRight="-2000dp" android:layout_width="-2" android:layout_height="64dp" android:layoutDirection="0">
+    <ImageView android:id="@id/os_bgimage_notif_bgimage" android:layout_width="-1" android:layout_height="64dp" android:scaleType="2" android:adjustViewBounds="false" android:cropToPadding="false">
+    </ImageView>
+    <ImageView android:id="@id/os_bgimage_notif_bgimage_right_aligned" android:visibility="2" android:layout_width="-1" android:layout_height="64dp" android:scaleType="4" android:adjustViewBounds="false" android:cropToPadding="false">
+    </ImageView>
+  </RelativeLayout>
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="64dp" android:layout_marginLeft="@res/0x01050005" android:textDirection="5">
+    <TextView android:textAppearance="@res/0x01030068" android:ellipsize="4" android:id="@id/os_bgimage_notif_title" android:paddingTop="8dp" android:layout_width="-1" android:layout_height="-2" android:text="Medium Text" android:singleLine="true" android:paddingStart="4dp">
+    </TextView>
+    <TextView android:textAppearance="@res/0x01030067" android:ellipsize="4" android:id="@id/os_bgimage_notif_body" android:fadingEdge="0x1000" android:layout_width="-1" android:layout_height="0dp" android:text="Small Text" android:singleLine="true" android:layout_weight="1" android:paddingStart="4dp">
+    </TextView>
+  </LinearLayout>
+</RelativeLayout>

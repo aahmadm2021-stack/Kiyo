@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2">
+  <FrameLayout android:id="@id/frameLayoutHead" android:layout_width="55dp" android:layout_height="55dp" android:layout_centerHorizontal="true">
+    <ImageView android:id="@id/imageViewHeader" android:layout_width="@dimen/avatar_size_default" android:layout_height="@dimen/avatar_size_default">
+    </ImageView>
+    <ImageView android:layout_gravity="0x55" android:id="@id/imageViewOwner" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/nim_team_owner_icon">
+    </ImageView>
+    <ImageView android:layout_gravity="0x55" android:id="@id/imageViewAdmin" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/nim_team_admin_icon">
+    </ImageView>
+    <ImageView android:layout_gravity="0x35" android:id="@id/imageViewDeleteTag" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/nim_team_member_item_delete_icon" android:contentDescription="@string/empty">
+    </ImageView>
+  </FrameLayout>
+  <TextView android:textSize="12sp" android:textColor="#ff8f8e8c" android:ellipsize="3" android:gravity="0x11" android:id="@id/textViewName" android:layout_width="-2" android:layout_height="-2" android:maxWidth="100dp" android:singleLine="true" android:layout_below="@id/frameLayoutHead" android:layout_centerHorizontal="true">
+  </TextView>
+</RelativeLayout>

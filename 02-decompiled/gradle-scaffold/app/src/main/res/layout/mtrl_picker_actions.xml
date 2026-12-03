@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x800005" android:orientation="0" android:id="@id/date_picker_actions" android:paddingRight="@dimen/mtrl_calendar_action_padding" android:layout_width="-1" android:layout_height="@dimen/mtrl_calendar_action_height" android:paddingEnd="@dimen/mtrl_calendar_action_padding">
+  <Button android:layout_gravity="0x10" android:id="@id/cancel_button" android:layout_width="-2" android:layout_height="-2" android:text="@string/mtrl_picker_cancel" style="?attr/buttonBarNegativeButtonStyle">
+  </Button>
+  <Button android:layout_gravity="0x10" android:id="@id/confirm_button" android:layout_width="-2" android:layout_height="-2" android:minWidth="@dimen/mtrl_calendar_action_confirm_button_min_width" android:text="@string/mtrl_picker_confirm" style="?attr/buttonBarPositiveButtonStyle">
+  </Button>
+</LinearLayout>

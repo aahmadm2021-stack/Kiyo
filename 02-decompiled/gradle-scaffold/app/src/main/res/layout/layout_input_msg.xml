@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:id="@id/rl_barrage" android:tag="layout/layout_input_msg_0" android:visibility="2" android:layout_width="-2" android:layout_height="@dimen/dp_50" android:layout_marginBottom="@dimen/dp_6" android:layout_above="@id/ll_send_text">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="-2" android:layout_height="-2" android:src="@mipmap/bg_free_barrage" android:layout_alignParentBottom="true" android:contentDescription="@res/0x00000000" android:layout_marginStart="@dimen/dp_14">
+    </androidx.appcompat.widget.AppCompatImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/text_size_9" android:textColor="@color/color_FF495C" android:gravity="0x11" android:id="@id/tv_free_barrages" android:background="@mipmap/bg_free_num" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="22dp" android:text="0" android:layout_alignParentBottom="true" android:textDirection="5" android:layout_marginStart="@dimen/dp_66">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </RelativeLayout>
+  <LinearLayout android:gravity="0x10" android:orientation="0" android:id="@id/ll_send_text" android:tag="layout/layout_input_msg_1" android:background="@color/white" android:layout_width="-1" android:layout_height="@dimen/dp_50" android:layout_alignParentBottom="true">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/input_barrage_iv" android:layout_width="49dp" android:layout_height="25dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:src="@mipmap/icon_barrage_close" android:contentDescription="@res/0x00000000">
+    </androidx.appcompat.widget.AppCompatImageView>
+    <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/text_size_12" android:textColor="#ff888889" android:textColorHint="#ffc8c8c8" android:id="@id/input_edit" android:background="@color/white" android:paddingLeft="@dimen/dp_8" android:paddingTop="@dimen/dp_6" android:paddingRight="@dimen/dp_8" android:paddingBottom="@dimen/dp_6" android:layout_width="0dp" android:layout_height="@dimen/dp_50" android:hint="@string/input_send_msg_content" android:layout_weight="1" android:textDirection="5" android:textAlignment="5" android:paddingStart="10dp" android:paddingHorizontal="@dimen/dp_8" android:paddingVertical="@dimen/dp_6">
+    </androidx.appcompat.widget.AppCompatEditText>
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x11" android:id="@id/input_send" android:background="@drawable/click_white_gray_selector" android:padding="@dimen/dp_10" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/bitmap_ic_public_message_send" android:contentDescription="@res/0x00000000">
+    </androidx.appcompat.widget.AppCompatImageView>
+  </LinearLayout>
+</merge>

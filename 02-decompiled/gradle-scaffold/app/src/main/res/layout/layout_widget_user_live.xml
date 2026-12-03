@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="@dimen/dp_67" android:layout_height="@dimen/dp_26">
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:tag="layout/layout_widget_user_live_0" android:layout_width="-1" android:layout_height="-1" app:d_radius="@dimen/dp_20" app:drawableType="0" app:endColor="@color/color_FFE99A29" app:startColor="@color/color_FFFFC876">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <LinearLayout android:layout_gravity="0x11" android:orientation="0" android:tag="layout/layout_widget_user_live_1" android:layout_width="-2" android:layout_height="-2">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="@id/iv_wave" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@id/tv_live" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </androidx.appcompat.widget.AppCompatImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/white" android:layout_gravity="0x11" android:id="@id/tv_live" android:layout_width="-2" android:layout_height="-2" android:text="@string/rank_on_live" android:includeFontPadding="false" android:drawablePadding="@dimen/dp_6" android:layout_marginStart="@dimen/dp_7" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/iv_wave" app:layout_constraintTop_toTopOf="0">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </LinearLayout>
+</merge>

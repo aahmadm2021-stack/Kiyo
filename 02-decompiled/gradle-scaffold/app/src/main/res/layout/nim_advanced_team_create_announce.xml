@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="@color/white" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+      <include layout="@layout/nim_action_bar_right_clickable_tv">
+      </include>
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+  <EditText android:id="@id/team_announce_title" android:background="@drawable/nim_blue_edit_text_bg" android:padding="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="11dp" android:layout_marginTop="25dp" android:layout_marginRight="11dp" android:hint="@string/team_announce_title">
+  </EditText>
+  <EditText android:id="@id/team_announce_content" android:background="@drawable/nim_blue_edit_text_bg" android:padding="5dp" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="11dp" android:layout_marginTop="25dp" android:layout_marginRight="11dp" android:hint="@string/team_announce_content">
+  </EditText>
+</LinearLayout>

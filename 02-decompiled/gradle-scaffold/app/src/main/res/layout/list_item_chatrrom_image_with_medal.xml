@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <com.juxiao.androidx.widget.EmojiTextView android:textSize="@dimen/sp_14" android:textStyle="0x1" android:textColor="@color/color_FFA8A8" android:id="@id/tv_content" android:paddingLeft="@dimen/dp_8" android:paddingRight="@dimen/dp_8" android:layout_width="-2" android:layout_height="-2" android:lineSpacingExtra="@dimen/dp_1" android:textDirection="5" android:paddingHorizontal="@dimen/dp_8">
+  </com.juxiao.androidx.widget.EmojiTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_image" android:layout_width="@dimen/dp_100" android:layout_height="-2" android:layout_marginTop="@dimen/dp_4">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+</LinearLayout>

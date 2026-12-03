@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <com.facebook.accountkit.ui.ConstrainedLinearLayout style="@style/AccountKit.Container">
+    <Button android:enabled="false" android:id="@id/com_accountkit_next_button" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_button_continue" style="@style/AccountKit.Button">
+    </Button>
+    <Space android:id="@id/com_accountkit_space" android:layout_width="-1" android:layout_height="@dimen/com_accountkit_space_medium">
+    </Space>
+    <TextView android:textColor="?attr/com_accountkit_text_color" android:gravity="0x1" android:id="@id/com_accountkit_retry_button" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_confirmation_code_text" style="@style/AccountKit.TitleText">
+    </TextView>
+    <Space android:layout_width="-1" android:layout_height="@dimen/com_accountkit_space_medium">
+    </Space>
+    <TextView android:gravity="0x1" android:id="@id/com_accountkit_confirmation_code_agreement" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0dp" android:layout_marginBottom="0dp" android:text="@string/com_accountkit_confirmation_code_agreement" style="@style/AccountKit.AgreementText">
+    </TextView>
+  </com.facebook.accountkit.ui.ConstrainedLinearLayout>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

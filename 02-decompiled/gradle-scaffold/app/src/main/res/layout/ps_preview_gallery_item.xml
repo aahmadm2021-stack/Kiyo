@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.luck.picture.lib.widget.SquareRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:layout_width="80dp" android:layout_height="80dp">
+  <ImageView android:id="@id/ivImage" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:layout_centerInParent="true">
+  </ImageView>
+  <ImageView android:id="@id/ivEditor" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_margin="3dp" android:src="@drawable/ps_ic_editor" android:layout_alignBottom="@id/ivImage">
+  </ImageView>
+  <ImageView android:id="@id/ivPlay" android:visibility="2" android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/ps_ic_video_play" android:layout_centerInParent="true">
+  </ImageView>
+  <View android:id="@id/viewBorder" android:background="@drawable/ps_preview_gallery_frame" android:layout_width="-1" android:layout_height="-1" android:layout_alignTop="@id/ivImage" android:layout_alignBottom="@id/ivImage" android:layout_alignStart="@id/ivImage" android:layout_alignEnd="@id/ivImage">
+  </View>
+</com.luck.picture.lib.widget.SquareRelativeLayout>

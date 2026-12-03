@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <LinearLayout android:orientation="1" android:background="@drawable/nim_bg_edittext_rectangle" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginTop="15dp" android:layout_marginRight="15dp">
+    <RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="11dp" android:layout_marginTop="15dp" android:layout_marginRight="11dp" android:layout_marginBottom="10dp">
+      <TextView android:textSize="16sp" android:textColor="@color/color_black_333333" android:id="@id/announce_title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="announce_title">
+      </TextView>
+      <TextView android:textSize="13sp" android:textColor="@color/color_grey_999999" android:id="@id/team_name" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="5dp" android:text="team name" android:layout_below="@id/announce_title" android:layout_alignLeft="@id/announce_title">
+      </TextView>
+      <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_grey_999999" android:id="@id/announce_create_time" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="8dp" android:text="3月6日 10:13" android:layout_toRightOf="@id/team_name" android:layout_alignBaseline="@id/team_name">
+      </TextView>
+    </RelativeLayout>
+    <View android:background="@color/color_split_line_cccccc" android:layout_width="-1" android:layout_height="0.5px" android:layout_marginLeft="11dp" android:layout_marginRight="11dp">
+    </View>
+    <TextView android:id="@id/announce_content" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="11dp" android:layout_marginTop="10dp" android:layout_marginRight="11dp" android:layout_marginBottom="15dp" android:minLines="3">
+    </TextView>
+  </LinearLayout>
+</LinearLayout>

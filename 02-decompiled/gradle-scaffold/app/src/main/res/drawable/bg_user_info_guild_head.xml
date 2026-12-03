@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item>
+    <shape android:shape="0">
+      <corners android:radius="@dimen/dp_3">
+      </corners>
+      <gradient android:startColor="#ffe48e13" android:endColor="#fffbe97e" android:angle="0" android:type="0">
+      </gradient>
+    </shape>
+  </item>
+  <item android:left="@dimen/dp_1" android:top="@dimen/dp_1" android:right="@dimen/dp_1" android:bottom="@dimen/dp_1">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/dp_3">
+      </corners>
+      <solid android:color="#ff2a2a2a">
+      </solid>
+    </shape>
+  </item>
+</layer-list>

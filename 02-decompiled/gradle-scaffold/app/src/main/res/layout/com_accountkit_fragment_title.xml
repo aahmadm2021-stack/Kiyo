@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/AccountKit.Container">
+  <TextView android:gravity="0x11" android:id="@id/com_accountkit_title" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="30dp" android:layout_marginBottom="10dp" android:minHeight="@dimen/com_accountkit_title_min_height" android:lineSpacingExtra="6dp" style="@style/AccountKit.TitleText">
+  </TextView>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

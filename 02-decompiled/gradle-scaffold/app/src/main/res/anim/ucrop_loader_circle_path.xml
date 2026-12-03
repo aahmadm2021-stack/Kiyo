@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+  <objectAnimator android:duration="@integer/ucrop_progress_loading_anim_time" android:repeatCount="-1" android:valueFrom="0" android:valueTo="1" android:valueType="0" android:propertyName="trimPathEnd">
+  </objectAnimator>
+  <objectAnimator android:duration="@integer/ucrop_progress_loading_anim_time" android:repeatCount="-1" android:valueFrom="1" android:valueTo="0" android:valueType="0" android:propertyName="strokeAlpha">
+  </objectAnimator>
+</set>

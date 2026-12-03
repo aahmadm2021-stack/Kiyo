@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="16dp" android:insetRight="16dp" android:insetTop="16dp" android:insetBottom="16dp">
+  <shape android:shape="0">
+    <corners android:radius="?attr/dialogCornerRadius">
+    </corners>
+    <solid android:color="@res/0x0106000b">
+    </solid>
+  </shape>
+</inset>

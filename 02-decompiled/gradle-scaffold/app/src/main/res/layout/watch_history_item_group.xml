@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/white" android:layout_width="-1" android:layout_height="@dimen/dp_42">
+  <TextView android:textColor="#ffa9b0b8" android:gravity="0x50" android:id="@id/tv_time" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_20" android:paddingBottom="@dimen/dp_10" android:layout_width="-1" android:layout_height="@dimen/dp_42" android:includeFontPadding="false" android:textDirection="5" android:paddingHorizontal="@dimen/dp_20" android:paddingVertical="@dimen/dp_10">
+  </TextView>
+</FrameLayout>

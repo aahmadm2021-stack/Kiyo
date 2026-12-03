@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2">
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v1" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintBottom_toTopOf="@id/v6" app:layout_constraintEnd_toStartOf="@id/v2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_chainStyle="2">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v2" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintBottom_toBottomOf="@id/v1" app:layout_constraintEnd_toStartOf="@id/v3" app:layout_constraintStart_toEndOf="@id/v1" app:layout_constraintTop_toTopOf="@id/v3">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v3" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintEnd_toStartOf="@id/v4" app:layout_constraintStart_toEndOf="@id/v2" app:layout_constraintTop_toTopOf="0">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v4" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintEnd_toStartOf="@id/v5" app:layout_constraintStart_toEndOf="@id/v3" app:layout_constraintTop_toTopOf="@id/v2">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v5" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/v4" app:layout_constraintTop_toTopOf="@id/v1">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v6" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" android:layout_marginTop="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@id/v7" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/v1">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v7" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintBottom_toBottomOf="@id/v8" app:layout_constraintEnd_toStartOf="@id/v8" app:layout_constraintStart_toEndOf="@id/v6" app:layout_constraintTop_toTopOf="@id/v6">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v8" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" android:layout_marginTop="@dimen/dp_17" app:layout_constraintEnd_toStartOf="@id/v9" app:layout_constraintStart_toEndOf="@id/v7" app:layout_constraintTop_toBottomOf="@id/head">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v9" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintEnd_toStartOf="@id/v10" app:layout_constraintStart_toEndOf="@id/v8" app:layout_constraintTop_toTopOf="@id/v7">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.kiyo.mobile.ui.me.user.widget.MedalWearItemView android:id="@id/v10" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_54" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/v9" app:layout_constraintTop_toTopOf="@id/v6">
+  </com.kiyo.mobile.ui.me.user.widget.MedalWearItemView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x11" android:id="@id/head" android:layout_width="@dimen/dp_72" android:layout_height="@dimen/dp_72" android:layout_marginTop="@dimen/dp_17" android:contentDescription="@res/0x00000000" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/v3">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

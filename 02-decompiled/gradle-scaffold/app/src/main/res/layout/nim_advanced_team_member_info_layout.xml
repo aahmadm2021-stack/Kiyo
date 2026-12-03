@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="@color/white" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+  <LinearLayout android:layout_gravity="0x1" android:orientation="1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="30dp">
+    <ImageView android:layout_gravity="0x1" android:id="@id/team_member_head_view" android:layout_width="69dp" android:layout_height="69dp">
+    </ImageView>
+    <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_black_333333" android:layout_gravity="0x1" android:id="@id/team_member_name" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="10dp" android:text="name">
+    </TextView>
+  </LinearLayout>
+  <View android:background="@color/color_split_line_d9d9d9" android:layout_width="-1" android:layout_height="1px" android:layout_marginTop="30dp">
+  </View>
+  <RelativeLayout android:id="@id/nickname_container" android:paddingTop="15dp" android:paddingBottom="15dp" android:layout_width="-1" android:layout_height="-2">
+    <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_black_333333" android:id="@id/team_nickname" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="20dp" android:text="@string/team_nickname">
+    </TextView>
+    <TextView android:textSize="@dimen/text_size_17" android:textColor="@color/grey" android:gravity="0x15" android:id="@id/team_nickname_detail" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:hint="@string/team_nickname_none" android:drawableRight="@drawable/nim_arrow_right" android:drawablePadding="5dp" android:layout_toRightOf="@id/team_nickname" android:layout_alignParentRight="true">
+    </TextView>
+  </RelativeLayout>
+  <View android:background="@color/color_split_line_d9d9d9" android:layout_width="-1" android:layout_height="1px">
+  </View>
+  <RelativeLayout android:id="@id/identity_container" android:paddingTop="15dp" android:paddingBottom="15dp" android:layout_width="-1" android:layout_height="-2">
+    <TextView android:textSize="@dimen/text_size_16" android:textColor="@color/color_black_333333" android:id="@id/team_member_identity" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="20dp" android:text="@string/team_identity">
+    </TextView>
+    <TextView android:textSize="@dimen/text_size_17" android:textColor="@color/grey" android:gravity="0x15" android:id="@id/team_member_identity_detail" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="15dp" android:hint="@string/team_nickname_none" android:drawableRight="@drawable/nim_arrow_right" android:drawablePadding="5dp" android:layout_toRightOf="@id/team_member_identity" android:layout_alignParentRight="true">
+    </TextView>
+  </RelativeLayout>
+  <View android:background="@color/color_split_line_d9d9d9" android:layout_width="-1" android:layout_height="1px">
+  </View>
+  <LinearLayout android:orientation="1" android:id="@id/toggle_layout" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="15dp">
+  </LinearLayout>
+  <Button android:textSize="17sp" android:textColor="@color/white" android:layout_gravity="0x11" android:id="@id/team_remove_member" android:background="@drawable/nim_red_round_button_selector" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginTop="25dp" android:layout_marginRight="10dp" android:text="@string/remove_member">
+  </Button>
+</LinearLayout>

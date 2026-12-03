@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/black" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:layout_width="-1" android:layout_height="-1" android:layout_centerInParent="true">
+    <SurfaceView android:id="@id/videoView" android:layout_width="-1" android:layout_height="-1">
+    </SurfaceView>
+  </RelativeLayout>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/switch_cameras" android:padding="10dp" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/nim_cameras_selector" android:contentDescription="@string/empty">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <LinearLayout android:orientation="0" android:background="@color/transparent" android:paddingLeft="10dp" android:paddingTop="5dp" android:paddingRight="10dp" android:paddingBottom="5dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginTop="10dp" android:layout_marginRight="10dp" android:layout_alignParentEnd="true">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x10" android:id="@id/recording_id" android:background="@drawable/nim_record_start" android:layout_width="-2" android:layout_height="-2" android:contentDescription="@string/empty">
+    </androidx.appcompat.widget.AppCompatImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/white" android:id="@id/record_times" android:layout_width="-2" android:layout_height="-2" android:text="00:00" android:singleLine="true" android:layout_marginStart="8dp">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </LinearLayout>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/record_btn" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="40dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:contentDescription="@string/empty">
+  </androidx.appcompat.widget.AppCompatImageView>
+</RelativeLayout>

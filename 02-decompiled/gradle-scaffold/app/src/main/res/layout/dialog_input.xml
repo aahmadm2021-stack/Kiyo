@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:orientation="1" android:id="@id/root_layout" android:background="@color/black_transparent_20" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:gravity="0x10" android:orientation="1" android:id="@id/ll_content" android:background="@drawable/shape_white_round_12" android:paddingLeft="@dimen/dp_25" android:paddingRight="@dimen/dp_25" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_25" android:layout_marginRight="@dimen/dp_25" android:layout_marginHorizontal="@dimen/dp_25" android:paddingHorizontal="@dimen/dp_25">
+    <TextView android:textSize="@dimen/text_size_16" android:textStyle="0x1" android:textColor="@color/color_ff2D3A47" android:id="@id/tv_title" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_30">
+    </TextView>
+    <EditText android:textSize="@dimen/text_size_15" android:textColor="@color/text_color_primary" android:textColorHint="@color/text_color_secondary" android:gravity="0x800013" android:id="@id/et_content" android:background="@drawable/shape_input_5dp" android:paddingLeft="@dimen/dp_15" android:paddingRight="@dimen/dp_15" android:layout_width="-1" android:layout_height="44dp" android:layout_marginTop="18dp" android:hint="@string/p_input_code" android:maxLength="10" android:textDirection="5" android:textAlignment="5" android:paddingHorizontal="@dimen/dp_15">
+    </EditText>
+    <TextView android:textSize="@dimen/text_size_15" android:textColor="@color/white" android:gravity="0x11" android:layout_gravity="0x1" android:id="@id/tv_ok" android:background="@mipmap/icon_input_ok" android:layout_width="@dimen/dp_200" android:layout_height="@dimen/dp_44" android:layout_marginTop="15dp" android:layout_marginBottom="35dp" android:text="@string/ok">
+    </TextView>
+  </LinearLayout>
+</LinearLayout>

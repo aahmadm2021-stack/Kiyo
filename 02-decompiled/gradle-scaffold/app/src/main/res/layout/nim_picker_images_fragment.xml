@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <GridView android:id="@id/picker_images_gridview" android:layout_width="-1" android:layout_height="-1" android:listSelector="@color/transparent" android:horizontalSpacing="2dp" android:verticalSpacing="2dp" android:numColumns="4" android:fastScrollEnabled="false" style="@style/grid_view">
+  </GridView>
+</RelativeLayout>

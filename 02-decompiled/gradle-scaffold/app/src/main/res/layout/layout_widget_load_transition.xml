@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_avatar_transition" android:tag="layout/layout_widget_load_transition_0" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.constraintlayout.widget.Group android:id="@id/group_switch" android:tag="layout/layout_widget_load_transition_1" android:visibility="2" android:layout_width="-2" android:layout_height="-2" app:constraint_referenced_ids="iv_avatar, dt_owner_level">
+  </androidx.constraintlayout.widget.Group>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_avatar" android:tag="layout/layout_widget_load_transition_2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_16" android:textColor="@color/white" android:gravity="0x11" android:id="@id/dt_owner_level" android:tag="layout/layout_widget_load_transition_3" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:layout_width="-2" android:layout_height="-2" android:minWidth="@dimen/dp_240" android:text="@string/anchor_switch_background_tips" android:drawableTop="@mipmap/ic_room_slave_anchor_level" android:textDirection="5" android:paddingVertical="@dimen/dp_10" app:d_radius="@dimen/dp_16" app:drawableType="0" app:layout_constraintBottom_toBottomOf="@id/iv_avatar" app:layout_constraintEnd_toEndOf="@id/iv_avatar" app:layout_constraintStart_toStartOf="@id/iv_avatar" app:layout_constraintTop_toTopOf="@id/iv_avatar" app:solidColor="@color/black_transparent_20">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_avatar_paid" android:tag="layout/layout_widget_load_transition_4" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+</merge>

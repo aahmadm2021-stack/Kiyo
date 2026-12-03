@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.juxiao.androidx.widget.DrawableTextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:textColor="@color/color_black_ff666666" android:gravity="0x11" android:layout_width="-1" android:layout_height="@dimen/dp_38" app:d_radius="@dimen/dp_4" app:drawableType="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:selectSoildColor="@color/color_f5f5f5" app:selectState="0" app:solidColor="@color/color_ffffe9e5">
+</com.juxiao.androidx.widget.DrawableTextView>

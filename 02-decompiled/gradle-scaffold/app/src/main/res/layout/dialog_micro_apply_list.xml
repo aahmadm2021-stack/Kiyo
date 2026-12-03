@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/dialog_micro_apply_list_0" android:background="@drawable/bg_micro_apply_list" android:layout_width="-1" android:layout_height="-2">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_header_bg" android:background="@drawable/bg_micro_apply_list_header" android:layout_width="0dp" android:layout_height="-2" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="15sp" android:textColor="#ff333333" android:id="@id/tv_num" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="6dp" android:text="@string/link_to_micro_member_count" android:layout_marginStart="19dp" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/iv_header_bg">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_micro" android:background="@res/0x00000000" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_3" android:layout_marginEnd="@dimen/dp_15" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@id/iv_header_bg">
+  </androidx.appcompat.widget.SwitchCompat>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:textColor="#ff333333" android:layout_width="-2" android:layout_height="-2" android:text="@string/link_to_micro" android:layout_marginEnd="8dp" app:layout_constraintBottom_toBottomOf="@id/switch_micro" app:layout_constraintEnd_toStartOf="@id/switch_micro" app:layout_constraintTop_toTopOf="@id/switch_micro">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_apply_list" android:layout_width="-1" android:layout_height="300dp" android:layout_marginTop="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/tv_num">
+  </androidx.recyclerview.widget.RecyclerView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="16sp" android:textColor="#ffffffff" android:id="@id/tv_title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="15dp" android:text="@string/link_micro_list" android:layout_marginStart="20dp" app:layout_constraintStart_toStartOf="@id/iv_header_bg" app:layout_constraintTop_toTopOf="@id/iv_header_bg">
+  </androidx.appcompat.widget.AppCompatTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="0">
+  <corners android:radius="@dimen/dp_9">
+  </corners>
+  <solid android:color="@color/white">
+  </solid>
+  <stroke android:width="2px" android:color="@color/color_black_ff999999">
+  </stroke>
+</shape>

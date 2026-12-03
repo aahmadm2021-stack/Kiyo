@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/root" android:tag="layout/activity_main_0" android:layout_width="-1" android:layout_height="-1">
+  <FrameLayout android:id="@id/main_fragment" android:layout_width="-1" android:layout_height="-1" android:layout_above="@id/main_tab_layout">
+  </FrameLayout>
+  <com.kiyo.mobile.ui.widget.tab.TabView android:id="@id/main_tab_layout" android:paddingTop="@dimen/dp_12" android:paddingBottom="@dimen/dp_20" android:layout_width="-1" android:layout_height="@dimen/dp_70" android:layout_alignParentBottom="true">
+  </com.kiyo.mobile.ui.widget.tab.TabView>
+</RelativeLayout>

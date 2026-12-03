@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.luck.picture.lib.widget.SquareRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x10" android:orientation="1" android:background="@color/ps_color_light_grey" android:layout_width="-1" android:layout_height="-2">
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="14sp" android:textColor="@color/ps_color_white" android:gravity="0x11" android:id="@id/tvCamera" android:layout_width="-2" android:layout_height="-2" android:text="@string/ps_take_picture" android:drawableTop="@drawable/ps_ic_camera" android:layout_centerHorizontal="true">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+</com.luck.picture.lib.widget.SquareRelativeLayout>

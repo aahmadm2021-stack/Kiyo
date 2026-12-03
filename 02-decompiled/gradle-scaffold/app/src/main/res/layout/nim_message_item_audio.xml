@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/bubble_margin_top">
+  <FrameLayout android:layout_gravity="0x10" android:id="@id/message_item_audio_container" android:background="@drawable/nim_message_item_left_new" android:layout_width="-2" android:layout_height="-2">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x800013" android:id="@id/message_item_audio_playing_animation" android:background="@drawable/nim_audio_animation_list_left" android:layout_width="-2" android:layout_height="-2" android:contentDescription="@string/empty">
+    </androidx.appcompat.widget.AppCompatImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_black_333333" android:layout_gravity="0x800015" android:id="@id/message_item_audio_duration" android:paddingLeft="1dp" android:paddingRight="1dp" android:layout_width="-2" android:layout_height="-2" android:paddingHorizontal="1dp">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </FrameLayout>
+  <androidx.appcompat.widget.AppCompatImageView android:gravity="0x1" android:layout_gravity="0x11" android:id="@id/message_item_audio_unread_indicator" android:background="@drawable/nim_new_message_notify" android:focusable="false" android:longClickable="true" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@dimen/bubble_layout_margin_side" android:layout_marginRight="@dimen/bubble_layout_margin_side" android:contentDescription="@string/empty">
+  </androidx.appcompat.widget.AppCompatImageView>
+</LinearLayout>

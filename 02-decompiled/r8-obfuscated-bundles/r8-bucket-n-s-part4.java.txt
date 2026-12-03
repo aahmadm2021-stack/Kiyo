@@ -1,0 +1,332 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [n-s] (continued part 4)
+
+
+// ============================================================================
+// ORIGINAL PATH: sb/d.java
+// ============================================================================
+package sb;
+
+import android.content.ContentResolver;
+import android.content.Context;
+import android.net.Uri;
+import android.os.BaseBundle;
+import android.os.Bundle;
+import java.util.Collections;
+import java.util.List;
+import me.leolin.shortcutbadger.ShortcutBadgeException;
+
+// Source file: SourceFile
+public class d implements rb.a {
+    private int a;
+
+    public d() {
+        super();
+        this.a = -1;
+    }
+
+    private void a(android.content.Context p0, int p1) {
+        try {
+            Bundle v0 = new Bundle();
+            v0.putInt("app_badge_count", p1);
+            ContentResolver p0 = p0.getContentResolver();
+            Uri p1 = Uri.parse("content://com.android.badge/badge");
+            p0.call(p1, "setAppBadgeCount", 0, v0);
+        }
+        return;
+        catch (Throwable e) {
+            ShortcutBadgeException p0 = new ShortcutBadgeException("Unable to execute Badge By Content Provider");
+            throw p0;
+        }
+    }
+
+    public void executeBadge(android.content.Context p0, android.content.ComponentName p1, int p2) {
+        if (this.a == p2) {
+            return;
+        }
+        this.a = p2;
+        this.a(p0, p2);
+    }
+
+    public java.util.List getSupportLaunchers() {
+        List v0 = Collections.singletonList("com.oppo.launcher");
+        return v0;
+    }
+
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sb/e.java
+// ============================================================================
+package sb;
+
+// Source file: SourceFile
+public abstract class e implements rb.a {
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sb/f.java
+// ============================================================================
+package sb;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import java.util.Arrays;
+import java.util.List;
+
+// Source file: SourceFile
+public class f implements rb.a {
+    public f() {
+        super();
+    }
+
+    public void executeBadge(android.content.Context p0, android.content.ComponentName p1, int p2) {
+        Intent v0 = new Intent("launcher.action.CHANGE_APPLICATION_NOTIFICATION_NUM");
+        String v1 = p0.getPackageName();
+        v0.putExtra("packageName", v1);
+        String p1 = p1.getClassName();
+        v0.putExtra("className", p1);
+        v0.putExtra("notificationNum", p2);
+        p0.sendBroadcast(v0);
+    }
+
+    public java.util.List getSupportLaunchers() {
+        String[] v0 = new String[]{"com.vivo.launcher"};
+        List v0 = Arrays.asList(v0);
+        return v0;
+    }
+
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sb/g.java
+// ============================================================================
+package sb;
+
+import android.content.ComponentName;
+import android.content.ContentResolver;
+import android.content.Context;
+import android.net.Uri;
+import android.os.BaseBundle;
+import android.os.Bundle;
+import java.util.ArrayList;
+
+// Source file: SourceFile
+public class g implements rb.a {
+    public g() {
+        super();
+    }
+
+    public void executeBadge(android.content.Context p0, android.content.ComponentName p1, int p2) {
+        Bundle v0 = new Bundle();
+        v0.putInt("app_badge_count", p2);
+        String p1 = p1.flattenToString();
+        v0.putString("app_badge_component_name", p1);
+        ContentResolver p0 = p0.getContentResolver();
+        Uri p1 = Uri.parse("content://com.android.launcher3.cornermark.unreadbadge");
+        p0.call(p1, "setAppUnreadCount", 0, v0);
+    }
+
+    public java.util.List getSupportLaunchers() {
+        ArrayList v0 = new ArrayList(0);
+        return v0;
+    }
+
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sb/h.java
+// ============================================================================
+package sb;
+
+import android.content.ContentResolver;
+import android.content.Context;
+import android.net.Uri;
+import android.os.BaseBundle;
+import android.os.Bundle;
+import java.util.Collections;
+import java.util.List;
+
+// Source file: SourceFile
+public class h implements rb.a {
+    private final android.net.Uri a;
+
+    public h() {
+        super();
+        Uri v0 = Uri.parse("content://com.android.badge/badge");
+        this.a = v0;
+    }
+
+    public void executeBadge(android.content.Context p0, android.content.ComponentName p1, int p2) {
+        Bundle p1 = new Bundle();
+        p1.putInt("app_badge_count", p2);
+        ContentResolver p0 = p0.getContentResolver();
+        p0.call(this.a, "setAppBadgeCount", 0, p1);
+    }
+
+    public java.util.List getSupportLaunchers() {
+        List v0 = Collections.singletonList("com.zui.launcher");
+        return v0;
+    }
+
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sc/a.java
+// ============================================================================
+package sc;
+
+import java.util.Queue;
+import org.slf4j.event.Level;
+import org.slf4j.helpers.b;
+
+// Source file: SourceFile
+public class a implements rc.a {
+    String a;
+    org.slf4j.helpers.b b;
+    java.util.Queue c;
+
+    public a(org.slf4j.helpers.b p0, java.util.Queue p1) {
+        super();
+        this.b = p0;
+        String p0 = p0.getName();
+        this.a = p0;
+        this.c = p1;
+    }
+
+    private void a(org.slf4j.event.Level p0, String p1, Object[] p2, Throwable p3) {
+        this.b(p0, 0, p1, p2, p3);
+    }
+
+    private void b(org.slf4j.event.Level p0, org.slf4j.Marker p1, String p2, Object[] p3, Throwable p4) {
+        c v0 = new c();
+        long v1 = System.currentTimeMillis();
+        v0.j(v1, v2);
+        v0.c(p0);
+        v0.d(this.b);
+        v0.e(this.a);
+        v0.f(p1);
+        v0.g(p2);
+        v0.b(p3);
+        v0.i(p4);
+        Thread p0 = Thread.currentThread();
+        String p0 = p0.getName();
+        v0.h(p0);
+        this.c.add(v0);
+    }
+
+    public void error(String p0) {
+        this.a(Level.ERROR, p0, 0, 0);
+    }
+
+    public void error(String p0, Throwable p1) {
+        this.a(Level.ERROR, p0, 0, p1);
+    }
+
+    public String getName() {
+        return this.a;
+    }
+
+    public boolean isTraceEnabled() {
+        return 1;
+    }
+
+    public void trace(String p0) {
+        this.a(Level.TRACE, p0, 0, 0);
+    }
+
+    public void trace(String p0, Object p1) {
+        new Object[][1][0] = p1;
+        this.a(Level.TRACE, p0, new Object[][1], 0);
+    }
+
+    public void trace(String p0, Object p1, Object p2) {
+        new Object[][2][0] = p1;
+        new Object[][2][1] = p2;
+        this.a(Level.TRACE, p0, new Object[][2], 0);
+    }
+
+    public void trace(String p0, Throwable p1) {
+        this.a(Level.TRACE, p0, 0, p1);
+    }
+
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sc/b.java
+// ============================================================================
+package sc;
+
+// Source file: SourceFile
+public abstract interface b {
+}
+
+
+// ============================================================================
+// ORIGINAL PATH: sc/c.java
+// ============================================================================
+package sc;
+
+// Source file: SourceFile
+public class c implements sc.b {
+    org.slf4j.event.Level a;
+    org.slf4j.Marker b;
+    String c;
+    org.slf4j.helpers.b d;
+    String e;
+    String f;
+    Object[] g;
+    long h;
+    Throwable i;
+
+    public c() {
+        super();
+    }
+
+    public org.slf4j.helpers.b a() {
+        return this.d;
+    }
+
+    public void b(Object[] p0) {
+        this.g = p0;
+    }
+
+    public void c(org.slf4j.event.Level p0) {
+        this.a = p0;
+    }
+
+    public void d(org.slf4j.helpers.b p0) {
+        this.d = p0;
+    }
+
+    public void e(String p0) {
+        this.c = p0;
+    }
+
+    public void f(org.slf4j.Marker p0) {
+        this.b = p0;
+    }
+
+    public void g(String p0) {
+        this.f = p0;
+    }
+
+    public void h(String p0) {
+        this.e = p0;
+    }
+
+    public void i(Throwable p0) {
+        this.i = p0;
+    }
+
+    public void j(long p0) {
+        this.h = p0;
+    }
+
+}

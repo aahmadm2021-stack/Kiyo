@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:tag="layout/activity_feedback_0" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:hasLine="true" app:rightTitleSize="@dimen/dp_16" app:title="@string/setting_feedback" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="18sp" android:textStyle="0x1" android:textColor="@color/color_333333" android:padding="16dp" android:layout_width="-2" android:layout_height="-2" android:text="@string/feedback_content" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/text_size_14" android:textColor="@color/color_999999" android:gravity="0x800003" android:id="@id/edt_content" android:background="#fff1f1f1" android:padding="@dimen/dp_15" android:layout_width="-1" android:layout_height="140dp" android:layout_marginLeft="@dimen/dp_15" android:layout_marginRight="@dimen/dp_15" android:hint="@string/feedback_content_desc" android:inputType="0x20001" android:textDirection="5" android:autofillHints="@string/feedback_content_desc">
+  </androidx.appcompat.widget.AppCompatEditText>
+  <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/text_size_15" android:textColor="@color/white" android:id="@id/btn_commit" android:background="@drawable/shape_fa5b72_bg" android:layout_width="-1" android:layout_height="@dimen/dp_40" android:layout_marginLeft="15dp" android:layout_marginTop="@dimen/dp_50" android:layout_marginRight="15dp" android:text="@string/submit" android:textAllCaps="false" android:textDirection="5" android:layout_marginHorizontal="15dp" style="?attr/0x0101032b">
+  </androidx.appcompat.widget.AppCompatButton>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/layout_egg_rank_list_0" android:layout_width="-1" android:layout_height="-1">
+  <RadioGroup android:orientation="0" android:id="@id/rg_rank" android:padding="@dimen/dp_8" android:layout_width="-1" android:layout_height="-2" app:layout_constraintTop_toTopOf="0">
+    <RadioButton android:id="@id/rb_tab_day" android:checked="true" android:text="@string/today" style="@style/egg_rank_list_indicator_style">
+    </RadioButton>
+    <RadioButton android:id="@id/rb_tab_week" android:text="@string/yesterday" style="@style/egg_rank_list_indicator_style">
+    </RadioButton>
+    <RadioButton android:id="@id/rb_tab_all" android:text="@string/weekly" style="@style/egg_rank_list_indicator_style">
+    </RadioButton>
+  </RadioGroup>
+  <ImageView android:id="@id/iv_divider" android:background="@drawable/bg_egg_rank_list_divider" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_10" android:contentDescription="@res/0x00000000" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/rg_rank">
+  </ImageView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_egg_rank" android:layout_width="-1" android:layout_height="0dp" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/iv_divider">
+  </androidx.recyclerview.widget.RecyclerView>
+</androidx.constraintlayout.widget.ConstraintLayout>

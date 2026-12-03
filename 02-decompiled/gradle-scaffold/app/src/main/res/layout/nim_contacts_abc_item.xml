@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/transparent" android:layout_width="-1" android:layout_height="50dp" android:minHeight="50dp">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_alignParentBottom="true">
+    <TextView android:textSize="13sp" android:textColor="#ff666666" android:gravity="0x11" android:id="@id/tv_nickname" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="5dp" android:text="xxxxxxxxx">
+    </TextView>
+    <View style="@style/horizontal_deep_thick_divider">
+    </View>
+  </LinearLayout>
+</RelativeLayout>

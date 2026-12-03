@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-2" android:layout_height="-2">
+  <CheckBox android:id="@id/test_checkbox_android_button_tint" android:background="?attr/0x01010031" android:layout_width="-2" android:layout_height="-2" android:buttonTint="@color/checkbox_themeable_attribute_color">
+  </CheckBox>
+  <CheckBox android:id="@id/test_checkbox_app_button_tint" android:background="?attr/0x01010031" android:layout_width="-2" android:layout_height="-2" app:buttonTint="@color/checkbox_themeable_attribute_color">
+  </CheckBox>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:hasLine="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:title="@string/room_bg" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:id="@id/tv_custom" android:paddingLeft="@dimen/dp_15" android:paddingTop="@dimen/dp_6" android:paddingRight="@dimen/dp_15" android:paddingBottom="@dimen/dp_6" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_8" android:text="@string/custom_back_image" android:textDirection="5" android:layout_marginEnd="@dimen/dp_11" android:paddingHorizontal="@dimen/dp_15" android:paddingVertical="@dimen/dp_6" app:d_radius="@dimen/dp_20" app:drawableType="0" app:endColor="@color/color_ffff5284" app:layout_constraintBottom_toBottomOf="@id/toolbar" app:layout_constraintEnd_toEndOf="0" app:startColor="@color/color_ffff7e73">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout android:layout_width="-1" android:layout_height="@dimen/dp_0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl_base_refresh" android:layout_width="-1" android:layout_height="-1">
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:padding="@dimen/dp_6" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+      </androidx.recyclerview.widget.RecyclerView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

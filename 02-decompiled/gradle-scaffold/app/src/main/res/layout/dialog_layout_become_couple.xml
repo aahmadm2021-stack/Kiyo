@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x11" android:background="@mipmap/ic_couple_bg" android:layout_width="@dimen/dp_315" android:layout_height="@dimen/dp_350">
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_20" android:textStyle="0x1" android:textColor="@color/color_fffc6dce" android:id="@id/title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_70" android:text="@string/become_cp_title" android:textDirection="5" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@color/color_666666" android:id="@id/tv_rule_content" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_32" android:layout_marginTop="@dimen/dp_10" android:layout_marginRight="@dimen/dp_32" android:text="@string/become_couple_rule_content" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_32" app:layout_constraintTop_toBottomOf="@id/title">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_couple_gift" android:layout_width="@dimen/dp_96" android:layout_height="@dimen/dp_96" app:layout_constraintBottom_toTopOf="@id/tv_confirm" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/tv_rule_content">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_16" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_confirm" android:layout_width="-2" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_32" android:minWidth="@dimen/dp_140" android:text="@string/ensure" android:textDirection="5" app:d_radius="@dimen/dp_20" app:drawableType="0" app:endColor="@color/color_FFE99A29" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:startColor="@color/color_FFFFC876">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

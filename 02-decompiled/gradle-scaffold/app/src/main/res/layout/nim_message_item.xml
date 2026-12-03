@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:padding="6dp" android:layout_width="-1" android:layout_height="-2">
+  <TextView android:textSize="@dimen/text_size_11" android:textColor="#ff999999" android:id="@id/message_item_time" android:paddingLeft="7dp" android:paddingRight="7dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/bubble_time_layout_margin_top" android:layout_marginBottom="@dimen/bubble_time_layout_margin_bottom" android:layout_centerHorizontal="true" android:textDirection="5" android:paddingHorizontal="7dp">
+  </TextView>
+  <com.netease.nim.uikit.team.ui.SquareImageView android:id="@id/message_item_portrait_left" android:visibility="2" android:layout_width="@dimen/avatar_size_in_session" android:layout_height="@dimen/avatar_size_in_session" android:layout_below="@id/message_item_time" android:layout_marginEnd="@dimen/bubble_head_margin_horizontal" android:layout_alignParentStart="true">
+  </com.netease.nim.uikit.team.ui.SquareImageView>
+  <com.netease.nim.uikit.team.ui.SquareImageView android:id="@id/message_item_portrait_right" android:visibility="2" android:layout_width="@dimen/avatar_size_in_session" android:layout_height="@dimen/avatar_size_in_session" android:layout_below="@id/message_item_time" android:layout_marginStart="@dimen/bubble_head_margin_horizontal" android:layout_alignParentEnd="true">
+  </com.netease.nim.uikit.team.ui.SquareImageView>
+  <LinearLayout android:orientation="0" android:id="@id/message_item_name_layout" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="15dp" android:layout_below="@id/message_item_time" android:layout_toStartOf="@id/message_item_portrait_right" android:layout_toEndOf="@id/message_item_portrait_left">
+    <ImageView android:id="@id/message_item_name_icon" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="3dp" android:contentDescription="@res/0x00000000" android:layout_marginEnd="3dp">
+    </ImageView>
+    <TextView android:textSize="@dimen/text_size_12" android:textColor="#ff000000" android:ellipsize="3" android:gravity="0x10" android:id="@id/message_item_nickname" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="-3dp" android:layout_marginBottom="3dp" android:maxWidth="160dp" android:singleLine="true" android:textDirection="5">
+    </TextView>
+  </LinearLayout>
+  <FrameLayout android:layout_width="-1" android:layout_height="-1" android:layout_below="@id/message_item_name_layout" android:layout_toStartOf="@id/message_item_portrait_right" android:layout_toEndOf="@id/message_item_portrait_left">
+    <LinearLayout android:gravity="0x50" android:orientation="0" android:id="@id/message_item_body" android:background="@res/0x0106000d" android:layout_width="-2" android:layout_height="-2">
+      <ProgressBar android:layout_gravity="0x11" android:id="@id/message_item_progress" android:visibility="2" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginLeft="2dp" android:layout_marginRight="2dp" android:indeterminate="true" android:indeterminateDrawable="@drawable/nim_progress_small_white" android:layout_marginHorizontal="2dp">
+      </ProgressBar>
+      <ImageView android:layout_gravity="0x10" android:id="@id/message_item_alert" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="2dp" android:layout_marginRight="2dp" android:src="@drawable/nim_ic_failed" android:contentDescription="@res/0x00000000" android:layout_marginHorizontal="2dp">
+      </ImageView>
+      <include layout="@layout/nim_read_recipt_layout">
+      </include>
+      <FrameLayout android:layout_gravity="0x11" android:id="@id/message_item_content" android:background="@res/0x0106000d" android:layout_width="-2" android:layout_height="-2">
+      </FrameLayout>
+    </LinearLayout>
+  </FrameLayout>
+</RelativeLayout>

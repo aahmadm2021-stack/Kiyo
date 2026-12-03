@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_44" android:layout_marginLeft="@dimen/dp_5" android:layout_marginRight="@dimen/dp_5" android:layout_marginHorizontal="@dimen/dp_5">
+  <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x50" android:id="@id/iv_empty_seat" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_32" android:layout_marginBottom="@dimen/dp_3">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x50" android:id="@id/iv_avatar" android:visibility="2" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_32" android:layout_marginBottom="@dimen/dp_3">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x50" android:id="@id/iv_headwear" android:layout_width="-2" android:layout_height="-2">
+  </androidx.appcompat.widget.AppCompatImageView>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+  <translate android:interpolator="@res/0x010a000b" android:duration="300" android:fromYDelta="257" android:toYDelta="1">
+  </translate>
+</set>

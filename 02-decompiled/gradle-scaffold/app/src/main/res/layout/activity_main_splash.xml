@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/activity_main_splash_0" android:layout_width="-1" android:layout_height="-1">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:orientation="1" android:id="@id/iv_activity" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.opensource.svgaplayer.SVGAImageView android:id="@id/svga_activity" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" app:clearsAfterDetached="true" app:clearsAfterStop="true">
+  </com.opensource.svgaplayer.SVGAImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textColor="@color/white" android:gravity="0x11" android:layout_gravity="0x800005" android:id="@id/tv_skip" android:paddingLeft="@dimen/dp_11" android:paddingTop="@dimen/dp_7" android:paddingRight="@dimen/dp_11" android:paddingBottom="@dimen/dp_7" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_56" android:includeFontPadding="false" android:textDirection="5" android:layout_marginEnd="@dimen/dp_12" android:paddingHorizontal="@dimen/dp_11" android:paddingVertical="@dimen/dp_7" app:d_radius="@dimen/dp_6" app:drawableType="0" app:solidColor="@color/black_transparent_30">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</FrameLayout>

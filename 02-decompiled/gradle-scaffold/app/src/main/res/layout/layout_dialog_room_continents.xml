@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x50" android:id="@id/swipe_refresh" android:tag="layout/layout_dialog_room_continents_0" android:background="@drawable/shape_room_continents" android:layout_width="-1" android:layout_height="@dimen/dp_350">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+    <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="-1" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_10">
+    </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+    <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewpager" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+    </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+  </LinearLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

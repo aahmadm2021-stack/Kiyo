@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:orientation="1" android:paddingLeft="@dimen/dp_12" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_14" android:layout_width="-1" android:layout_height="-2" android:animateLayoutChanges="true" android:paddingHorizontal="@dimen/dp_12">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/item_pic_iv" android:layout_width="@dimen/dp_52" android:layout_height="@dimen/dp_52" android:layout_marginTop="@dimen/dp_5" android:scaleType="7" android:layout_centerHorizontal="true" android:contentDescription="@res/0x00000000">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/tv_hide_background" android:visibility="2" android:layout_width="@dimen/dp_64" android:layout_height="@dimen/dp_64" android:layout_centerHorizontal="true" app:d_radius="@dimen/dp_6" app:drawableType="0" app:solidColor="@color/black_transparent_10">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_lock" android:visibility="2" android:layout_width="@dimen/dp_14" android:layout_height="@dimen/dp_14" android:layout_marginTop="@dimen/dp_25" android:src="@mipmap/ic_gift_wall_item_lock" android:layout_centerHorizontal="true">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_9" android:textStyle="0x1" android:textColor="@color/selector_gift_wall_edit_gift_name" android:ellipsize="3" android:gravity="0x11" android:id="@id/gift_name_tv" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_70" android:lines="1" android:includeFontPadding="false" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/ck_hide_state" android:background="@res/0x00000000" android:padding="@dimen/dp_0" android:clickable="false" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="-11dp" android:button="@drawable/selector_gift_wall_edit_check" android:layout_alignBottom="@id/item_pic_iv" android:layout_marginEnd="-7dp" android:layout_alignEnd="@id/item_pic_iv">
+  </androidx.appcompat.widget.AppCompatCheckBox>
+</RelativeLayout>

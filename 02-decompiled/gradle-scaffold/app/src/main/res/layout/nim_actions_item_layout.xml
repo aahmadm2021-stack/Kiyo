@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x1" android:orientation="1" android:layout_width="-2" android:layout_height="-2">
+  <ImageView android:id="@id/imageView" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="@dimen/input_panel_image_margin_top" android:layout_marginBottom="@dimen/input_panel_image_margin_bottom" android:contentDescription="@string/empty">
+  </ImageView>
+  <TextView android:textSize="11sp" android:textColor="@color/color_black_333333" android:id="@id/textView" android:layout_width="-2" android:layout_height="-2">
+  </TextView>
+</LinearLayout>

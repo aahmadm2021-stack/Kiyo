@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:id="@id/layout_coordinator" android:tag="layout/activity_modify_info_0" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:hasLine="true" app:hasRightTitle="true" app:rightTitle="@string/save" app:rightTitleColor="@color/color_999999" app:rightTitleSize="@dimen/text_size_16" app:title="@string/app_name" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <androidx.cardview.widget.CardView android:layout_width="-1" android:layout_height="-2" android:layout_margin="8dp" app:cardCornerRadius="8dp" app:cardElevation="3dp">
+    <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/text_size_14" android:textColor="@color/color_333333" android:gravity="0x800003" android:id="@id/et_content" android:background="@color/white" android:paddingLeft="@dimen/dp_20" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_20" android:paddingBottom="@dimen/dp_10" android:layout_width="-1" android:layout_height="@dimen/dp_100" android:maxLength="200" android:textDirection="5" android:textAlignment="5" android:paddingHorizontal="@dimen/dp_20" android:paddingVertical="@dimen/dp_10">
+    </androidx.appcompat.widget.AppCompatEditText>
+    <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/dp_14" android:textColor="@color/color_333333" android:gravity="0x800013" android:id="@id/et_content_nick" android:background="@color/white" android:visibility="2" android:layout_width="-1" android:layout_height="@dimen/dp_45" android:singleLine="true" android:textDirection="5" android:textAlignment="5" android:paddingStart="@dimen/dp_20" android:paddingEnd="@dimen/dp_0">
+    </androidx.appcompat.widget.AppCompatEditText>
+  </androidx.cardview.widget.CardView>
+  <View android:background="@color/common_divider_color" android:layout_width="-1" android:layout_height="@dimen/dp_1">
+  </View>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x50" android:tag="layout/layout_dialog_multi_micro_apply_0" android:layout_width="-1" android:layout_height="@dimen/dp_400">
+  <com.juxiao.androidx.widget.DrawableTextView android:layout_width="-1" android:layout_height="-1" app:drawableType="0" app:leftTopRadius="@dimen/dp_18" app:rightTopRadius="@dimen/dp_18">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_title" android:layout_width="-1" android:layout_height="-2" android:src="@mipmap/ic_multi_micro_apply_title" android:scaleType="1" android:adjustViewBounds="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_seats_settings" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_9" android:src="@mipmap/ic_multi_micro_apply_setting" android:layout_marginEnd="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="@id/iv_title" app:layout_constraintEnd_toEndOf="@id/iv_title" app:layout_constraintTop_toTopOf="@id/iv_title">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="-2" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_9" android:layout_marginStart="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="@id/iv_title" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="@id/iv_title">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewpager" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/iv_title">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</androidx.constraintlayout.widget.ConstraintLayout>

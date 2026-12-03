@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<paths>
+  <external-path name="beta_external_path" path="Download/">
+  </external-path>
+  <external-path name="beta_external_files_path" path="Android/data/">
+  </external-path>
+  <root-path name="camera_photos" path="">
+  </root-path>
+</paths>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.recyclerview.widget.RecyclerView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/rv_list" android:background="@drawable/shape_white_r_10" android:layout_width="@dimen/dp_140" android:layout_height="-2" android:textDirection="5">
+</androidx.recyclerview.widget.RecyclerView>

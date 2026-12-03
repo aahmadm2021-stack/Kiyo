@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/dp_140" android:layout_height="@dimen/dp_45">
+  <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/color_80555555" android:ellipsize="3" android:gravity="0x10" android:id="@id/tv_area_name" android:paddingLeft="@dimen/dp_16" android:paddingRight="@dimen/dp_16" android:layout_width="@dimen/dp_140" android:layout_height="@dimen/dp_44" android:lines="1" android:includeFontPadding="false" android:textDirection="5" android:paddingHorizontal="@dimen/dp_16">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <View android:layout_gravity="0x50" android:id="@id/view_divider" android:background="@color/color_1A555555" android:visibility="2" android:layout_width="-1" android:layout_height="@dimen/dp_half">
+  </View>
+</FrameLayout>

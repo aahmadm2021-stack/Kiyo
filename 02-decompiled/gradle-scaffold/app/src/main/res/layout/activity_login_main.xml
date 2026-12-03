@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/activity_login_main_0" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.international.widget.video.FixedTextureView android:id="@id/videoView" android:layout_width="-1" android:layout_height="-1">
+  </com.juxiao.androidx.international.widget.video.FixedTextureView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_contact_us" android:paddingLeft="@dimen/dp_10" android:paddingTop="@dimen/dp_7" android:paddingRight="@dimen/dp_10" android:paddingBottom="@dimen/dp_7" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_60" android:text="@string/wallet_call_us" android:includeFontPadding="false" android:layout_marginEnd="@dimen/dp_15" android:paddingHorizontal="@dimen/dp_10" android:paddingVertical="@dimen/dp_7" app:d_radius="@dimen/dp_16" app:drawableType="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:solidColor="@color/black_transparent_50">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_width="@dimen/dp_197" android:layout_height="@dimen/dp_68" android:layout_marginTop="@dimen/dp_158" android:src="@mipmap/launch_login_logo_title" android:layout_centerHorizontal="true" android:contentDescription="@res/0x00000000" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <FrameLayout android:id="@id/iv_login_google" android:background="@drawable/bg_gg_login_bt" android:layout_width="0dp" android:layout_height="@dimen/dp_56" android:layout_marginBottom="@dimen/dp_24" app:layout_constraintBottom_toTopOf="@id/iv_login_facebook" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintWidth_max="@dimen/dp_290">
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x800013" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_28" android:layout_marginLeft="@dimen/dp_14" android:src="@mipmap/ic_login_google" android:contentDescription="@res/0x00000000">
+    </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/color_333333" android:layout_gravity="0x11" android:layout_width="-2" android:layout_height="-2" android:text="Google">
+    </TextView>
+  </FrameLayout>
+  <FrameLayout android:id="@id/iv_login_facebook" android:background="@drawable/bg_fb_login_bt" android:visibility="2" android:layout_width="0dp" android:layout_height="@dimen/dp_56" android:layout_marginBottom="@dimen/dp_24" app:layout_constraintBottom_toTopOf="@id/ll_or" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintWidth_max="@dimen/dp_290">
+    <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x800013" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_28" android:layout_marginLeft="@dimen/dp_14" android:src="@mipmap/ic_login_face_book" android:contentDescription="@res/0x00000000">
+    </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/white" android:layout_gravity="0x11" android:layout_width="-2" android:layout_height="-2" android:text="Facebook">
+    </TextView>
+  </FrameLayout>
+  <LinearLayout android:gravity="0x10" android:id="@id/ll_or" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_24" app:layout_constraintBottom_toTopOf="@id/iv_login_phone" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+    <View android:background="@color/white" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_1">
+    </View>
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/white" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_20" android:layout_marginRight="@dimen/dp_20" android:text="OR" android:layout_marginHorizontal="@dimen/dp_20">
+    </TextView>
+    <View android:background="@color/white" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_1">
+    </View>
+  </LinearLayout>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x800005" android:id="@id/iv_login_phone" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_40" android:src="@mipmap/ic_login_phone" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toTopOf="@id/tv_agreement_start" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_10" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_agreement_start" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_15" android:layout_marginRight="@dimen/dp_15" android:layout_marginBottom="@dimen/dp_48" android:text="@string/agreement_start_tips" android:layout_marginHorizontal="@dimen/dp_15" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintHorizontal_chainStyle="2">
+  </androidx.appcompat.widget.AppCompatTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

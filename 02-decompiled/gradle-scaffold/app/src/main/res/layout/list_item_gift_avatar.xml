@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/avatar_container" android:layout_width="@dimen/dp_36" android:layout_height="@dimen/dp_32">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/iv_avatar" android:padding="@dimen/dp_half" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_centerInParent="true" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="#fff7b73b">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+  <androidx.appcompat.widget.AppCompatCheckBox android:gravity="0x11" android:id="@id/ck_pos_owner" android:background="@drawable/selector_gift_member_mic_owner" android:visibility="2" android:clickable="false" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:layout_marginTop="@dimen/dp_3" android:button="@res/0x00000000" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/dp_3" android:layout_alignParentEnd="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0">
+  </androidx.appcompat.widget.AppCompatCheckBox>
+  <androidx.appcompat.widget.AppCompatCheckBox android:textSize="8sp" android:textColor="@color/selector_gift_avatar_list_username" android:gravity="0x11" android:id="@id/cb_member_select" android:background="@drawable/selector_send_gift_people" android:visibility="2" android:clickable="false" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:button="@res/0x00000000" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+  </androidx.appcompat.widget.AppCompatCheckBox>
+</RelativeLayout>

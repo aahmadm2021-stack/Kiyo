@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_bg" android:tag="layout/layout_rank_top_three_card_view_0" android:layout_width="-1" android:layout_height="-1" android:scaleType="6">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:ellipsize="3" android:id="@id/tv" android:tag="layout/layout_rank_top_three_card_view_1" android:layout_width="0dp" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_6" android:layout_marginRight="@dimen/dp_10" android:lines="1" android:textAlignment="5" android:layout_marginHorizontal="@dimen/dp_10" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </TextView>
+  <com.google.android.material.imageview.ShapeableImageView android:id="@id/iv2" android:tag="layout/layout_rank_top_three_card_view_2" android:layout_width="@dimen/dp_25" android:layout_height="@dimen/dp_25" android:layout_marginBottom="@dimen/dp_6" android:layout_marginStart="@dimen/dp_13" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle">
+  </com.google.android.material.imageview.ShapeableImageView>
+  <com.google.android.material.imageview.ShapeableImageView android:id="@id/iv1" android:tag="layout/layout_rank_top_three_card_view_3" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_28" android:layout_marginBottom="@dimen/dp_5" android:layout_marginStart="@dimen/dp_41" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle">
+  </com.google.android.material.imageview.ShapeableImageView>
+  <com.google.android.material.imageview.ShapeableImageView android:id="@id/iv3" android:tag="layout/layout_rank_top_three_card_view_4" android:layout_width="@dimen/dp_25" android:layout_height="@dimen/dp_25" android:layout_marginBottom="@dimen/dp_6" android:layout_marginStart="@dimen/dp_73" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle">
+  </com.google.android.material.imageview.ShapeableImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_crown3" android:tag="layout/layout_rank_top_three_card_view_5" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_32" android:scaleType="6" app:layout_constraintBottom_toBottomOf="@id/iv3" app:layout_constraintEnd_toEndOf="@id/iv3" app:layout_constraintStart_toStartOf="@id/iv3" app:layout_constraintTop_toTopOf="@id/iv3">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_crown2" android:tag="layout/layout_rank_top_three_card_view_6" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_32" android:scaleType="6" app:layout_constraintBottom_toBottomOf="@id/iv2" app:layout_constraintEnd_toEndOf="@id/iv2" app:layout_constraintStart_toStartOf="@id/iv2" app:layout_constraintTop_toTopOf="@id/iv2">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_crown1" android:tag="layout/layout_rank_top_three_card_view_7" android:layout_width="@dimen/dp_34" android:layout_height="@dimen/dp_34" android:scaleType="6" app:layout_constraintBottom_toBottomOf="@id/iv1" app:layout_constraintEnd_toEndOf="@id/iv1" app:layout_constraintStart_toStartOf="@id/iv1" app:layout_constraintTop_toTopOf="@id/iv1">
+  </androidx.appcompat.widget.AppCompatImageView>
+</merge>

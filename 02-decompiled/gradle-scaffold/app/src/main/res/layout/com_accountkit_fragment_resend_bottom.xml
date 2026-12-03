@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/AccountKit.Container">
+  <TextView android:id="@id/com_accountkit_accountkit_verify_number" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_code_sent_to" android:drawableLeft="@drawable/com_accountkit_device" android:drawableStart="@drawable/com_accountkit_device" style="@style/AccountKit.ButtonWithIcon">
+  </TextView>
+  <Space android:layout_width="-1" android:layout_height="@dimen/com_accountkit_space_medium">
+  </Space>
+  <TextView android:id="@id/com_accountkit_check_inbox_prompt" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_resend_check_sms" style="@style/AccountKit.ButtonWithIcon">
+  </TextView>
+  <Space android:layout_width="-1" android:layout_height="@dimen/com_accountkit_space_medium">
+  </Space>
+  <Button android:id="@id/com_accountkit_resend_button" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_button_resend_sms" style="@style/AccountKit.Button">
+  </Button>
+  <TextView android:textSize="16sp" android:gravity="0x800003" android:id="@id/com_accountkit_send_in_fb_button" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/com_accountkit_space_medium" android:text="@string/com_accountkit_button_send_code_in_fb" android:drawableLeft="@drawable/com_accountkit_code_fb_container" android:drawableStart="@drawable/com_accountkit_code_fb_container" style="@style/AccountKit.ButtonWithIcon">
+  </TextView>
+  <TextView android:textSize="16sp" android:gravity="0x800003" android:id="@id/com_accountkit_switch_method" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/com_accountkit_space_medium" android:layout_marginBottom="@dimen/com_accountkit_space_medium" style="@style/AccountKit.ButtonWithIcon">
+  </TextView>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

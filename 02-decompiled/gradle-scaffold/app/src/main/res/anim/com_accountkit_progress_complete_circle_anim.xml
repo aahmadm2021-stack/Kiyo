@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="@res/0x010a0005" android:shareInterpolator="false" android:ordering="1">
+  <objectAnimator android:duration="@res/0x010e0002" android:valueFrom="#00000000" android:valueTo="#ff000000" android:propertyName="fillColor">
+  </objectAnimator>
+</set>

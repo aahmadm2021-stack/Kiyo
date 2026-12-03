@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<View xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/timepicker_line" android:layout_width="@dimen/picker_line_width" android:layout_height="-1" android:layout_marginTop="@dimen/picker_line_mar" android:layout_marginBottom="@dimen/picker_line_mar">
+</View>

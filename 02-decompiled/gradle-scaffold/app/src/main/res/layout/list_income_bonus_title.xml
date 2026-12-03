@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:textColor="@color/color_666666" android:gravity="0x800013" android:id="@id/tv_date" android:background="@color/color_ffF5F3F6" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="-1" android:layout_height="@dimen/bill_item_time" android:layout_centerVertical="true" android:paddingHorizontal="@dimen/dp_10">
+</TextView>

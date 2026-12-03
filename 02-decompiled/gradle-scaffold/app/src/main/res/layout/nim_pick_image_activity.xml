@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="@color/transparent" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:visibility="2" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+</LinearLayout>

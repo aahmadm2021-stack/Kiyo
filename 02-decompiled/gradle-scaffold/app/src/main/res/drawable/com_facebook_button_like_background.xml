@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_pressed="true">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/com_facebook_button_corner_radius">
+      </corners>
+      <solid android:color="@color/com_facebook_button_background_color_pressed">
+      </solid>
+    </shape>
+  </item>
+  <item android:state_focused="false" android:state_enabled="false">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/com_facebook_button_corner_radius">
+      </corners>
+      <solid android:color="@color/com_facebook_button_background_color_disabled">
+      </solid>
+    </shape>
+  </item>
+  <item>
+    <shape android:shape="0">
+      <corners android:radius="@dimen/com_facebook_button_corner_radius">
+      </corners>
+      <solid android:color="@color/com_facebook_button_background_color">
+      </solid>
+    </shape>
+  </item>
+</selector>

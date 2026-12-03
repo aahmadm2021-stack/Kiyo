@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/fragment_layout_room_level_info_0" android:paddingLeft="@dimen/dp_20" android:paddingRight="@dimen/dp_20" android:layout_width="-1" android:layout_height="-1" android:paddingHorizontal="@dimen/dp_20">
+  <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-2">
+    <TextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/title" android:layout_width="-1" android:layout_height="-2" app:layout_constraintTop_toTopOf="0">
+    </TextView>
+    <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_14" android:textColor="@color/color_80FFFFFF" android:id="@id/content" android:padding="@dimen/dp_8" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_8" android:minHeight="@dimen/dp_65" app:d_radius="@dimen/dp_12" app:drawableType="0" app:layout_constraintTop_toBottomOf="@id/title" app:solidColor="@color/black_transparent_20">
+    </com.juxiao.androidx.widget.DrawableTextView>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/gp_level" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_9" app:layout_constraintTop_toBottomOf="@id/content">
+      <com.juxiao.androidx.widget.DrawableTextView android:id="@id/bg_level" android:layout_width="-1" android:layout_height="0dp" android:layout_marginTop="@dimen/dp_27" app:d_radius="@dimen/dp_12" app:drawableType="2" app:endColor="@color/color_FF4079FF" app:layout_constraintBottom_toBottomOf="@id/progress_value" app:layout_constraintTop_toTopOf="0" app:startColor="@color/color_FF973FFC">
+      </com.juxiao.androidx.widget.DrawableTextView>
+      <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/ic_level" android:layout_width="@dimen/dp_100" android:layout_height="@dimen/dp_100" android:layout_marginEnd="@dimen/dp_12" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0">
+      </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+      <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/tv_level" android:paddingLeft="@dimen/dp_9" android:paddingRight="@dimen/dp_9" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_49" android:layout_marginStart="@dimen/dp_12" android:paddingHorizontal="@dimen/dp_9" app:d_radius="@dimen/dp_6" app:drawableType="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:solidColor="@color/color_4FFFFFFF">
+      </com.juxiao.androidx.widget.DrawableTextView>
+      <androidx.appcompat.widget.AppCompatSeekBar android:id="@id/seek_bar" android:layout_width="0dp" android:layout_height="@dimen/dp_14" android:layout_marginTop="@dimen/dp_8" android:max="100" android:progress="0" android:progressDrawable="@drawable/bg_room_level_task_seek_bar" android:thumb="@res/0x00000000" android:paddingStart="0dp" android:paddingEnd="0dp" android:layout_marginEnd="@dimen/dp_11" android:splitTrack="false" android:min="0" app:layout_constraintEnd_toStartOf="@id/ic_level" app:layout_constraintStart_toStartOf="@id/tv_level" app:layout_constraintTop_toBottomOf="@id/tv_level">
+      </androidx.appcompat.widget.AppCompatSeekBar>
+      <TextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/progress_value" android:paddingBottom="@dimen/dp_12" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_8" app:layout_constraintStart_toStartOf="@id/seek_bar" app:layout_constraintTop_toBottomOf="@id/seek_bar">
+      </TextView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

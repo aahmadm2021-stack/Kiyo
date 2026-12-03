@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="65dp">
+  <ImageView android:id="@id/iv_left_icon" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/icon_bills_gift" android:layout_centerVertical="true" android:layout_marginStart="@dimen/bill_item_view_margin_start">
+  </ImageView>
+  <TextView android:textSize="@dimen/bill_item_view_text_size" android:textColor="@color/color_333333" android:id="@id/tv_item_text" android:layout_width="-2" android:layout_height="-2" android:text="密聊记录" android:layout_centerVertical="true" android:layout_marginStart="24dp" android:layout_toEndOf="@id/iv_left_icon">
+  </TextView>
+  <ImageView android:id="@id/iv_arrow_right" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/arrow_right" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/bill_item_view_margin_end" android:layout_alignParentEnd="true">
+  </ImageView>
+  <include android:id="@id/view_line" android:layout_width="-1" android:layout_height="@dimen/bill_item_view_under_line_height" android:layout_alignParentBottom="true" android:layout_alignStart="@id/iv_left_icon" layout="@layout/layout_common_divider">
+  </include>
+</merge>

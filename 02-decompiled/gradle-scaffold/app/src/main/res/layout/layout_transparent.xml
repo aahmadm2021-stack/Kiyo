@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/content_layout" android:tag="layout/layout_transparent_0" android:background="@res/0x0106000d" android:layout_width="-1" android:layout_height="-1">
+</FrameLayout>

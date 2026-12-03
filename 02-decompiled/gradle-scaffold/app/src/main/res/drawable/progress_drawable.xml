@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:id="@res/0x01020000" android:drawable="@color/white">
+  </item>
+  <item android:id="@res/0x0102000f" android:drawable="@color/white">
+  </item>
+  <item android:id="@res/0x0102000d">
+    <clip>
+      <shape>
+        <solid android:color="@color/appColor">
+        </solid>
+      </shape>
+    </clip>
+  </item>
+</layer-list>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/white" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:layout_width="-1" android:layout_height="-1">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+      <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+      </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:background="@color/transparent" android:layout_width="-1" android:layout_height="-1" android:layout_above="@id/rlCtrl" android:layout_below="@id/app_bar_layout">
+      <ListView android:id="@id/contact_list_view" android:scrollbars="0x0" android:nextFocusLeft="@id/contact_select_back" android:nextFocusRight="@id/btnAlSelected" android:nextFocusUp="@id/contact_select_back" android:layout_width="-1" android:layout_height="-1" android:listSelector="@color/transparent" android:cacheColorHint="@color/white" android:divider="@color/transparent" android:layout_toLeftOf="@id/liv_index" style="@style/list_view">
+      </ListView>
+      <ImageView android:id="@id/img_hit_letter" android:background="@drawable/nim_contact_hit_letter_bg" android:padding="40dp" android:visibility="1" android:layout_width="-2" android:layout_height="-2" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:contentDescription="@string/empty">
+      </ImageView>
+      <TextView android:textSize="40sp" android:textColor="#ffffffff" android:id="@id/tv_hit_letter" android:visibility="1" android:layout_width="-2" android:layout_height="-2" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+      </TextView>
+      <com.netease.nim.uikit.common.ui.liv.LetterIndexView android:id="@id/liv_index" android:background="#00000000" android:layout_width="15dp" android:layout_height="-1" android:layout_alignParentRight="true">
+      </com.netease.nim.uikit.common.ui.liv.LetterIndexView>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rlCtrl" android:background="#ff3c3c3c" android:visibility="0" android:layout_width="-1" android:layout_height="-2" android:minHeight="55dp" android:layout_alignParentBottom="true">
+      <Button android:enabled="false" android:textSize="14sp" android:textColor="@color/white" android:id="@id/btnSelect" android:background="@drawable/nim_message_button_bottom_send_selector" android:paddingLeft="8dp" android:paddingRight="8dp" android:visibility="0" android:layout_width="-2" android:layout_height="34dp" android:layout_marginLeft="6dp" android:layout_marginRight="6dp" android:text="确定(0)" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+      </Button>
+      <HorizontalScrollView android:id="@id/contact_select_area" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-2" android:fillViewport="true" android:layout_toLeftOf="@id/btnSelect" android:layout_centerVertical="true">
+        <LinearLayout android:orientation="0" android:paddingLeft="6dp" android:paddingRight="6dp" android:layout_width="-2" android:layout_height="-2">
+          <GridView android:gravity="0x11" android:layout_gravity="0x10" android:id="@id/contact_select_area_grid" android:paddingTop="6dp" android:layout_width="-2" android:layout_height="-2" android:listSelector="@res/0x0106000d" android:horizontalSpacing="0dp" android:verticalSpacing="0dp" style="@style/grid_view">
+          </GridView>
+        </LinearLayout>
+      </HorizontalScrollView>
+    </RelativeLayout>
+  </RelativeLayout>
+</FrameLayout>

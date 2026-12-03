@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+  <solid android:color="@res/0x0106000b">
+  </solid>
+  <corners android:topLeftRadius="@dimen/com_facebook_auth_dialog_corner_radius_oversized" android:topRightRadius="@dimen/com_facebook_auth_dialog_corner_radius_oversized" android:bottomLeftRadius="@dimen/com_facebook_auth_dialog_corner_radius" android:bottomRightRadius="@dimen/com_facebook_auth_dialog_corner_radius">
+  </corners>
+</shape>

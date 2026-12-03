@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x50" android:layout_width="-1" android:layout_height="@dimen/dp_300">
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/tv_background" android:layout_width="-1" android:layout_height="-1" app:drawableType="0" app:leftTopRadius="@dimen/dp_16" app:rightTopRadius="@dimen/dp_16">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_title" android:layout_width="-1" android:layout_height="-2" android:src="@mipmap/ic_room_hour_rank_title" android:scaleType="1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close" android:padding="@dimen/dp_16" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_4" android:src="@mipmap/ic_room_hour_rank_close" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_22" android:textStyle="0x1" android:textColor="#fffc7870" android:id="@id/tv_title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_20" android:text="@string/hourly_board_rule" android:textDirection="5" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textColor="#cc212836" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginLeft="@dimen/dp_15" android:layout_marginTop="@dimen/dp_24" android:layout_marginRight="@dimen/dp_15" android:text="@string/hourly_board_rule_content" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_15" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/tv_title">
+  </androidx.appcompat.widget.AppCompatTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

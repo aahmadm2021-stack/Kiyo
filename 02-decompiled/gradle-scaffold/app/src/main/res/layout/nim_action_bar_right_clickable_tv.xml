@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x10" android:layout_gravity="0x800015" android:orientation="1" android:layout_width="-2" android:layout_height="-2" android:minHeight="@dimen/action_bar_height" android:paddingEnd="10dp">
+  <TextView android:textSize="14sp" android:textColor="@color/color_green_text_view_selector" android:gravity="0x11" android:id="@id/action_bar_right_clickable_textview" android:background="@drawable/nim_message_button_bottom_send_selector" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="-2" android:layout_height="-2">
+  </TextView>
+</LinearLayout>

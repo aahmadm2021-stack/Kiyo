@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/color_b160f6" app:leftImgRes="@drawable/arrow_left_white" app:title="@string/gift_rank_contribution" app:titleColor="@color/white" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/indicator" android:background="@color/color_b160f6" android:layout_width="-1" android:layout_height="@dimen/dp_50">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewpager" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</LinearLayout>

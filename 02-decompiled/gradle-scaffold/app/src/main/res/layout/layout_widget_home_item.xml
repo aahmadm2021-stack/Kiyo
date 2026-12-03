@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2">
+  <androidx.cardview.widget.CardView android:layout_width="-1" android:layout_height="-2" android:layout_margin="@dimen/dp_7" android:elevation="0dp" app:cardCornerRadius="@dimen/dp_7" app:cardElevation="0dp" app:cardUseCompatPadding="false" app:contentPadding="0dp">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-2">
+      <androidx.appcompat.widget.AppCompatImageView android:id="@id/avatar_bg_iv" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:scaleType="6" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintDimensionRatio="164:180" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+      </androidx.appcompat.widget.AppCompatImageView>
+      <com.ruffian.library.widget.RView android:layout_width="0dp" android:layout_height="@dimen/dp_80" app:background_normal="@array/bg_home_item" app:gradient_orientation="4" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv" app:layout_constraintTop_toTopOf="@id/avatar_bg_iv">
+      </com.ruffian.library.widget.RView>
+      <com.ruffian.library.widget.RView android:layout_width="0dp" android:layout_height="@dimen/dp_80" app:background_normal="@array/bg_home_item" app:gradient_orientation="0" app:layout_constraintBottom_toBottomOf="@id/avatar_bg_iv" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv">
+      </com.ruffian.library.widget.RView>
+      <LinearLayout android:gravity="0x10" android:orientation="0" android:layout_width="0dp" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_3" android:layout_marginHorizontal="@dimen/dp_12" app:layout_constraintBottom_toTopOf="@id/tv_user_title" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv">
+        <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/iv_national_flag" android:visibility="2" android:layout_width="@dimen/dp_26" android:layout_height="@dimen/dp_16" android:scaleType="1" android:layout_marginEnd="@dimen/dp_8" app:layout_constraintBottom_toBottomOf="@id/avatar_bg_iv" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv" app:shapeAppearance="@style/ShapeableImageViewCorner2Style" app:strokeColor="@color/color_fff2f2f2" app:strokeWidth="@dimen/dp_half">
+        </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_16" android:textColor="@color/white" android:ellipsize="3" android:id="@id/tv_user_nick" android:layout_width="-2" android:layout_height="-2" android:maxWidth="@dimen/dp_100" android:maxLines="1" android:includeFontPadding="false" android:textDirection="5">
+        </androidx.appcompat.widget.AppCompatTextView>
+      </LinearLayout>
+      <com.ruffian.library.widget.RLinearLayout android:gravity="0x11" android:orientation="0" android:id="@id/rl_tag" android:paddingTop="2dp" android:paddingBottom="2dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_4" android:paddingStart="@dimen/dp_2" android:paddingEnd="@dimen/dp_5" android:layout_marginEnd="@dimen/dp_8" android:paddingVertical="2dp" app:background_normal="@color/black_transparent_20" app:corner_radius="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="@id/avatar_bg_iv" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv">
+        <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_room_tag" android:layout_width="-2" android:layout_height="@dimen/dp_12" android:scaleType="1" android:adjustViewBounds="true" android:contentDescription="@res/0x00000000">
+        </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_12" android:textColor="@color/common_color_11" android:id="@id/countTv" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="@dimen/dp_3">
+        </androidx.appcompat.widget.AppCompatTextView>
+      </com.ruffian.library.widget.RLinearLayout>
+      <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:ellipsize="4" android:id="@id/tv_user_title" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_4" android:singleLine="true" android:includeFontPadding="false" android:marqueeRepeatLimit="-1" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="@id/rl_tag" app:layout_constraintEnd_toStartOf="@id/rl_tag" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv" app:layout_constraintTop_toTopOf="@id/rl_tag">
+      </androidx.appcompat.widget.AppCompatTextView>
+      <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_game_badge" android:visibility="2" android:layout_width="@dimen/dp_42" android:layout_height="@dimen/dp_42" android:layout_marginTop="@dimen/dp_6" android:contentDescription="@res/0x00000000" android:layout_marginEnd="@dimen/dp_6" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv" app:layout_constraintTop_toTopOf="@id/avatar_bg_iv">
+      </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+      <Space android:id="@id/space_top" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_10" android:layout_marginStart="@dimen/dp_10" app:layout_constraintStart_toStartOf="@id/avatar_bg_iv" app:layout_constraintTop_toTopOf="@id/avatar_bg_iv">
+      </Space>
+      <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_level" android:visibility="2" android:layout_width="@dimen/dp_32" android:layout_height="@dimen/dp_32" android:contentDescription="@res/0x00000000" app:layout_constraintStart_toStartOf="@id/space_top" app:layout_constraintTop_toTopOf="@id/space_top">
+      </androidx.appcompat.widget.AppCompatImageView>
+      <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_pk" android:visibility="2" android:layout_width="@dimen/dp_28" android:layout_height="@dimen/dp_28" android:src="@mipmap/ic_pk" android:contentDescription="@res/0x00000000" android:layout_marginStart="@dimen/dp_10" app:layout_constraintStart_toEndOf="@id/iv_level" app:layout_constraintTop_toTopOf="@id/space_top" app:layout_goneMarginStart="0dp">
+      </androidx.appcompat.widget.AppCompatImageView>
+      <androidx.constraintlayout.widget.Barrier android:id="@id/b_top" android:layout_width="-2" android:layout_height="-2" app:barrierDirection="3" app:constraint_referenced_ids="iv_level,iv_pk">
+      </androidx.constraintlayout.widget.Barrier>
+      <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_top_badge" android:visibility="2" android:layout_width="-2" android:layout_height="@dimen/dp_20" android:layout_marginTop="@dimen/dp_6" android:scaleType="1" android:adjustViewBounds="true" android:contentDescription="@res/0x00000000" app:layout_constraintStart_toStartOf="@id/space_top" app:layout_constraintTop_toBottomOf="@id/b_top">
+      </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+      <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_badge" android:visibility="2" android:layout_width="-2" android:layout_height="@dimen/dp_20" android:layout_marginTop="@dimen/dp_6" android:scaleType="1" android:adjustViewBounds="true" android:contentDescription="@res/0x00000000" app:layout_constraintStart_toStartOf="@id/space_top" app:layout_constraintTop_toBottomOf="@id/iv_top_badge" app:layout_goneMarginTop="@dimen/dp_0">
+      </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+      <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/ic_anchor_mission_lv" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_34" android:layout_marginEnd="@dimen/dp_8" app:layout_constraintEnd_toEndOf="@id/avatar_bg_iv" app:layout_constraintTop_toTopOf="@id/space_top">
+      </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_border" android:layout_width="-1" android:layout_height="-1" android:scaleType="1">
+  </androidx.appcompat.widget.AppCompatImageView>
+</merge>

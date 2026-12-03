@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/bg" android:layout_width="351dp" android:layout_height="0dp" android:src="@mipmap/bg_game_turntable_start" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHeight_max="-2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn_close" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_48" android:src="@mipmap/ic_game_turntable_close" android:layout_marginEnd="@dimen/dp_4" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintTop_toTopOf="@id/bg">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn_rule" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="111dp" android:src="@mipmap/ic_game_turntable_rule" android:layout_marginStart="@dimen/dp_18" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toTopOf="@id/bg">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn_rank" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_25" android:src="@mipmap/ic_game_turntable_ranking" android:layout_marginStart="@dimen/dp_18" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/btn_rule">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <View android:id="@id/bg_entrancefee" android:background="@mipmap/bg_game_turntable_create_input" android:layout_width="0dp" android:layout_height="@dimen/dp_52" android:layout_marginLeft="@dimen/dp_46" android:layout_marginTop="@dimen/dp_29" android:layout_marginRight="@dimen/dp_46" android:layout_marginHorizontal="@dimen/dp_46" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/btn_rank">
+  </View>
+  <TextView android:textSize="@dimen/dp_14" android:textStyle="0x1" android:textColor="@color/white" android:id="@id/title_entrancefee" android:layout_width="-2" android:layout_height="-2" android:text="@string/tv_truntable_money" android:layout_marginStart="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="@id/bg_entrancefee" app:layout_constraintStart_toStartOf="@id/bg_entrancefee" app:layout_constraintTop_toTopOf="@id/bg_entrancefee">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_14" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_entrancefee" android:paddingLeft="@dimen/dp_14" android:paddingRight="@dimen/dp_14" android:layout_width="-2" android:layout_height="0dp" android:drawablePadding="@dimen/dp_5" android:drawableStart="@mipmap/ic_game_turntable_coin" android:drawableEnd="@mipmap/ic_game_turntable_more" android:paddingHorizontal="@dimen/dp_14" app:layout_constraintBottom_toBottomOf="@id/bg_entrancefee" app:layout_constraintEnd_toEndOf="@id/bg_entrancefee" app:layout_constraintTop_toTopOf="@id/bg_entrancefee">
+  </TextView>
+  <View android:id="@id/bg_maxplayer" android:background="@mipmap/bg_game_turntable_create_input" android:layout_width="0dp" android:layout_height="@dimen/dp_52" android:layout_marginLeft="@dimen/dp_46" android:layout_marginTop="@dimen/dp_20" android:layout_marginRight="@dimen/dp_46" android:layout_marginHorizontal="@dimen/dp_46" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/bg_entrancefee">
+  </View>
+  <TextView android:textSize="@dimen/dp_14" android:textStyle="0x1" android:textColor="@color/white" android:id="@id/title_maxplayer" android:layout_width="-2" android:layout_height="-2" android:text="@string/tv_truntable_p" android:layout_marginStart="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="@id/bg_maxplayer" app:layout_constraintStart_toStartOf="@id/bg_maxplayer" app:layout_constraintTop_toTopOf="@id/bg_maxplayer">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_14" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_maxplayer" android:paddingLeft="@dimen/dp_14" android:paddingRight="@dimen/dp_14" android:layout_width="-2" android:layout_height="0dp" android:drawablePadding="@dimen/dp_5" android:drawableEnd="@mipmap/ic_game_turntable_more" android:paddingHorizontal="@dimen/dp_14" app:layout_constraintBottom_toBottomOf="@id/bg_maxplayer" app:layout_constraintEnd_toEndOf="@id/bg_maxplayer" app:layout_constraintTop_toTopOf="@id/bg_maxplayer">
+  </TextView>
+  <LinearLayout android:orientation="0" android:id="@id/btn_join" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_34" android:layout_centerHorizontal="true" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/bg_maxplayer">
+    <ImageView android:id="@id/ic_select" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="2dp" android:src="@mipmap/ic_game_turntable_selected" android:contentDescription="@res/0x00000000">
+    </ImageView>
+    <TextView android:textSize="@dimen/text_size_14" android:textColor="@color/white" android:layout_width="-2" android:layout_height="-2" android:text="@string/tv_truntable_me_join" android:layout_marginStart="5dp">
+    </TextView>
+  </LinearLayout>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn_start" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_8" android:src="@mipmap/ic_game_turntable_start" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/btn_join">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_entrancefee" android:visibility="2" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginBottom="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="@id/bg" app:layout_constraintEnd_toEndOf="@id/bg_entrancefee" app:layout_constraintStart_toStartOf="@id/bg_entrancefee" app:layout_constraintTop_toBottomOf="@id/bg_entrancefee" app:layout_constraintVertical_bias="0">
+  </androidx.recyclerview.widget.RecyclerView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_maxplayer" android:visibility="2" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginBottom="@dimen/dp_20" app:layout_constraintBottom_toBottomOf="@id/bg" app:layout_constraintEnd_toEndOf="@id/bg_maxplayer" app:layout_constraintStart_toStartOf="@id/bg_maxplayer" app:layout_constraintTop_toBottomOf="@id/bg_maxplayer" app:layout_constraintVertical_bias="0">
+  </androidx.recyclerview.widget.RecyclerView>
+</androidx.constraintlayout.widget.ConstraintLayout>

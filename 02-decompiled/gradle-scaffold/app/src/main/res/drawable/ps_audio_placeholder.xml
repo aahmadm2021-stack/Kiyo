@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item>
+    <shape>
+      <size android:height="100dp" android:width="100dp">
+      </size>
+      <solid android:color="@color/ps_color_light_grey">
+      </solid>
+    </shape>
+  </item>
+  <item>
+    <bitmap android:gravity="0x11" android:src="@drawable/ps_ic_audio_placeholder">
+    </bitmap>
+  </item>
+</layer-list>

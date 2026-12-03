@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@res/0x0106000d" android:layout_width="-2" android:layout_height="-2">
+  <ImageView android:layout_gravity="0x11" android:id="@id/picker_photo_grid_item_img" android:layout_width="-2" android:layout_height="-2" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </ImageView>
+  <RelativeLayout android:layout_gravity="0x800055" android:id="@id/picker_photo_grid_item_select_hotpot" android:layout_width="-2" android:layout_height="-2">
+    <ImageView android:id="@id/picker_photo_grid_item_select" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" android:layout_margin="5dp" android:layout_alignParentBottom="true" android:contentDescription="@res/0x00000000" android:layout_alignParentEnd="true">
+    </ImageView>
+  </RelativeLayout>
+</FrameLayout>

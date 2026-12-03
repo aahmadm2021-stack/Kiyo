@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:orientation="1" android:id="@id/root_layout" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:gravity="0x11" android:background="@mipmap/ic_medal_detail_radial" android:layout_width="-1" android:layout_height="-2">
+    <com.opensource.svgaplayer.SVGAImageView android:id="@id/iv_medal" android:layout_width="@dimen/dp_200" android:layout_height="@dimen/dp_200" android:adjustViewBounds="true" android:contentDescription="@res/0x00000000" app:autoPlay="true" app:clearsAfterDetached="true" app:clearsAfterStop="true" app:loopCount="0">
+    </com.opensource.svgaplayer.SVGAImageView>
+  </LinearLayout>
+  <TextView android:textSize="@dimen/dp_24" android:textStyle="0x1" android:textColor="@color/white" android:layout_gravity="0x1" android:id="@id/tv_name" android:layout_width="-2" android:layout_height="-2">
+  </TextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textColor="@color/white" android:gravity="0x11" android:layout_gravity="0x1" android:id="@id/tv_des" android:paddingLeft="@dimen/dp_30" android:paddingTop="@dimen/dp_2" android:paddingRight="@dimen/dp_30" android:paddingBottom="@dimen/dp_2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_48" android:minHeight="30dp" android:paddingHorizontal="@dimen/dp_30" android:paddingVertical="@dimen/dp_2" app:d_radius="@dimen/dp_15" app:drawableType="0" app:solidColor="@color/black_transparent_80" app:strikeColor="#33ffffff" app:strikeWidth="@dimen/dp_1">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <TextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:layout_gravity="0x1" android:id="@id/tv_time" android:visibility="1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_20">
+  </TextView>
+</LinearLayout>

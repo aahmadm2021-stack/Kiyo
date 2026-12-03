@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+      <include layout="@layout/nim_action_bar_right_clickable_tv">
+      </include>
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+  <TextView android:textSize="17sp" android:id="@id/team_announce_tips" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="20dp" android:layout_marginTop="15dp" android:layout_below="@id/app_bar_layout">
+  </TextView>
+  <ListView android:id="@id/team_announce_listview" android:layout_width="-1" android:layout_height="-2" android:divider="@res/0x00000000" android:layout_below="@id/app_bar_layout">
+  </ListView>
+</RelativeLayout>

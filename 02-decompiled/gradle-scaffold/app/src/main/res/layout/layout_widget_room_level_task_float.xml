@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/container_view" android:layout_width="@dimen/dp_64" android:layout_height="@dimen/dp_64">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_lucky_bag" android:tag="layout/layout_widget_room_level_task_float_0" android:layout_width="-1" android:layout_height="-1" android:src="@mipmap/ic_room_level_task_float" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_chainStyle="2">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+</merge>

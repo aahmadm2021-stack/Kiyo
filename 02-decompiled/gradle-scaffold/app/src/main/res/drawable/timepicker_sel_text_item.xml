@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_pressed="true">
+    <color android:color="#33000000">
+    </color>
+  </item>
+  <item>
+    <color android:color="@res/0x0106000d">
+    </color>
+  </item>
+</selector>

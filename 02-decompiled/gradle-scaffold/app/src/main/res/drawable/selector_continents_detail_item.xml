@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_selected="true">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/dp_23">
+      </corners>
+      <solid android:color="#fffff6e7">
+      </solid>
+    </shape>
+  </item>
+  <item android:state_pressed="false">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/dp_23">
+      </corners>
+      <solid android:color="#fffafafa">
+      </solid>
+    </shape>
+  </item>
+  <item android:state_pressed="true">
+    <shape android:shape="0">
+      <corners android:radius="@dimen/dp_23">
+      </corners>
+      <solid android:color="#fffff6e7">
+      </solid>
+    </shape>
+  </item>
+</selector>

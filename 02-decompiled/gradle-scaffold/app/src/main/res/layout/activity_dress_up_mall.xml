@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/activity_dress_up_mall_0" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:hasLine="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:title="@string/dress_up_mall" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_rules" android:padding="@dimen/dp_8" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_2" android:src="@mipmap/icon_shop_rules" app:layout_constraintBottom_toBottomOf="@id/toolbar" app:layout_constraintEnd_toStartOf="@id/iv_my">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_my" android:padding="@dimen/dp_8" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dp_2" android:src="@mipmap/icon_shop_my" android:layout_marginEnd="@dimen/dp_8" app:layout_constraintBottom_toBottomOf="@id/toolbar" app:layout_constraintEnd_toEndOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.kiyo.mobile.ui.widget.WearPreviewView android:id="@id/hw_iv" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80" android:layout_marginTop="@dimen/dp_5" android:layout_centerInParent="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/toolbar">
+  </com.kiyo.mobile.ui.widget.WearPreviewView>
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/mi_dress_type" android:layout_width="-1" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_5" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/hw_iv">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/vp_shop" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/mi_dress_type">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+  <com.opensource.svgaplayer.SVGAImageView android:id="@id/svga_imageview" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" app:autoPlay="true" app:clearsAfterDetached="true" app:clearsAfterStop="true" app:loopCount="1">
+  </com.opensource.svgaplayer.SVGAImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

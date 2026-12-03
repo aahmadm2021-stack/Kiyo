@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="0" android:layout_width="-1" android:layout_height="@dimen/dp_70">
+  <com.kiyo.mobile.ui.widget.tab.TabItemView android:id="@id/main_home_tab" android:tag="layout/layout_widget_tab_0" app:layout_constraintEnd_toStartOf="@id/main_msg_tab" app:layout_constraintStart_toStartOf="0" app:tab_item_icon="@mipmap/icon_main_home_normal" app:tab_item_icon_select="@mipmap/icon_main_home_select" style="@style/TabItemView">
+  </com.kiyo.mobile.ui.widget.tab.TabItemView>
+  <com.kiyo.mobile.ui.widget.tab.TabItemView android:id="@id/main_attention_tab" android:tag="layout/layout_widget_tab_1" android:visibility="2" app:layout_constraintEnd_toStartOf="@id/space" app:layout_constraintStart_toEndOf="@id/main_home_tab" app:tab_item_icon="@mipmap/icon_main_attention_normal" app:tab_item_icon_select="@mipmap/icon_main_attention_pressed" style="@style/TabItemView">
+  </com.kiyo.mobile.ui.widget.tab.TabItemView>
+  <com.kiyo.mobile.ui.widget.tab.TabItemView android:id="@id/main_msg_tab" android:tag="layout/layout_widget_tab_2" app:layout_constraintEnd_toStartOf="@id/main_me_tab" app:layout_constraintStart_toEndOf="@id/main_home_tab" app:tab_item_icon="@mipmap/icon_main_message_normal" app:tab_item_icon_select="@mipmap/icon_main_message_select" style="@style/TabItemView">
+  </com.kiyo.mobile.ui.widget.tab.TabItemView>
+  <com.kiyo.mobile.ui.widget.tab.TabItemView android:id="@id/main_me_tab" android:tag="layout/layout_widget_tab_3" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/main_msg_tab" app:tab_item_icon="@mipmap/icon_main_person_normal" app:tab_item_icon_select="@mipmap/icon_main_person_select" style="@style/TabItemView">
+  </com.kiyo.mobile.ui.widget.tab.TabItemView>
+</merge>

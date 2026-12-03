@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/ucrop_photobox" android:fitsSystemWindows="true" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/ucrop_color_toolbar" android:layout_width="-1" android:layout_height="-2" android:minHeight="?attr/actionBarSize">
+    <TextView android:textSize="18sp" android:textColor="@color/ucrop_color_toolbar_widget" android:layout_gravity="0x11" android:id="@id/toolbar_title" android:layout_width="-2" android:layout_height="-2" android:text="@string/ucrop_label_edit_photo" style="@style/TextAppearance.Widget.AppCompat.Toolbar.Title">
+    </TextView>
+  </androidx.appcompat.widget.Toolbar>
+  <FrameLayout android:id="@id/ucrop_frame" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="-12dp" android:layout_above="@id/controls_wrapper" android:layout_below="@id/toolbar">
+    <ImageView android:layout_gravity="0x11" android:id="@id/image_view_logo" android:layout_width="@dimen/ucrop_default_crop_logo_size" android:layout_height="@dimen/ucrop_default_crop_logo_size" app:srcCompat="@drawable/ucrop_vector_ic_crop">
+    </ImageView>
+    <com.yalantis.ucrop.view.UCropView android:id="@id/ucrop" android:layout_width="-1" android:layout_height="-1" android:alpha="0">
+    </com.yalantis.ucrop.view.UCropView>
+  </FrameLayout>
+  <FrameLayout android:id="@id/controls_wrapper" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_alignParentBottom="true">
+  </FrameLayout>
+</RelativeLayout>

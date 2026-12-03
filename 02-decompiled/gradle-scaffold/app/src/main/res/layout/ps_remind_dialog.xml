@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@drawable/ps_dialog_shadow" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="25dp" android:layout_marginRight="25dp">
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="14sp" android:textColor="@color/ps_color_53575e" android:gravity="0x11" android:id="@id/tv_content" android:paddingLeft="10dp" android:paddingTop="25dp" android:paddingRight="10dp" android:paddingBottom="25dp" android:layout_width="-1" android:layout_height="-2">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+  <View android:id="@id/bottom_line" android:background="@color/ps_color_e" android:layout_width="-1" android:layout_height="0.6dp">
+  </View>
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="16sp" android:textColor="@color/ps_color_bd" android:gravity="0x11" android:id="@id/btnOk" android:background="@drawable/ps_btn_selector" android:layout_width="-1" android:layout_height="45dp" android:text="@string/ps_know">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+</LinearLayout>

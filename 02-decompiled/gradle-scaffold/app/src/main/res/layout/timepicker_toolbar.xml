@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:id="@id/toolbar" android:background="@color/timepicker_toolbar_bg" android:layout_width="-1" android:layout_height="@dimen/picker_toolbar_height">
+  <TextView android:textSize="14sp" android:textColor="@res/0x0106000b" android:gravity="0x11" android:id="@id/tv_cancel" android:background="@drawable/timepicker_sel_text_item" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="-2" android:layout_height="-1" android:text="@string/picker_cancel">
+  </TextView>
+  <TextView android:textSize="16sp" android:textColor="@res/0x0106000b" android:gravity="0x11" android:id="@id/tv_title" android:layout_width="0dp" android:layout_height="-2" android:text="@string/picker_title" android:layout_weight="1">
+  </TextView>
+  <TextView android:textSize="14sp" android:textColor="@res/0x0106000b" android:gravity="0x11" android:id="@id/tv_sure" android:background="@drawable/timepicker_sel_text_item" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="-2" android:layout_height="-1" android:text="@string/picker_sure">
+  </TextView>
+</LinearLayout>

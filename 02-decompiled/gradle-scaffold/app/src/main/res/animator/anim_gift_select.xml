@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:repeatMode="2">
+  <objectAnimator android:duration="1200" android:repeatCount="-1" android:valueFrom="1" android:valueTo="0.9" android:valueType="0" android:propertyName="scaleX">
+  </objectAnimator>
+  <objectAnimator android:duration="1200" android:repeatCount="-1" android:valueFrom="1" android:valueTo="0.9" android:valueType="0" android:propertyName="scaleY">
+  </objectAnimator>
+</set>

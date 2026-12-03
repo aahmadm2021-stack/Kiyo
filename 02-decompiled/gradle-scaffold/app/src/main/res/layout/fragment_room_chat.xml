@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x50" android:orientation="1" android:background="@drawable/shape_r_10_color_white_semicircle" android:layout_width="-1" android:layout_height="-1">
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:layout_gravity="0x1" android:id="@id/mi_room_chat" android:layout_width="-2" android:layout_height="@dimen/dp_0">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <androidx.viewpager.widget.ViewPager android:id="@id/vp_room_chat" android:layout_width="-1" android:layout_height="-1">
+  </androidx.viewpager.widget.ViewPager>
+</LinearLayout>

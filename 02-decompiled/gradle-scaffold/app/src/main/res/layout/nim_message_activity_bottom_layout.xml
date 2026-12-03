@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:id="@id/messageActivityBottomLayout" android:layout_width="-1" android:layout_height="-2">
+  <include layout="@layout/nim_message_activity_text_layout">
+  </include>
+  <com.netease.nim.uikit.session.emoji.EmoticonPickerView android:id="@id/emoticon_picker_view" android:visibility="2" android:layout_width="-2" android:layout_height="-2">
+  </com.netease.nim.uikit.session.emoji.EmoticonPickerView>
+</LinearLayout>

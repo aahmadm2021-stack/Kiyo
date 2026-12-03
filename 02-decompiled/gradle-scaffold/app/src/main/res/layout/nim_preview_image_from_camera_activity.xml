@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/white_alpha_15" app:hasRightTitle="true" app:leftImgRes="@drawable/arrow_left_white" app:rightTitle="@string/recapture" app:rightTitleColor="@color/white" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/imageViewPreview" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="@string/empty">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatButton android:textSize="17sp" android:textColor="@color/white" android:gravity="0x11" android:layout_gravity="0x11" android:id="@id/buttonSend" android:background="@drawable/nim_message_button_bottom_send_selector" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_marginBottom="20dp" android:text="@string/send" android:textAllCaps="false">
+  </androidx.appcompat.widget.AppCompatButton>
+</LinearLayout>

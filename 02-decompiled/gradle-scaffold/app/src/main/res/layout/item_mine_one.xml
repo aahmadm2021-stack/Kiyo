@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android" android:paddingTop="@dimen/dp_14" android:paddingBottom="@dimen/dp_14" android:layout_width="100dp" android:layout_height="-2" android:paddingVertical="@dimen/dp_14">
+  <ImageView android:id="@id/iv_mine_icon" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:src="@mipmap/ic_me_invitation" android:contentDescription="@string/empty" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </ImageView>
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/color_666666" android:gravity="0x11" android:id="@id/tv_mine_title" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_8" android:textDirection="5" app:layout_constraintTop_toBottomOf="@id/iv_mine_icon">
+  </TextView>
+  <View android:id="@id/mine_space" android:layout_width="40dp" android:layout_height="@dimen/dp_0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="@id/iv_mine_icon">
+  </View>
+  <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/mine_hint" android:visibility="2" android:layout_width="0dp" android:layout_height="-2" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/mine_space" app:layout_constraintTop_toTopOf="@id/iv_mine_icon" app:layout_constraintWidth_max="-2">
+    <com.juxiao.androidx.widget.DrawableTextView android:id="@id/bg_mine_hint" android:layout_width="0dp" android:layout_height="0dp" app:d_radius="@dimen/dp_32" app:drawableType="0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:solidColor="@color/color_FFFF3D3D">
+    </com.juxiao.androidx.widget.DrawableTextView>
+    <TextView android:textSize="@dimen/dp_10" android:textColor="@color/white" android:ellipsize="3" android:gravity="0x11" android:id="@id/tv_mine_hint" android:paddingLeft="@dimen/dp_6" android:paddingTop="@dimen/dp_3" android:paddingRight="@dimen/dp_6" android:paddingBottom="@dimen/dp_3" android:layout_width="-2" android:layout_height="-2" android:maxLines="1" android:includeFontPadding="false" android:textDirection="5" android:paddingHorizontal="@dimen/dp_6" android:paddingVertical="@dimen/dp_3" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </TextView>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

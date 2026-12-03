@@ -1,0 +1,16 @@
+package com.kiyo.mobile.room.avroom.widget.micro;
+
+// Source file: SourceFile
+public final class g implements android.view.View$OnClickListener {
+    public final com.kiyo.mobile.room.avroom.widget.micro.AudioMicroView a;
+
+    public g(com.kiyo.mobile.room.avroom.widget.micro.AudioMicroView p0) {
+        super();
+        this.a = p0;
+    }
+
+    public final void onClick(android.view.View p0) {
+        AudioMicroView.f(this.a, p0);
+    }
+
+}

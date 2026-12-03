@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="60dp">
+  <TextView android:textSize="@dimen/text_size_18" android:textColor="@color/action_bar_black_title_color" android:id="@id/tv_label" android:paddingLeft="@dimen/dp_14" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="-2" android:layout_height="-2" android:layout_alignParentBottom="true" android:layout_centerVertical="true">
+  </TextView>
+</RelativeLayout>

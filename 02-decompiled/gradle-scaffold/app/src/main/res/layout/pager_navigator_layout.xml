@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/scroll_view" android:scrollbars="0x0" android:fadingEdge="0x0" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+  <FrameLayout android:layout_width="-2" android:layout_height="-1">
+    <LinearLayout android:orientation="0" android:id="@id/indicator_container" android:layout_width="-1" android:layout_height="-1">
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@id/title_container" android:layout_width="-2" android:layout_height="-1">
+    </LinearLayout>
+  </FrameLayout>
+</HorizontalScrollView>

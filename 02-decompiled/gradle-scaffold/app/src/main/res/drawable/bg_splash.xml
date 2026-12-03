@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:gravity="0x77" android:drawable="@color/color_FFF9F8F4">
+  </item>
+  <item android:gravity="0x31" android:drawable="@drawable/splash_logo" android:top="243dp">
+  </item>
+  <item android:gravity="0x55" android:drawable="@drawable/splash_bottom">
+  </item>
+</layer-list>

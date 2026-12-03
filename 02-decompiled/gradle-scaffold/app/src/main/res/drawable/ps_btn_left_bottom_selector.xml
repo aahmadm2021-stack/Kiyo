@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_pressed="true" android:drawable="@drawable/ps_btn_left_select">
+  </item>
+  <item android:state_selected="true" android:drawable="@drawable/ps_btn_left_select">
+  </item>
+  <item android:state_focused="true" android:drawable="@drawable/ps_btn_left_select">
+  </item>
+  <item android:drawable="@drawable/ps_btn_left_normal">
+  </item>
+</selector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x11" android:layout_width="-2" android:layout_height="-2">
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/dt_background" android:layout_width="283dp" android:layout_height="198dp" app:d_radius="@dimen/dp_16" app:drawableType="0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_15" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/dt_confirm" android:layout_width="175dp" android:layout_height="@dimen/dp_45" android:layout_marginBottom="@dimen/dp_16" android:text="@string/confirm" android:textDirection="5" app:d_radius="@dimen/dp_26" app:drawableType="0" app:endColor="@color/color_fff52863" app:layout_constraintBottom_toBottomOf="@id/dt_background" app:layout_constraintEnd_toEndOf="@id/dt_background" app:layout_constraintStart_toStartOf="@id/dt_background" app:startColor="@color/color_ffff6d51">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <ImageView android:id="@id/iv_warn" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="158dp" android:src="@mipmap/ic_room_master_background" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="@id/dt_background" app:layout_constraintEnd_toEndOf="@id/dt_background" app:layout_constraintStart_toStartOf="@id/dt_background">
+  </ImageView>
+  <TextView android:textStyle="0x1" android:textColor="@color/color_ff3a3a3a" android:id="@id/tv_title" android:layout_width="-2" android:layout_height="-2" android:text="@string/live_warn_background" android:includeFontPadding="false" android:textDirection="5" app:layout_constraintEnd_toEndOf="@id/dt_background" app:layout_constraintStart_toStartOf="@id/dt_background" app:layout_constraintTop_toBottomOf="@id/iv_warn">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/color_666666" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_24" android:layout_marginRight="@dimen/dp_24" android:text="@string/switch_to_background_stop_live" android:textDirection="5" android:layout_marginHorizontal="@dimen/dp_24" app:layout_constraintBottom_toTopOf="@id/dt_confirm" app:layout_constraintEnd_toEndOf="@id/dt_background" app:layout_constraintStart_toStartOf="@id/dt_background" app:layout_constraintTop_toBottomOf="@id/tv_title">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

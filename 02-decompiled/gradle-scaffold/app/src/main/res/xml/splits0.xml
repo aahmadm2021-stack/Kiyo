@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<splits>
+  <module name="">
+    <language>
+      <entry key="ar" split="">
+      </entry>
+      <entry key="en" split="">
+      </entry>
+      <entry key="es" split="">
+      </entry>
+      <entry key="in" split="">
+      </entry>
+      <entry key="pt" split="">
+      </entry>
+      <entry key="th" split="">
+      </entry>
+      <entry key="vi" split="">
+      </entry>
+      <entry key="zh" split="">
+      </entry>
+    </language>
+  </module>
+</splits>

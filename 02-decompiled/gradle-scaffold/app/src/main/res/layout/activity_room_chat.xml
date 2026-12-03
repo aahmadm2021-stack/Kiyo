@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:id="@id/ll_body" android:tag="layout/activity_room_chat_0" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:layout_gravity="0x50" android:orientation="1" android:background="@drawable/shape_r_10_color_white_semicircle" android:layout_width="-1" android:layout_height="@dimen/dp_487">
+    <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/transparent" app:hasLine="true" app:isImmersive="false" app:leftImageState="0x8" app:title="Message" app:titleColor="@color/text_1A1A1A" app:titleSize="@dimen/dp_16" style="@style/AppToolBar_style">
+    </com.juxiao.androidx.widget.AppToolBar>
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fl_room_chat_container" android:layout_width="-1" android:layout_height="-1">
+    </androidx.fragment.app.FragmentContainerView>
+  </LinearLayout>
+</FrameLayout>

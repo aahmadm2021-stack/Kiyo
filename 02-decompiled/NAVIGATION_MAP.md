@@ -1,0 +1,312 @@
+# خريطة المانيفست والشاشات والتنقل — com.kiyo.mobile
+
+## 1. الصلاحيات (52)
+- `android.permission.INTERNET`
+- `android.permission.CHANGE_NETWORK_STATE`
+- `android.permission.ACCESS_NETWORK_STATE`
+- `android.permission.ACCESS_WIFI_STATE`
+- `android.permission.NFC`
+- `android.permission.MANAGE_ACCOUNTS`
+- `android.permission.GET_ACCOUNTS`
+- `android.permission.SYSTEM_ALERT_WINDOW`
+- `android.permission.GET_TASKS`
+- `android.permission.CHANGE_WIFI_STATE`
+- `android.permission.WAKE_LOCK`
+- `android.permission.RECEIVE_BOOT_COMPLETED`
+- `android.permission.FLASHLIGHT`
+- `android.permission.VIBRATE`
+- `android.permission.READ_EXTERNAL_STORAGE`
+- `android.permission.READ_MEDIA_AUDIO`
+- `android.permission.READ_MEDIA_IMAGES`
+- `android.permission.READ_MEDIA_VIDEO`
+- `android.permission.WRITE_EXTERNAL_STORAGE`
+- `android.permission.CAMERA`
+- `android.permission.RECORD_AUDIO`
+- `android.permission.READ_PHONE_STATE`
+- `android.permission.BLUETOOTH`
+- `android.permission.BLUETOOTH_ADMIN`
+- `android.permission.BLUETOOTH_SCAN`
+- `android.permission.BLUETOOTH_ADVERTISE`
+- `android.permission.BLUETOOTH_CONNECT`
+- `android.permission.MODIFY_AUDIO_SETTINGS`
+- `android.permission.BROADCAST_STICKY`
+- `android.permission.FOREGROUND_SERVICE`
+- `android.permission.POST_NOTIFICATIONS`
+- `com.kiyo.mobile.permission.C2D_MESSAGE`
+- `com.google.android.c2dm.permission.RECEIVE`
+- `com.sec.android.provider.badge.permission.READ`
+- `com.sec.android.provider.badge.permission.WRITE`
+- `com.htc.launcher.permission.READ_SETTINGS`
+- `com.htc.launcher.permission.UPDATE_SHORTCUT`
+- `com.sonyericsson.home.permission.BROADCAST_BADGE`
+- `com.sonymobile.home.permission.PROVIDER_INSERT_BADGE`
+- `com.anddoes.launcher.permission.UPDATE_COUNT`
+- `com.majeur.launcher.permission.UPDATE_BADGE`
+- `com.huawei.android.launcher.permission.CHANGE_BADGE`
+- `com.huawei.android.launcher.permission.READ_SETTINGS`
+- `com.huawei.android.launcher.permission.WRITE_SETTINGS`
+- `android.permission.READ_APP_BADGE`
+- `com.oppo.launcher.permission.READ_SETTINGS`
+- `com.oppo.launcher.permission.WRITE_SETTINGS`
+- `me.everything.badger.permission.BADGE_COUNT_READ`
+- `me.everything.badger.permission.BADGE_COUNT_WRITE`
+- `com.android.vending.BILLING`
+- `com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE`
+- `com.google.android.gms.permission.AD_ID`
+
+---
+
+## 2. الشاشات (Activities — 104)
+- `com.facebook.accountkit.ui.AccountKitActivity` (exported: `default` · launchMode=1)
+- `com.facebook.FacebookActivity` (exported: `default`)
+- `com.facebook.CustomTabActivity` (exported: `true` · actions=[android.intent.action.VIEW, android.intent.action.VIEW])
+  - Deep Links: `@string/fb_login_protocol_scheme://`, `fbconnect://cct.com.kiyo.mobile`
+- `com.kiyo.mobile.ui.RoomNotificationActivity` (exported: `true` · launchMode=0 · actions=[com.kiyo.mobile.ui.EmptyActivity, android.intent.action.VIEW])
+- `com.kiyo.mobile.ui.launch.activity.SplashActivity` (exported: `true` · actions=[android.intent.action.MAIN, android.intent.action.VIEW, android.intent.action.VIEW])
+  - Deep Links: `juxiao://kiyolive.app`, `juxiao://17zkc.app.link`, `juxiao://17zkc-alternate.app.link`, `https://kiyolive.app`, `https://17zkc.app.link`, `https://17zkc-alternate.app.link`, `https://res.kiyolive.com/front/share/share.html`, `https://kiyo.vchat-onlie.com/front/share/share.html`
+- `com.soundcloud.android.crop.CropImageActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.login.activity.VerificationLoginAuthActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.example.verify.VerificationLoginAuthDebugActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.ui.login.activity.PasswordLoginActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.ui.search.SearchActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.MainActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.ui.launch.activity.NimMiddleProcessActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomSettingsActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomSettingsByAudienceActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomManagerListActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.AudioRoomBlackListActivity` (exported: `default`)
+- `com.kiyo.mobile.room.audio.activity.MusicPlayerListActivity` (exported: `default`)
+- `com.kiyo.mobile.room.audio.activity.ScanLocalMusicListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.login.activity.ForgetPasswordActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.ModifyUserInfoActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.wallet.activity.WalletActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.SettingActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.ResetBindPhoneActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.ResetPwdActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.message.activity.AttentionListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.message.activity.FriendsListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.AboutActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.wallet.activity.BinderPhoneActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.FeedbackActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.web.activity.CommonWebViewActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomInviteActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.shopping.activity.DressUpMallActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.shopping.activity.DressUpMallBackpackActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomTopicActivity` (exported: `default` · launchMode=1)
+- `com.kiyo.mobile.ui.me.bills.activity.BillsActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.shopping.activity.GiveAwayGoodsActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomPlayTipActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.message.activity.BlackListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.rank.activity.RankingChatListActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomPersonalChatDialog` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.ui.login.activity.LoginActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.room.RoomFrameActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.room.avroom.activity.RoomFinishedActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.login.activity.CompleteInfoActivity` (exported: `default` · launchMode=2)
+- `com.kiyo.mobile.ui.login.activity.SelectCountryActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.MedalListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.UserInvitationActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.InvitationDivisionActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.InvitationPeopleActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.UserInfoActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.UserInfoModifyActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomSelectBackgroundActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.rank.activity.VideoRankListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.home.activity.RankListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.setting.activity.LanguageActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.redpackage.RoomLuckyBagRecordActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.WatchLiveListActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.CustomRoomBackgroundActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.ShareToFriendsActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.ShareToFansActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.message.activity.FansListActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.example.DebugToolActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.example.lazyFragment.DebugLazyFragmentActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.VideoRoomMasterFinishedActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.me.user.activity.GiftWallStateEditActivity` (exported: `default`)
+- `com.kiyo.mobile.ui.message.activity.MessageSettingActivity` (exported: `default`)
+- `com.kiyo.mobile.room.avroom.activity.RoomChoosePhotoActivity` (exported: `default`)
+- `com.netease.nim.uikit.session.activity.PersonalChatActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.NormalTeamInfoActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamInfoActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamMemberActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamAnnounceActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamMemberInfoActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamNicknameActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.AdvancedTeamCreateAnnounceActivity` (exported: `default`)
+- `com.netease.nim.uikit.team.activity.TeamPropertySettingActivity` (exported: `default`)
+- `com.netease.nim.uikit.contact_selector.activity.ContactSelectActivity` (exported: `default`)
+- `com.netease.nim.uikit.ait.selector.AitContactSelectorActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.PickImageActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.CropImageActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.PickerAlbumActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.PickerAlbumPreviewActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.PreviewImageFromLocalActivity` (exported: `default`)
+- `com.netease.nim.uikit.common.media.picker.activity.PreviewImageFromCameraActivity` (exported: `default`)
+- `com.netease.nim.uikit.session.activity.CaptureVideoActivity` (exported: `default`)
+- `com.netease.nim.uikit.session.activity.WatchVideoActivity` (exported: `default`)
+- `com.netease.nim.uikit.session.activity.WatchMessagePictureActivity` (exported: `default`)
+- `com.onesignal.NotificationOpenedActivityHMS` (exported: `true` · actions=[android.intent.action.VIEW])
+- `com.onesignal.PermissionsActivity` (exported: `false`)
+- `com.onesignal.NotificationOpenedReceiver` (exported: `true`)
+- `com.onesignal.NotificationOpenedReceiverAndroid22AndOlder` (exported: `true`)
+- `com.facebook.accountkit.ui.AccountKitEmailRedirectActivity` (exported: `true`)
+- `com.blankj.utilcode.util.UtilsTransActivity4MainProcess` (exported: `false`)
+- `com.blankj.utilcode.util.UtilsTransActivity` (exported: `false`)
+- `com.facebook.CustomTabMainActivity` (exported: `default`)
+- `com.google.firebase.auth.internal.GenericIdpActivity` (exported: `true` · launchMode=2 · actions=[android.intent.action.VIEW])
+  - Deep Links: `genericidp://firebase.auth/`
+- `com.google.firebase.auth.internal.RecaptchaActivity` (exported: `true` · launchMode=2 · actions=[android.intent.action.VIEW])
+  - Deep Links: `recaptcha://firebase.auth/`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity` (exported: `false`)
+- `com.google.android.gms.common.api.GoogleApiActivity` (exported: `false`)
+- `com.android.billingclient.api.ProxyBillingActivity` (exported: `false`)
+- `com.luck.picture.lib.basic.PictureSelectorSupporterActivity` (exported: `default`)
+- `com.luck.picture.lib.basic.PictureSelectorTransparentActivity` (exported: `default`)
+- `com.yalantis.ucrop.UCropActivity` (exported: `default`)
+- `com.yalantis.ucrop.UCropMultipleActivity` (exported: `default`)
+
+---
+
+## 3. الخدمات والمستقبلات والمزودات (Services / Receivers / Providers)
+- **Services (25)**:
+  - `com.netease.nimlib.mixpush.fcm.FCMTokenService` (exported: `true` · actions=[com.google.firebase.INSTANCE_ID_EVENT])
+  - `com.kiyo.mobile.service.FirebaseMessageService` (exported: `false` · actions=[com.google.firebase.MESSAGING_EVENT])
+  - `com.netease.nimlib.service.NimService` (exported: `default`)
+  - `com.netease.nimlib.service.NimService$Aux` (exported: `default`)
+  - `com.netease.nimlib.job.NIMJobService` (exported: `true`)
+  - `com.netease.nimlib.service.ResponseService` (exported: `default`)
+  - `com.kiyo.mobile.service.DaemonService` (exported: `true`)
+  - `com.onesignal.HmsMessageServiceOneSignal` (exported: `false` · actions=[com.huawei.push.action.MESSAGING_EVENT])
+  - `com.onesignal.FCMIntentService` (exported: `false`)
+  - `com.onesignal.FCMIntentJobService` (exported: `false`)
+  - `com.onesignal.SyncService` (exported: `false`)
+  - `com.onesignal.SyncJobService` (exported: `false`)
+  - `com.blankj.utilcode.util.MessengerUtils$ServerService` (exported: `false` · actions=[com.kiyo.mobile.messenger])
+  - `com.google.firebase.messaging.FirebaseMessagingService` (exported: `false` · actions=[com.google.firebase.MESSAGING_EVENT])
+  - `com.google.firebase.components.ComponentDiscoveryService` (exported: `false`)
+  - `com.google.android.gms.auth.api.signin.RevocationBoundService` (exported: `true`)
+  - `com.google.android.gms.measurement.AppMeasurementService` (exported: `false`)
+  - `com.google.android.gms.measurement.AppMeasurementJobService` (exported: `false`)
+  - `androidx.work.impl.background.systemalarm.SystemAlarmService` (exported: `false`)
+  - `androidx.work.impl.background.systemjob.SystemJobService` (exported: `true`)
+  - `androidx.work.impl.foreground.SystemForegroundService` (exported: `false`)
+  - `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery` (exported: `false`)
+  - `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` (exported: `false`)
+  - `androidx.room.MultiInstanceInvalidationService` (exported: `false`)
+  - `com.luck.picture.lib.service.ForegroundService` (exported: `default`)
+- **Receivers (23)**:
+  - `com.appsflyer.MultipleInstallBroadcastReceiver` (exported: `true` · actions=[com.android.vending.INSTALL_REFERRER])
+  - `com.netease.nimlib.service.NimReceiver` (exported: `false` · actions=[android.intent.action.BOOT_COMPLETED, android.net.conn.CONNECTIVITY_CHANGE, android.net.conn.CONNECTIVITY_CHANGE])
+  - `com.netease.nimlib.service.ResponseReceiver` (exported: `default`)
+  - `com.kiyo.mobile.reciever.IncomingCallReceiver` (exported: `false` · actions=[android.intent.action.PHONE_STATE])
+  - `com.kiyo.mobile.reciever.NotificationClickReceiver` (exported: `default`)
+  - `com.onesignal.FCMBroadcastReceiver` (exported: `true` · actions=[com.google.android.c2dm.intent.RECEIVE])
+  - `com.onesignal.NotificationDismissReceiver` (exported: `true`)
+  - `com.onesignal.BootUpReceiver` (exported: `true` · actions=[android.intent.action.BOOT_COMPLETED, android.intent.action.QUICKBOOT_POWERON])
+  - `com.onesignal.UpgradeReceiver` (exported: `true` · actions=[android.intent.action.MY_PACKAGE_REPLACED])
+  - `com.google.firebase.iid.FirebaseInstanceIdReceiver` (exported: `true` · actions=[com.google.android.c2dm.intent.RECEIVE])
+  - `com.google.android.gms.measurement.AppMeasurementReceiver` (exported: `false`)
+  - `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver` (exported: `false` · actions=[com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED])
+  - `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver` (exported: `false` · actions=[com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED])
+  - `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver` (exported: `false`)
+  - `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy` (exported: `false` · actions=[android.intent.action.ACTION_POWER_CONNECTED, android.intent.action.ACTION_POWER_DISCONNECTED])
+  - `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy` (exported: `false` · actions=[android.intent.action.BATTERY_OKAY, android.intent.action.BATTERY_LOW])
+  - `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy` (exported: `false` · actions=[android.intent.action.DEVICE_STORAGE_LOW, android.intent.action.DEVICE_STORAGE_OK])
+  - `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy` (exported: `false` · actions=[android.net.conn.CONNECTIVITY_CHANGE])
+  - `androidx.work.impl.background.systemalarm.RescheduleReceiver` (exported: `false` · actions=[android.intent.action.BOOT_COMPLETED, android.intent.action.TIME_SET, android.intent.action.TIMEZONE_CHANGED])
+  - `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver` (exported: `false` · actions=[androidx.work.impl.background.systemalarm.UpdateProxies])
+  - `androidx.work.impl.diagnostics.DiagnosticsReceiver` (exported: `true` · actions=[androidx.work.diagnostics.REQUEST_DIAGNOSTICS])
+  - `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver` (exported: `false`)
+  - `androidx.profileinstaller.ProfileInstallReceiver` (exported: `true` · actions=[androidx.profileinstaller.action.INSTALL_PROFILE, androidx.profileinstaller.action.SKIP_FILE, androidx.profileinstaller.action.SAVE_PROFILE])
+- **Providers (10)**:
+  - `androidx.core.content.FileProvider` (exported: `false` · authorities=com.kiyo.mobile.fileprovider)
+  - `com.netease.nimlib.ipc.NIMContentProvider` (exported: `false` · authorities=com.kiyo.mobile.ipc.provider)
+  - `com.netease.nim.uikit.common.media.picker.model.GenericFileProvider` (exported: `false` · authorities=com.kiyo.mobile.generic.file.provider)
+  - `com.facebook.accountkit.internal.AccountKitInitProvider` (exported: `false` · authorities=com.kiyo.mobile.AccountKitInitialization)
+  - `com.blankj.utilcode.util.UtilsFileProvider` (exported: `false` · authorities=com.kiyo.mobile.utilcode.fileprovider)
+  - `com.google.firebase.provider.FirebaseInitProvider` (exported: `false` · authorities=com.kiyo.mobile.firebaseinitprovider)
+  - `com.facebook.internal.FacebookInitProvider` (exported: `false` · authorities=com.kiyo.mobile.FacebookInitProvider)
+  - `androidx.startup.InitializationProvider` (exported: `false` · authorities=com.kiyo.mobile.androidx-startup)
+  - `com.netease.nimlib.ipc.cp.provider.PreferenceContentProvider` (exported: `false` · authorities=com.kiyo.mobile.ipc.provider.preference)
+  - `com.luck.picture.lib.basic.PictureFileProvider` (exported: `false` · authorities=com.kiyo.mobile.luckProvider)
+
+---
+
+## 4. شاشات الـ Fragments والنوافذ الفرعية
+- **Fragments (80)**: `cc.taylorzhang.fragmentvisibility.VisibilityFragment`, `com.jph.takephoto.app.TakePhotoMvpFragment`, `com.kiyo.mobile.room.avroom.fragment.apply.MultiMicroApplyListFragment`, `com.kiyo.mobile.room.avroom.fragment.apply.MultiMicroInviteListFragment`, `com.kiyo.mobile.room.avroom.fragment.audio.AudioRoomDetailFragment`, `com.kiyo.mobile.room.avroom.fragment.level.RoomLevelInfoFragment`, `com.kiyo.mobile.room.avroom.fragment.level.RoomLevelManagerFragment`, `com.kiyo.mobile.room.avroom.fragment.level.RoomLevelRewardFragment`, `com.kiyo.mobile.room.avroom.fragment.level.RoomLevelTaskFragment`, `com.kiyo.mobile.room.avroom.fragment.pk.PkPreparedStartFriendItemFragment`, `com.kiyo.mobile.room.avroom.fragment.prepare.LivePreviewFragment`, `com.kiyo.mobile.room.avroom.fragment.redpackage.RoomLuckyBagFragment`, `com.kiyo.mobile.room.avroom.fragment.redpackage.WorldLuckyBagFragment`, `com.kiyo.mobile.room.avroom.fragment.video.RoomGameDetailFragment`, `com.kiyo.mobile.room.avroom.fragment.video.VideoRoomMasterDetailFragment`, `com.kiyo.mobile.room.avroom.fragment.video.VideoRoomMasterMultiDetailFragment`, `com.kiyo.mobile.room.avroom.fragment.video.VideoRoomSlaveDetailFragment`, `com.kiyo.mobile.room.avroom.fragment.video.VideoRoomSlaveMultiDetailFragment`, `com.kiyo.mobile.room.dialog.InputPwdDialogFragment`, `com.kiyo.mobile.room.dialog.PersonalChatFragment`, `com.kiyo.mobile.room.egg.fragment.MyPlantRewordFragment`, `com.kiyo.mobile.room.egg.fragment.PlantRankListFragment`, `com.kiyo.mobile.room.egg.fragment.PlantRewardListFragment`, `com.kiyo.mobile.room.egg.fragment.PlantRuleListFragment`, `com.kiyo.mobile.room.gift.fragment.GiftRvPagerFragment`, `com.kiyo.mobile.ui.example.lazyFragment.DebugLazyFragmentActivity`, `com.kiyo.mobile.ui.example.lazyFragment.RankFirstVisibilityFragment`, `com.kiyo.mobile.ui.example.lazyFragment.RankSecondVisibilityFragment`, `com.kiyo.mobile.ui.example.lazyFragment.a`, `com.kiyo.mobile.ui.example.lazyFragment.b`, `com.kiyo.mobile.ui.example.lazyFragment.c`, `com.kiyo.mobile.ui.example.lazyFragment.d`, `com.kiyo.mobile.ui.home.fragment.country.ContinentsDetailInfoFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerAttentionStreamFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerMainStreamFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerNationStreamFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerSubRoomListFragment`, `com.kiyo.mobile.ui.home.fragment.live.LivePagerTagStreamFragment`, `com.kiyo.mobile.ui.home.fragment.live.LiveSubPagerFragment`
+- **Dialogs / BottomSheets (60)**: `com.jzxiang.pickerview.TimePickerDialog`, `com.kiyo.mobile.room.avroom.activity.RoomPersonalChatDialog`, `com.kiyo.mobile.room.avroom.dialog.apply.InviteUpMicroWaitingDialog`, `com.kiyo.mobile.room.avroom.dialog.apply.MultiMicroApplyListDialog`, `com.kiyo.mobile.room.avroom.dialog.apply.MultiMicroApplyMasterDialog`, `com.kiyo.mobile.room.avroom.dialog.apply.MultiMicroApplySettingsDialog`, `com.kiyo.mobile.room.avroom.dialog.apply.a`, `com.kiyo.mobile.room.avroom.dialog.apply.b`, `com.kiyo.mobile.room.avroom.dialog.apply.c`, `com.kiyo.mobile.room.avroom.dialog.apply.d`, `com.kiyo.mobile.room.avroom.dialog.apply.e`, `com.kiyo.mobile.room.avroom.dialog.apply.f`, `com.kiyo.mobile.room.avroom.dialog.apply.g`, `com.kiyo.mobile.room.avroom.dialog.apply.h`, `com.kiyo.mobile.room.avroom.dialog.apply.i`, `com.kiyo.mobile.room.avroom.dialog.background.ImagePreviewDialog`, `com.kiyo.mobile.room.avroom.dialog.background.UploadCustomRoomBackgroundDialog`, `com.kiyo.mobile.room.avroom.dialog.check.LiveCheckWarnDialog`, `com.kiyo.mobile.room.avroom.dialog.check.RoomExceptionUserDialog`, `com.kiyo.mobile.room.avroom.dialog.contribute.RoomContributeListDialog`, `com.kiyo.mobile.room.avroom.dialog.exit.VideoRoomMasterExitDialog`, `com.kiyo.mobile.room.avroom.dialog.foreground.RoomMasterBackgroundDialog`, `com.kiyo.mobile.room.avroom.dialog.game.RoomGameFuncDialog`, `com.kiyo.mobile.room.avroom.dialog.game.a`, `com.kiyo.mobile.room.avroom.dialog.message.MessageImagePreviewDialog`, `com.kiyo.mobile.room.avroom.dialog.micromode.MicroModelSwitchDialog`, `com.kiyo.mobile.room.avroom.dialog.micromode.a`, `com.kiyo.mobile.room.avroom.dialog.micromode.b`, `com.kiyo.mobile.room.avroom.dialog.micromode.c`, `com.kiyo.mobile.room.avroom.dialog.micromode.d`
+
+---
+
+## 5. مسارات الانتقال المكتشفة في الكود (Intent / Screen Transitions — 70)
+- `n3.h -> FacebookActivity`
+- `v2.f -> CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.kiyo.mobile.room.audio.activity.MusicPlayerListActivity -> ScanLocalMusicListActivity`
+- `com.kiyo.mobile.room.audio.activity.MusicPlayerListActivity -> MusicPlayerListActivity`
+- `com.kiyo.mobile.room.avroom.activity.AudioRoomBlackListActivity -> AudioRoomBlackListActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomFinishedActivity -> RoomFinishedActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomManagerListActivity -> RoomManagerListActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomPersonalChatDialog -> RoomPersonalChatDialog`
+- `com.kiyo.mobile.room.avroom.activity.RoomPlayTipActivity -> RoomPlayTipActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomSelectBackgroundActivity -> CustomRoomBackgroundActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomSelectBackgroundActivity -> RoomSelectBackgroundActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomSettingsActivity -> RoomSettingsActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomSettingsByAudienceActivity -> RoomSettingsByAudienceActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomTopicActivity -> RoomTopicActivity`
+- `com.kiyo.mobile.room.avroom.activity.VideoRoomMasterFinishedActivity -> VideoRoomMasterFinishedActivity`
+- `com.kiyo.mobile.room.avroom.activity.redpackage.RoomLuckyBagRecordActivity -> RoomLuckyBagRecordActivity`
+- `com.kiyo.mobile.room.avroom.other.p -> RoomFrameActivity`
+- `com.kiyo.mobile.service.DaemonService -> NotificationClickReceiver`
+- `com.kiyo.mobile.service.DaemonService -> DaemonService`
+- `com.kiyo.mobile.ui.MainActivity -> CommonWebViewActivity`
+- `com.kiyo.mobile.ui.MainActivity -> MainActivity`
+- `com.kiyo.mobile.ui.RoomNotificationActivity -> RoomNotificationActivity`
+- `com.kiyo.mobile.ui.example.lazyFragment.DebugLazyFragmentActivity -> DebugLazyFragmentActivity`
+- `com.kiyo.mobile.ui.home.activity.RankListActivity -> RankListActivity`
+- `com.kiyo.mobile.ui.launch.activity.SplashActivity -> CompleteInfoActivity`
+- `com.kiyo.mobile.ui.launch.activity.SplashActivity -> MainActivity`
+- `com.kiyo.mobile.ui.launch.activity.SplashActivity -> LoginActivity`
+- `com.kiyo.mobile.ui.launch.activity.SplashActivity -> SplashActivity`
+- `com.kiyo.mobile.ui.login.activity.LoginActivity -> LoginActivity`
+- `com.kiyo.mobile.ui.login.activity.PasswordLoginActivity -> PasswordLoginActivity`
+- `com.kiyo.mobile.ui.login.activity.SelectCountryActivity -> SelectCountryActivity`
+- `com.kiyo.mobile.ui.login.activity.VerificationLoginAuthActivity -> VerificationLoginAuthActivity`
+- `com.kiyo.mobile.ui.me.bills.activity.BillsActivity -> BillsActivity`
+- `com.kiyo.mobile.ui.me.setting.activity.AboutActivity -> AboutActivity`
+- `com.kiyo.mobile.ui.me.setting.activity.FeedbackActivity -> FeedbackActivity`
+- `com.kiyo.mobile.ui.me.setting.activity.LanguageActivity -> LanguageActivity`
+- `com.kiyo.mobile.ui.me.setting.activity.ResetBindPhoneActivity -> ResetBindPhoneActivity`
+- `com.kiyo.mobile.ui.me.setting.activity.ResetPwdActivity -> ResetPwdActivity`
+- `com.kiyo.mobile.ui.me.shopping.activity.DressUpMallActivity -> DressUpMallActivity`
+- `com.kiyo.mobile.ui.me.shopping.activity.DressUpMallBackpackActivity -> DressUpMallBackpackActivity`
+- `com.kiyo.mobile.ui.me.shopping.activity.GiveAwayGoodsActivity -> GiveAwayGoodsActivity`
+- `com.kiyo.mobile.ui.me.user.activity.GiftWallStateEditActivity -> GiftWallStateEditActivity`
+- `com.kiyo.mobile.ui.me.user.activity.InvitationDivisionActivity -> InvitationDivisionActivity`
+- `com.kiyo.mobile.ui.me.user.activity.InvitationPeopleActivity -> InvitationPeopleActivity`
+- `com.kiyo.mobile.ui.me.user.activity.MedalListActivity -> MedalListActivity`
+- `com.kiyo.mobile.ui.me.user.activity.ModifyUserInfoActivity -> ModifyUserInfoActivity`
+- `com.kiyo.mobile.ui.me.user.activity.ShareToFansActivity -> ShareToFansActivity`
+- `com.kiyo.mobile.ui.me.user.activity.ShareToFriendsActivity -> ShareToFriendsActivity`
+- `com.kiyo.mobile.ui.me.user.activity.UserInfoActivity -> UserInfoActivity`
+- `com.kiyo.mobile.ui.me.user.activity.UserInfoModifyActivity -> UserInfoModifyActivity`
+- `com.kiyo.mobile.ui.me.user.activity.WatchLiveListActivity -> WatchLiveListActivity`
+- `com.kiyo.mobile.ui.me.wallet.activity.BinderPhoneActivity -> BinderPhoneActivity`
+- `com.kiyo.mobile.ui.me.wallet.fragment.MineFragment -> UserInvitationActivity`
+- `com.kiyo.mobile.ui.me.wallet.fragment.MineFragment -> FansListActivity`
+- `com.kiyo.mobile.ui.me.wallet.fragment.MineFragment -> WalletActivity`
+- `com.kiyo.mobile.ui.message.fragment.MessageListFragment -> MessageSettingActivity`
+- `com.kiyo.mobile.ui.rank.activity.RankingChatListActivity -> RankingChatListActivity`
+- `com.kiyo.mobile.ui.rank.activity.VideoRankListActivity -> VideoRankListActivity`
+- `com.kiyo.mobile.ui.search.SearchActivity -> SearchActivity`
+- `com.kiyo.mobile.ui.wallet.activity.WalletActivity -> WalletActivity`
+- `com.kiyo.mobile.ui.web.activity.CommonWebViewActivity -> CommonWebViewActivity`
+- `com.kiyo.mobile.utils.j -> ForgetPasswordActivity`
+- `com.kiyo.mobile.utils.j -> SettingActivity`
+- `com.onesignal.PermissionsActivity -> PermissionsActivity`
+- `com.onesignal.FCMBroadcastReceiver -> FCMIntentJobService`
+- `com.kiyo.mobile.service.FirebaseMessageService -> SplashActivity`
+- `com.kiyo.mobile.room.avroom.activity.RoomInviteActivity -> RoomInviteActivity`
+- `com.kiyo.mobile.ui.message.activity.AttentionListActivity -> AttentionListActivity`
+- `com.kiyo.mobile.ui.message.activity.BlackListActivity -> BlackListActivity`
+- `com.kiyo.mobile.ui.message.activity.FriendsListActivity -> FriendsListActivity`

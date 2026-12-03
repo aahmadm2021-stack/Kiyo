@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="2">
+  <solid android:color="@color/timepicker_line">
+  </solid>
+  <size android:width="@dimen/picker_line_width">
+  </size>
+  <padding android:top="@dimen/picker_line_mar" android:bottom="@dimen/picker_line_mar">
+  </padding>
+</shape>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x11" android:id="@id/iv_head" android:tag="layout/layout_avatar_headwear_0" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintWidth_percent="0.75">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_headwear" android:tag="layout/layout_avatar_headwear_1" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.opensource.svgaplayer.SVGAImageView android:layout_gravity="0x11" android:id="@id/svga_wear" android:tag="layout/layout_avatar_headwear_2" android:visibility="2" android:layout_width="-1" android:layout_height="-1" app:clearsAfterDetached="true" app:clearsAfterStop="true">
+  </com.opensource.svgaplayer.SVGAImageView>
+</merge>

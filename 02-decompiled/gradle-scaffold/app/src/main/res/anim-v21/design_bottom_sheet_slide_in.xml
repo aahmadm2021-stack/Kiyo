@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="@res/0x010c000f" android:duration="@integer/bottom_sheet_slide_duration">
+  <translate android:fromYDelta="429496881" android:toYDelta="0">
+  </translate>
+  <alpha android:fromAlpha="0" android:toAlpha="1">
+  </alpha>
+</set>

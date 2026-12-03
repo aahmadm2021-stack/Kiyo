@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.luck.picture.lib.widget.SquareRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-2">
+  <ImageView android:id="@id/ivPicture" android:layout_width="-1" android:layout_height="-1" android:scaleType="6">
+  </ImageView>
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="12sp" android:textColor="@color/ps_color_white" android:gravity="0x11" android:id="@id/tvCheck" android:background="@drawable/ps_checkbox_selector" android:layout_width="-2" android:layout_height="-2" android:layout_margin="8dp" android:layout_alignParentEnd="true">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+  <View android:id="@id/btnCheck" android:background="@color/ps_color_transparent" android:layout_width="45dp" android:layout_height="45dp" android:layout_alignParentEnd="true">
+  </View>
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="11sp" android:textColor="@color/ps_color_white" android:gravity="0x10" android:id="@id/tv_duration" android:background="@drawable/ps_ic_shadow_bg" android:paddingLeft="5dp" android:layout_width="-1" android:layout_height="-2" android:text="00:00" android:drawableLeft="@drawable/ps_ic_video" android:drawablePadding="5dp" android:layout_alignParentBottom="true">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+</com.luck.picture.lib.widget.SquareRelativeLayout>

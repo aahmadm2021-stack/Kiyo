@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.appcompat.widget.AppCompatTextView xmlns:android="http://schemas.android.com/apk/res/android" android:textSize="@dimen/dp_16" android:textStyle="0x1" android:textColor="@color/color_333333" android:gravity="0x10" android:id="@id/tv_count" android:paddingLeft="@dimen/dp_25" android:paddingRight="@dimen/dp_25" android:layout_width="-1" android:layout_height="@dimen/dp_54" android:textDirection="5" android:paddingHorizontal="@dimen/dp_25">
+</androidx.appcompat.widget.AppCompatTextView>

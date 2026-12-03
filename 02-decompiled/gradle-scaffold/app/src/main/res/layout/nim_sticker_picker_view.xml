@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-2" android:layout_height="-2">
+  <RelativeLayout android:paddingLeft="10dp" android:paddingTop="4dp" android:paddingRight="10dp" android:paddingBottom="2dp" android:layout_width="-2" android:layout_height="90dp">
+    <TextView android:textSize="13sp" android:textColor="@color/black" android:ellipsize="3" android:gravity="0x1" android:id="@id/sticker_desc_label" android:layout_width="-1" android:layout_height="-2" android:maxLines="1" android:scrollHorizontally="false" android:layout_alignParentBottom="true">
+    </TextView>
+    <ImageView android:id="@id/sticker_thumb_image" android:layout_width="64dp" android:layout_height="64dp" android:layout_marginBottom="4dp" android:adjustViewBounds="true" android:layout_above="@id/sticker_desc_label" android:layout_centerInParent="true">
+    </ImageView>
+  </RelativeLayout>
+</LinearLayout>

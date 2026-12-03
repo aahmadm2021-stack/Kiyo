@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x11" android:orientation="1" android:id="@id/message_item_thumb_progress_cover" android:visibility="2" android:layout_width="-2" android:layout_height="-2">
+  <ProgressBar android:layout_gravity="0x11" android:id="@id/message_item_thumb_progress_bar" android:layout_width="-2" android:layout_height="-2" android:indeterminate="true" style="?attr/0x01010079">
+  </ProgressBar>
+  <TextView android:textColor="@color/gray7" android:id="@id/message_item_thumb_progress_text" android:layout_width="-2" android:layout_height="-2" android:textDirection="5">
+  </TextView>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.netease.nim.uikit.common.widget.CustomViewPager android:id="@id/view_pager_image" android:layout_width="-1" android:layout_height="-1">
+  </com.netease.nim.uikit.common.widget.CustomViewPager>
+  <include layout="@layout/nim_watch_media_download_progress_layout">
+  </include>
+</FrameLayout>

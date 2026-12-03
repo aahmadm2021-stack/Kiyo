@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-2">
+  <com.luck.picture.lib.widget.MediumBoldTextView android:enabled="false" android:textSize="14sp" android:textColor="@color/ps_color_9b" android:gravity="0x11" android:id="@id/ps_tv_preview" android:paddingLeft="15dp" android:paddingTop="10dp" android:paddingRight="15dp" android:paddingBottom="10dp" android:layout_width="-2" android:layout_height="-2" android:text="@string/ps_preview" android:layout_centerVertical="true">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="14sp" android:textColor="@color/ps_color_white" android:gravity="0x11" android:id="@id/ps_tv_editor" android:paddingLeft="15dp" android:paddingTop="10dp" android:paddingRight="15dp" android:paddingBottom="10dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="@string/ps_editor" android:layout_centerVertical="true">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+  <CheckBox android:textSize="14sp" android:textColor="@color/ps_color_white" android:gravity="0x11" android:id="@id/cb_original" android:background="@color/ps_color_transparent" android:paddingTop="10dp" android:paddingBottom="10dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:button="@drawable/ps_original_checkbox" android:text="@string/ps_default_original_image" android:includeFontPadding="false" android:layout_centerInParent="true" android:paddingStart="5dp">
+  </CheckBox>
+</merge>

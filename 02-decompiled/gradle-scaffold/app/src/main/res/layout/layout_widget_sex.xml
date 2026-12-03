@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:id="@id/dt_female_bg" android:tag="layout/layout_widget_sex_0" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:textDirection="5" app:d_radius="@dimen/dp_9" app:drawableType="0" app:endColor="#ffff98aa" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:startColor="#ffe8459d">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:id="@id/dt_male_bg" android:tag="layout/layout_widget_sex_1" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:textDirection="5" app:d_radius="@dimen/dp_9" app:drawableType="0" app:endColor="#ff00c1ff" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:startColor="#ff2271ff">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_gender" android:tag="layout/layout_widget_sex_2" android:layout_width="@dimen/dp_10" android:layout_height="@dimen/dp_10" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@id/tv_age" app:layout_constraintHorizontal_chainStyle="2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_9" android:textColor="@color/white" android:id="@id/tv_age" android:tag="layout/layout_widget_sex_3" android:layout_width="-2" android:layout_height="-2" android:includeFontPadding="false" android:textDirection="5" android:layout_marginStart="@dimen/dp_2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/iv_gender" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+</merge>

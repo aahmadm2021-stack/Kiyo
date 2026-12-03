@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-2" android:layout_height="-2">
+  <androidx.constraintlayout.widget.ConstraintLayout android:gravity="0x1" android:orientation="1" android:id="@id/indicator_bg_ll" android:paddingLeft="@dimen/dp_8" android:paddingTop="@dimen/dp_2" android:paddingRight="@dimen/dp_8" android:paddingBottom="@dimen/dp_2" android:layout_width="-2" android:layout_height="@dimen/dp_42" android:paddingHorizontal="@dimen/dp_8" android:paddingVertical="@dimen/dp_2">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_24" android:textStyle="0x1" android:textColor="@color/color_383950" android:gravity="0x11" android:id="@id/tv_name_ind" android:layout_width="-2" android:layout_height="0dp" android:layout_marginTop="@dimen/dp_1" android:includeFontPadding="false" app:layout_constraintBottom_toTopOf="@id/view_ind" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </androidx.appcompat.widget.AppCompatTextView>
+    <View android:id="@id/view_ind" android:background="@drawable/shape_fa5b72_bg" android:visibility="1" android:layout_width="@dimen/dp_10" android:layout_height="@dimen/dp_4" android:layout_marginTop="@dimen/dp_4" android:layout_below="@id/tv_name_ind" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="@id/tv_name_ind" app:layout_constraintStart_toStartOf="@id/tv_name_ind">
+    </View>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_arrow" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:src="@mipmap/ic_home_magic_indicator_arrow_normal" android:layout_marginStart="@dimen/dp_4" app:layout_constraintBottom_toBottomOf="@id/tv_name_ind" app:layout_constraintStart_toEndOf="@id/tv_name_ind" app:layout_constraintTop_toTopOf="@id/tv_name_ind">
+    </androidx.appcompat.widget.AppCompatImageView>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

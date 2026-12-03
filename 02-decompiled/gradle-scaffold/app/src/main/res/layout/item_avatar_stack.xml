@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/cl_avatar" android:layout_width="-2" android:layout_height="-2">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/avatar" android:padding="@dimen/dp_half" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/ic_default_avatar" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="@color/white" app:strokeWidth="@dimen/dp_1">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_crown" android:visibility="1" android:layout_width="-2" android:layout_height="-2" android:contentDescription="@res/0x00000000" app:layout_constraintCircle="@id/avatar" app:layout_constraintCircleAngle="330" app:layout_constraintCircleRadius="@dimen/dp_15" app:srcCompat="@mipmap/icon_avatar_crown">
+  </androidx.appcompat.widget.AppCompatImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

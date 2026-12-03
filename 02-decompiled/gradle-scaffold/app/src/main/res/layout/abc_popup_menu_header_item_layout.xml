@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:paddingLeft="16dp" android:paddingRight="16dp" android:layout_width="-1" android:layout_height="?attr/dropdownListPreferredItemHeight" android:minWidth="196dp">
+  <TextView android:textAppearance="?attr/textAppearancePopupMenuHeader" android:ellipsize="4" android:layout_gravity="0x10" android:id="@res/0x01020016" android:fadingEdge="0x1000" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:textAlignment="5">
+  </TextView>
+</FrameLayout>

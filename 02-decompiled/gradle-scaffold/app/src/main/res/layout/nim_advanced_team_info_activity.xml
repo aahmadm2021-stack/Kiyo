@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+      <include layout="@layout/nim_action_bar_right_clickable_tv">
+      </include>
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+  <ScrollView android:scrollbarStyle="0x2000000" android:background="@color/color_background" android:layout_width="-1" android:layout_height="-1" android:fillViewport="true" style="@style/scroll_view">
+    <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+      <RelativeLayout android:id="@id/team_info_header" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="20dp" android:layout_marginBottom="20dp" android:layout_marginStart="25dp" android:layout_marginEnd="15dp">
+        <ImageView android:id="@id/team_head_image" android:layout_width="50dp" android:layout_height="50dp">
+        </ImageView>
+        <TextView android:textSize="@dimen/text_size_17" android:textColor="@color/color_black_333333" android:id="@id/team_name" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="10dp" android:layout_marginTop="5dp" android:text="Team Name" android:layout_toRightOf="@id/team_head_image">
+        </TextView>
+        <TextView android:textSize="@dimen/text_size_14" android:textColor="@color/color_grey_999999" android:id="@id/team_id" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="8dp" android:text="creator" android:layout_below="@id/team_name" android:layout_alignLeft="@id/team_name">
+        </TextView>
+        <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_grey_999999" android:id="@id/temp_text_with" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="12dp" android:text="于" android:layout_toRightOf="@id/team_id" android:layout_alignTop="@id/team_id">
+        </TextView>
+        <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_grey_999999" android:id="@id/team_create_time" android:layout_width="-2" android:layout_height="-2" android:text="2015-02-22" android:layout_toRightOf="@id/temp_text_with" android:layout_alignTop="@id/temp_text_with">
+        </TextView>
+        <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_grey_999999" android:layout_width="-2" android:layout_height="-2" android:text="创建" android:layout_toRightOf="@id/team_create_time" android:layout_alignTop="@id/team_create_time">
+        </TextView>
+        <ImageView android:background="@drawable/nim_arrow_right" android:layout_width="-2" android:layout_height="-2" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+        </ImageView>
+      </RelativeLayout>
+      <include android:id="@id/team_mime_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+      <include android:id="@id/team_memeber_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+      <com.netease.nim.uikit.team.ui.TeamInfoGridView android:gravity="0x11" android:id="@id/team_member_grid_view" android:background="@color/white" android:paddingLeft="12dp" android:paddingTop="16dp" android:paddingRight="12dp" android:paddingBottom="25dp" android:layout_width="-1" android:layout_height="-2" android:verticalSpacing="16dp" android:numColumns="5" style="@style/grid_view">
+      </com.netease.nim.uikit.team.ui.TeamInfoGridView>
+      <LinearLayout android:orientation="1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="20dp" android:layout_marginBottom="20dp">
+        <include android:id="@id/team_name_layout" layout="@layout/nim_advanced_team_info_divider_item">
+        </include>
+        <include android:id="@id/team_introduce_layout" layout="@layout/nim_advanced_team_info_divider_item">
+        </include>
+        <include android:id="@id/team_announcement_layout" layout="@layout/nim_advanced_team_info_divider_item">
+        </include>
+        <include android:id="@id/team_extension_layout" layout="@layout/nim_advanced_team_info_divider_item">
+        </include>
+        <include android:id="@id/team_notification_config_layout" layout="@layout/nim_advanced_team_info_divider_item">
+        </include>
+      </LinearLayout>
+      <include android:id="@id/team_authentication_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+      <include android:id="@id/team_invite_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+      <include android:id="@id/team_info_update_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+      <include android:id="@id/team_invitee_authen_layout" layout="@layout/nim_advanced_team_info_divider_item">
+      </include>
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>

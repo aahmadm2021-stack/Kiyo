@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/container_view" android:layout_width="@dimen/dp_70" android:layout_height="-2" android:minHeight="@dimen/dp_60">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_turntable" android:tag="layout/layout_widget_turntable_float_0" android:layout_width="@dimen/dp_41" android:layout_height="@dimen/dp_41" android:layout_marginBottom="@dimen/dp_3" android:src="@mipmap/ic_more_turntable" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toTopOf="@id/tv_turntable_state" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/text_size_10" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x10" android:id="@id/tv_turntable_state" android:tag="layout/layout_widget_turntable_float_1" android:paddingLeft="@dimen/dp_8" android:paddingRight="@dimen/dp_8" android:layout_width="0dp" android:layout_height="@dimen/dp_16" android:text="@string/pk_wait" android:drawableStart="@mipmap/ic_game_turntable_people" android:paddingHorizontal="@dimen/dp_8" app:d_radius="@dimen/dp_8" app:drawableType="0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintWidth_max="-2" app:solidColor="@color/black_transparent_20">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</merge>

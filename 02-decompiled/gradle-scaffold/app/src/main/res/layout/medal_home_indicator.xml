@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:orientation="1" android:id="@id/indicator_bg_ll" android:paddingLeft="@dimen/dp_15" android:paddingRight="@dimen/dp_15" android:layout_width="-2" android:layout_height="-2" android:paddingHorizontal="@dimen/dp_15">
+  <com.kiyo.mobile.ui.widget.GradientTextView android:textSize="@dimen/dp_22" android:textStyle="0x1" android:textColor="@color/color_333333" android:gravity="0x11" android:id="@id/tv_name_ind" android:layout_width="-2" android:layout_height="-2" android:textDirection="5" app:endColor="#ffcba068" app:gradientAngle="270" app:startColor="#ffffeed1">
+  </com.kiyo.mobile.ui.widget.GradientTextView>
+  <View android:id="@id/view_ind" android:background="@drawable/shape_d1a070_bg" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_4" android:layout_marginTop="@dimen/dp_5">
+  </View>
+</LinearLayout>

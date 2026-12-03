@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@drawable/nim_popup_menu_item_black_selector" android:layout_width="-1" android:layout_height="-2" android:minHeight="44dp" android:paddingStart="10dp" android:paddingEnd="25dp">
+  <ImageView android:id="@id/popup_menu_icon" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="15dp" android:layout_marginRight="15dp" android:layout_centerVertical="true" android:contentDescription="@string/empty">
+  </ImageView>
+  <TextView android:textSize="17sp" android:textColor="@color/white" android:ellipsize="3" android:id="@id/popup_menu_title" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:layout_centerVertical="true" android:layout_toEndOf="@id/popup_menu_icon">
+  </TextView>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2">
+  <com.netease.nim.uikit.common.ui.imageview.MsgThumbImageView android:gravity="0x11" android:layout_gravity="0x10" android:id="@id/message_item_thumb_thumbnail" android:padding="0dp" android:layout_width="-2" android:layout_height="-2" android:scaleType="6" android:contentDescription="@string/empty">
+  </com.netease.nim.uikit.common.ui.imageview.MsgThumbImageView>
+  <include layout="@layout/nim_message_item_thumb_progress_bar_text">
+  </include>
+</FrameLayout>

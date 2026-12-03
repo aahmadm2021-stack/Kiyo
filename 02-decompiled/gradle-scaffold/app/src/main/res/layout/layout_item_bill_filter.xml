@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="@dimen/dp_107" android:layout_height="@dimen/dp_34">
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/dtv_bg" android:layout_width="-1" android:layout_height="@dimen/dp_34" app:d_radius="@dimen/dp_20" app:drawableType="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:selectSoildColor="@color/color_F6F6F6" app:selectState="0" app:solidColor="#fffff6e7">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv" android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_6" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@id/tv" app:layout_constraintHorizontal_chainStyle="2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <TextView android:textSize="@dimen/dp_14" android:textColor="@color/color_333333" android:ellipsize="3" android:id="@id/tv" android:layout_width="-2" android:layout_height="-2" android:lines="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/iv" app:layout_constraintTop_toTopOf="0">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

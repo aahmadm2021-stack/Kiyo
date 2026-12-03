@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/activity_debug_lazy_fragment_0" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:title="@string/app_name" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/view_pager" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/toolbar">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</androidx.constraintlayout.widget.ConstraintLayout>

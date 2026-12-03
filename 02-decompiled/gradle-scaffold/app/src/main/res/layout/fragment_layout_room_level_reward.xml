@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:tag="layout/fragment_layout_room_level_reward_0" android:padding="@dimen/dp_16" android:layout_width="-1" android:layout_height="-1">
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/white_alpha_70" android:id="@id/title" android:layout_width="-1" android:layout_height="-2" android:lineHeight="@dimen/dp_25" app:layout_constraintTop_toTopOf="0">
+  </TextView>
+  <androidx.core.widget.NestedScrollView android:layout_width="-1" android:layout_height="0dp" android:fillViewport="true" android:layout_weight="1" android:overScrollMode="2">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-2">
+      <androidx.constraintlayout.widget.Group android:id="@id/gp_for_room_owner" android:visibility="2" android:layout_width="-1" android:layout_height="-2" app:constraint_referenced_ids="title_for_room_owner,list_for_room_owner">
+      </androidx.constraintlayout.widget.Group>
+      <TextView android:textSize="@dimen/dp_16" android:textColor="@color/white" android:id="@id/title_for_room_owner" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_24" android:text="@string/room_level_task_reward_for_room_owner" app:layout_constraintTop_toTopOf="0">
+      </TextView>
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/list_for_room_owner" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_4" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:layout_constraintTop_toBottomOf="@id/title_for_room_owner" app:spanCount="4">
+      </androidx.recyclerview.widget.RecyclerView>
+      <androidx.constraintlayout.widget.Group android:id="@id/gp_for_room" android:visibility="2" android:layout_width="-1" android:layout_height="-2" app:constraint_referenced_ids="title_for_room,list_for_room">
+      </androidx.constraintlayout.widget.Group>
+      <TextView android:textSize="@dimen/dp_16" android:textColor="@color/white" android:id="@id/title_for_room" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_20" android:text="@string/room_level_task_reward_for_room" app:layout_constraintTop_toBottomOf="@id/list_for_room_owner">
+      </TextView>
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/list_for_room" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_4" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:layout_constraintTop_toBottomOf="@id/title_for_room" app:spanCount="4">
+      </androidx.recyclerview.widget.RecyclerView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.core.widget.NestedScrollView>
+  <TextView android:textSize="@dimen/dp_16" android:textStyle="0x1" android:textColor="@color/color_FF2FD4EF" android:gravity="0x11" android:id="@id/btn_detail" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_24" android:text="@string/room_level_task_reward_detail">
+  </TextView>
+</androidx.appcompat.widget.LinearLayoutCompat>

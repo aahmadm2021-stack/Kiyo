@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/bg" android:paddingTop="@dimen/dp_10" android:layout_width="295dp" android:layout_height="0dp" android:src="@mipmap/bg_game_turntable_result" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHeight_max="-2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/bg_animate" android:layout_width="-2" android:layout_height="-2" android:src="@mipmap/bg_game_turntable_avater_win_glow" app:layout_constraintCircle="@id/ic_avatar">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/ic_crown" android:layout_width="-2" android:layout_height="-2" android:src="@mipmap/icon_game_turntable_avater_crown" app:layout_constraintCircle="@id/ic_avatar" app:layout_constraintCircleAngle="315" app:layout_constraintCircleRadius="65dp">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/ic_avatar" android:layout_width="120dp" android:layout_height="120dp" android:src="@drawable/nim_avatar_default" android:contentDescription="@res/0x00000000" app:layout_constraintBottom_toBottomOf="@id/avatar_frame" app:layout_constraintEnd_toEndOf="@id/avatar_frame" app:layout_constraintStart_toStartOf="@id/avatar_frame" app:layout_constraintTop_toTopOf="@id/avatar_frame">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/avatar_frame" android:layout_width="-2" android:layout_height="-2" android:src="@mipmap/ic_game_turntable_avatar_frame" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toTopOf="@id/bg">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/ic_win" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_40" android:src="@mipmap/ic_game_turntable_winner" app:layout_constraintBottom_toBottomOf="@id/bg_animate" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <TextView android:textSize="@dimen/dp_20" android:textStyle="0x1" android:textColor="@color/white" android:ellipsize="3" android:gravity="0x11" android:id="@id/tv_nick" android:layout_width="0dp" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_5" android:layout_marginRight="@dimen/dp_10" android:singleLine="true" android:layout_marginHorizontal="@dimen/dp_10" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/ic_win">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_20" android:textColor="@color/color_FFFFD486" android:gravity="0x11" android:id="@id/hint" android:layout_width="0dp" android:layout_height="-2" android:layout_marginTop="@dimen/dp_14" android:text="@string/turntable_user_out_win" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/tv_nick">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_26" android:textStyle="0x1" android:textColor="@color/color_FFFFD486" android:gravity="0x11" android:id="@id/tv_coins" android:layout_width="0dp" android:layout_height="-2" android:layout_marginTop="@dimen/dp_14" android:drawableLeft="@mipmap/ic_game_turntable_coin_big" android:drawablePadding="@dimen/dp_6" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toBottomOf="@id/hint" app:layout_constraintWidth_max="-2">
+  </TextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_19" android:src="@mipmap/ic_game_turntable_play_again" app:layout_constraintBottom_toBottomOf="@id/bg" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg">
+  </androidx.appcompat.widget.AppCompatImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <com.kiyo.mobile.room.avroom.widget.barrage.BarrageView android:id="@id/barrage_view" android:tag="layout/layout_widget_lazy_gift_view_0" android:layout_width="-1" android:layout_height="-1">
+  </com.kiyo.mobile.room.avroom.widget.barrage.BarrageView>
+  <com.kiyo.mobile.room.avroom.widget.gift.combo.ComboGiftView android:id="@id/combo_view" android:tag="layout/layout_widget_lazy_gift_view_1" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_305" android:layout_marginBottom="@dimen/dp_3">
+  </com.kiyo.mobile.room.avroom.widget.gift.combo.ComboGiftView>
+  <com.kiyo.mobile.room.avroom.widget.gift.threshold.GiftThresholdView android:id="@id/threshold_view" android:tag="layout/layout_widget_lazy_gift_view_2" android:visibility="2" android:layout_width="-1" android:layout_height="-1">
+  </com.kiyo.mobile.room.avroom.widget.gift.threshold.GiftThresholdView>
+  <com.kiyo.mobile.room.avroom.widget.gift.effct.GiftEffectsView android:id="@id/gift_effect_view" android:tag="layout/layout_widget_lazy_gift_view_3" android:layout_width="-1" android:layout_height="-1">
+  </com.kiyo.mobile.room.avroom.widget.gift.effct.GiftEffectsView>
+</merge>

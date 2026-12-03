@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:layout_gravity="0x11" android:background="@drawable/nim_dialog_toast_bg" android:layout_width="-2" android:layout_height="-2">
+  <RelativeLayout android:layout_gravity="0x11" android:layout_width="-2" android:layout_height="-2">
+    <ProgressBar android:id="@id/easy_progress_bar" android:layout_width="60dp" android:layout_height="60dp" android:layout_centerHorizontal="true">
+    </ProgressBar>
+    <TextView android:textSize="18sp" android:textColor="@res/0x0106000b" android:gravity="0x11" android:id="@id/easy_progress_dialog_message" android:paddingTop="14dp" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_below="@id/easy_progress_bar" android:layout_centerHorizontal="true">
+    </TextView>
+  </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/srl_base_refresh" android:tag="layout/fragment_rank_contribute_list_item_wealth_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/transparent" android:layout_width="-1" android:layout_height="-1">
+    <com.kiyo.mobile.ui.home.widget.RankListWealthView android:id="@id/rl_view" android:layout_width="-1" android:layout_height="-2" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </com.kiyo.mobile.ui.home.widget.RankListWealthView>
+    <com.juxiao.androidx.widget.DrawableTextView android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" android:layout_marginHorizontal="@dimen/dp_16" app:d_radius="@dimen/dp_8" app:drawableType="0" app:layout_constraintBottom_toBottomOf="@id/rv_base_list" app:layout_constraintEnd_toEndOf="@id/rv_base_list" app:layout_constraintStart_toStartOf="@id/rv_base_list" app:layout_constraintTop_toTopOf="@id/rv_base_list" app:solidColor="@color/black_transparent_40" app:strikeColor="#1fffffff" app:strikeWidth="@dimen/dp_1">
+    </com.juxiao.androidx.widget.DrawableTextView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_32" android:layout_marginRight="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_24" android:overScrollMode="2" android:layout_marginHorizontal="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/rl_view">
+    </androidx.recyclerview.widget.RecyclerView>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

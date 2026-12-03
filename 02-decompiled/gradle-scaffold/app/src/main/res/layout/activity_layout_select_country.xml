@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/transparent" app:hasLine="false" app:hasRightImg="false" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:lineColor="@color/transparent" app:rightImageState="0x8" app:title="@string/please_select_country" app:titleColor="@color/color_333333" app:titleSize="@dimen/dp_18" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <androidx.legacy.widget.Space android:id="@id/sp_input" android:layout_width="-1" android:layout_height="@dimen/dp_56" android:layout_marginStart="@dimen/dp_20" android:layout_marginEnd="@dimen/dp_12" app:layout_constraintTop_toBottomOf="@id/toolbar">
+  </androidx.legacy.widget.Space>
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/dtv_bg" android:layout_width="0dp" android:layout_height="@dimen/dp_32" app:d_radius="@dimen/dp_16" app:drawableType="0" app:layout_constraintBottom_toBottomOf="@id/sp_input" app:layout_constraintEnd_toStartOf="@id/bt_search" app:layout_constraintStart_toStartOf="@id/sp_input" app:layout_constraintTop_toTopOf="@id/sp_input" app:solidColor="@color/color_fff2f2f2">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_search" android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="@mipmap/icon_home_search" android:tint="@color/color_CCCCCC" android:layout_marginStart="@dimen/dp_9" app:layout_constraintBottom_toBottomOf="@id/dtv_bg" app:layout_constraintStart_toStartOf="@id/dtv_bg" app:layout_constraintTop_toTopOf="@id/dtv_bg" app:tint="@color/color_CCCCCC">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <EditText android:textSize="@dimen/dp_16" android:id="@id/et_search" android:background="@color/transparent" android:layout_width="0dp" android:layout_height="0dp" android:hint="@string/search_country" android:lines="1" android:imeOptions="0x3" android:layout_marginStart="@dimen/dp_9" app:layout_constraintBottom_toBottomOf="@id/dtv_bg" app:layout_constraintEnd_toEndOf="@id/dtv_bg" app:layout_constraintStart_toEndOf="@id/iv_search" app:layout_constraintTop_toTopOf="@id/dtv_bg">
+  </EditText>
+  <TextView android:textSize="@dimen/dp_16" android:textColor="@color/color_333333" android:id="@id/bt_search" android:padding="@dimen/dp_8" android:layout_width="-2" android:layout_height="-2" android:text="@string/search" android:layout_marginStart="@dimen/dp_4" app:layout_constraintBottom_toBottomOf="@id/sp_input" app:layout_constraintEnd_toEndOf="@id/sp_input" app:layout_constraintStart_toEndOf="@id/dtv_bg" app:layout_constraintTop_toTopOf="@id/sp_input">
+  </TextView>
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout android:orientation="1" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_weight="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/sp_input">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl_base_refresh" android:layout_width="-1" android:layout_height="-1">
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+      </androidx.recyclerview.widget.RecyclerView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

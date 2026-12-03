@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:tag="layout/activity_ranking_chat_list_0" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:background="@drawable/icon_ranking_chat_title_second" android:layout_width="-1" android:layout_height="-2">
+    <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/transparent" app:leftImgRes="@drawable/arrow_left_white" app:title="@string/contribute_text" app:titleColor="@color/white" app:titleSize="@dimen/dp_17" style="@style/AppToolBar_style">
+    </com.juxiao.androidx.widget.AppToolBar>
+    <LinearLayout android:gravity="0x11" android:layout_width="-1" android:layout_height="64dp" android:layout_below="@id/toolbar">
+      <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/top_ranking_bt" android:background="@drawable/icon_ranking_chat_select" android:layout_width="-2" android:layout_height="-1" android:minWidth="113dp" android:text="@string/wealth_list" android:textAllCaps="false">
+      </androidx.appcompat.widget.AppCompatButton>
+      <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/dp_14" android:textColor="@color/white" android:gravity="0x11" android:id="@id/charm_ranking_bt" android:background="@color/transparent" android:layout_width="-2" android:layout_height="-1" android:minWidth="113dp" android:text="@string/charm_list" android:textAllCaps="false">
+      </androidx.appcompat.widget.AppCompatButton>
+    </LinearLayout>
+  </RelativeLayout>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewPager" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</LinearLayout>

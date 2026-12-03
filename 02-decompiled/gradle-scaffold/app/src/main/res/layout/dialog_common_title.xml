@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@drawable/shape_white_conner_15dp" android:layout_width="-1" android:layout_height="-1">
+  <TextView android:textSize="15sp" android:textColor="#ff1a1a1a" android:gravity="0x1" android:id="@id/tv_title" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="40dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp">
+  </TextView>
+  <View android:background="#ffe4e5e6" android:layout_width="-1" android:layout_height="0.5dp" android:layout_marginTop="30dp">
+  </View>
+  <RelativeLayout android:layout_width="-1" android:layout_height="45dp">
+    <View android:id="@id/one" android:background="#ffe4e5e6" android:layout_width="0.5dp" android:layout_height="-1" android:layout_centerHorizontal="true">
+    </View>
+    <TextView android:textSize="17sp" android:textColor="#ff31b2f7" android:gravity="0x11" android:id="@id/tv_cancel" android:layout_width="-1" android:layout_height="-1" android:layout_toStartOf="@id/one">
+    </TextView>
+    <TextView android:textSize="17sp" android:textColor="#ff31b2f7" android:gravity="0x11" android:id="@id/tv_sure" android:layout_width="-1" android:layout_height="-1" android:layout_toEndOf="@id/one">
+    </TextView>
+  </RelativeLayout>
+</LinearLayout>

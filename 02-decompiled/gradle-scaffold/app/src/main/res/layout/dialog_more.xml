@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="@drawable/bg_room_game" android:layout_width="-1" android:layout_height="-2">
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/room_more_g" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_17" android:overScrollMode="2" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="4">
+  </androidx.recyclerview.widget.RecyclerView>
+</LinearLayout>

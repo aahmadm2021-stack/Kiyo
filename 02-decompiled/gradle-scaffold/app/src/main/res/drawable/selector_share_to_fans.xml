@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_selected="true">
+    <shape android:shape="0">
+      <gradient android:startColor="#ffffc876" android:endColor="#ffe99a29" android:angle="0">
+      </gradient>
+      <corners android:radius="25dp">
+      </corners>
+    </shape>
+  </item>
+  <item android:state_selected="false">
+    <shape android:shape="0">
+      <solid android:color="#fff7f2f2">
+      </solid>
+      <corners android:radius="25dp">
+      </corners>
+    </shape>
+  </item>
+</selector>

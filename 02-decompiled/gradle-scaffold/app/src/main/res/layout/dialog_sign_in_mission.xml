@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/dialog_sign_in_mission_0" android:paddingBottom="@dimen/dp_70" android:layout_width="-1" android:layout_height="-2" android:layout_marginStart="@dimen/dp_31" android:layout_marginEnd="@dimen/dp_31">
+  <ImageView android:id="@id/iv_bg" android:layout_width="-2" android:layout_height="@dimen/dp_100" android:scaleType="6" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:srcCompat="@drawable/bg_dialog_sign_in_mission">
+  </ImageView>
+  <View android:background="@drawable/bg_sign_in_mission" android:layout_width="-1" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toTopOf="@id/dtv_title_bg">
+  </View>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="15sp" android:textColor="@color/white" android:gravity="0x11" android:id="@id/dtv_title_bg" android:layout_width="-1" android:layout_height="@dimen/dp_60" app:drawableType="0" app:endColor="@color/color_fffe5274" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/iv_bg" app:leftTopRadius="@dimen/dp_24" app:rightTopRadius="@dimen/dp_24" app:startColor="@color/color_ffff8e63">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <TextView android:textSize="@dimen/dp_16" android:textColor="@color/color_white" android:id="@id/tv_title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_9" android:text="@string/daily_check_in" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="@id/dtv_title_bg">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:id="@id/tv_tips" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_2" android:text="@string/log_in_every_toget_reward" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/tv_title">
+  </TextView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_mission" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_14" android:layout_marginStart="@dimen/dp_18" android:layout_marginEnd="@dimen/dp_18" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/dtv_title_bg">
+  </androidx.recyclerview.widget.RecyclerView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_mission2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_13" android:layout_marginBottom="@dimen/dp_14" android:layout_marginStart="@dimen/dp_18" android:layout_marginEnd="@dimen/dp_18" app:layout_constraintBottom_toTopOf="@id/dtv_confirm" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/rv_mission">
+  </androidx.recyclerview.widget.RecyclerView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="15sp" android:textColor="@color/white" android:gravity="0x11" android:id="@id/dtv_confirm" android:layout_width="@dimen/dp_206" android:layout_height="@dimen/dp_46" android:layout_marginTop="@dimen/dp_1" android:layout_marginBottom="@dimen/dp_20" android:text="@string/check_in" app:d_radius="@dimen/dp_26" app:drawableType="0" app:endColor="@color/color_fffe525e" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/rv_mission2" app:startColor="@color/color_ffff7252">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

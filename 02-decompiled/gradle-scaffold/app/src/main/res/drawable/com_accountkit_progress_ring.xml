@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<rotate xmlns:android="http://schemas.android.com/apk/res/android" android:fromDegrees="0" android:toDegrees="720" android:pivotX="1073741872" android:pivotY="1073741872">
+  <shape android:shape="3" android:useLevel="false" android:innerRadius="37dp" android:thickness="4dp">
+    <gradient android:startColor="#00000000" android:endColor="#ffffffff" android:useLevel="false" android:angle="0" android:type="2">
+    </gradient>
+  </shape>
+</rotate>

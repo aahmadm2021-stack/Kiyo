@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.appcompat.widget.AppCompatTextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:textSize="@dimen/dp_12" android:textColor="#fff9cf87" android:gravity="0x1" android:layout_width="-1" android:layout_height="@dimen/dp_100" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_20" android:text="@string/get_one" android:textDirection="5" app:drawableTopCompat="@mipmap/ic_online_vip_member_empty">
+</androidx.appcompat.widget.AppCompatTextView>

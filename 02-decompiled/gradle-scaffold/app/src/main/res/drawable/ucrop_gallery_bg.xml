@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:left="-1dp" android:right="-1dp" android:bottom="-1dp">
+    <shape android:shape="0">
+      <solid android:color="@color/ucrop_color_widget_background">
+      </solid>
+      <stroke android:width="0.5dp" android:color="@color/ucrop_color_divider_line">
+      </stroke>
+      <padding android:left="0dp" android:right="0dp">
+      </padding>
+      <corners android:radius="0dp">
+      </corners>
+    </shape>
+  </item>
+</layer-list>

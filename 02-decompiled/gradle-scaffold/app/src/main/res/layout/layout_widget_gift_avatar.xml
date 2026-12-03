@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="@dimen/dp_32">
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@color/color_ff595957" android:id="@id/tv_send" android:tag="layout/layout_widget_gift_avatar_0" android:layout_width="-2" android:layout_height="-2" android:text="@string/send" android:includeFontPadding="false" android:textDirection="5" android:layout_marginStart="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/avatar_list" android:tag="layout/layout_widget_gift_avatar_1" android:layout_width="@dimen/dp_0" android:layout_height="@dimen/dp_32" android:layout_centerVertical="true" android:overScrollMode="2" android:layout_marginStart="@dimen/dp_6" android:layout_marginEnd="@dimen/dp_6" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@id/tv_gift_all" app:layout_constraintStart_toEndOf="@id/tv_send" app:layout_constraintTop_toTopOf="0">
+  </androidx.recyclerview.widget.RecyclerView>
+  <androidx.constraintlayout.widget.Group android:id="@id/group_check" android:tag="layout/layout_widget_gift_avatar_2" android:visibility="2" android:layout_width="-2" android:layout_height="-2" app:constraint_referenced_ids="cb_gift_all, tv_gift_all">
+  </androidx.constraintlayout.widget.Group>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/tv_gift_all" android:tag="layout/layout_widget_gift_avatar_3" android:background="@mipmap/ic_gift_avatar_default" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginEnd="@dimen/dp_18" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="#fff7b73b">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="8sp" android:textColor="@color/color_FFA16C2F" android:gravity="0x11" android:id="@id/cb_gift_all" android:tag="layout/layout_widget_gift_avatar_4" android:background="@drawable/selector_send_gift_people" android:clickable="false" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:text="@string/all_micro_select" android:layout_alignBottom="@id/tv_gift_all" android:layout_alignEnd="@id/tv_gift_all" app:layout_constraintBottom_toBottomOf="@id/tv_gift_all" app:layout_constraintEnd_toEndOf="@id/tv_gift_all">
+  </androidx.appcompat.widget.AppCompatTextView>
+</merge>

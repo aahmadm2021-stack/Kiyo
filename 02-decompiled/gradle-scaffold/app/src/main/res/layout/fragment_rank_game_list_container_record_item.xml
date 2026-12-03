@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.kiyo.mobile.ui.home.widget.CustomSwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/srl_base_refresh" android:tag="layout/fragment_rank_game_list_container_record_item_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.recyclerview.widget.RecyclerView android:orientation="1" android:id="@id/rv_base_list" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginTop="@dimen/dp_15" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/tv_countdown">
+  </androidx.recyclerview.widget.RecyclerView>
+</com.kiyo.mobile.ui.home.widget.CustomSwipeRefreshLayout>

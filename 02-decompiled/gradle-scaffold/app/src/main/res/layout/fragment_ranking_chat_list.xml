@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:tag="layout/fragment_ranking_chat_list_0" android:layout_width="-1" android:layout_height="-1">
+  <FrameLayout android:background="@drawable/icon_ranking_chat_title_third" android:layout_width="-1" android:layout_height="@dimen/dp_60">
+    <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="-1" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_40" android:layout_marginTop="@dimen/dp_5" android:layout_marginRight="@dimen/dp_40" android:layout_marginHorizontal="@dimen/dp_40">
+    </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  </FrameLayout>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewpager" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</LinearLayout>

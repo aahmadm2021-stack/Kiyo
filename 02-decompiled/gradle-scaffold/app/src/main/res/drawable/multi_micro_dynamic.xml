@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:id="@res/0x01020000" android:drawable="@mipmap/ic_multi_micro_dynamic_normal">
+  </item>
+  <item android:id="@res/0x0102000d">
+    <clip android:gravity="0x50" android:drawable="@mipmap/ic_multi_micro_dynamic_speaker" android:clipOrientation="0x2">
+    </clip>
+  </item>
+</layer-list>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/layout_mic_apply_tips_0" android:background="@drawable/shape_micro_apply_tips" android:layout_width="-2" android:layout_height="@dimen/dp_33">
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_11" android:textColor="@color/white" android:id="@id/tv_tips" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_5" android:layout_marginRight="@dimen/dp_5" android:text="@string/live_linking" android:layout_marginHorizontal="@dimen/dp_5" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/iv_avatar" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/iv_avatar" android:padding="@dimen/dp_half" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:contentDescription="@res/0x00000000" android:layout_marginStart="@dimen/dp_5" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="@color/white" app:strokeWidth="@dimen/dp_1">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

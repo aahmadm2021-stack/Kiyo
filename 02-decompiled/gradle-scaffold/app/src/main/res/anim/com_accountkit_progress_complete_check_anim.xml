@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="@res/0x010a0008" android:shareInterpolator="false" android:ordering="1">
+  <objectAnimator android:duration="@res/0x010e0000" android:valueFrom="M45,107 l0,0  q0,0 0,0 l0,0" android:valueTo="M45,107 l36,36  q5,5 10,0 l0,0" android:valueType="2" android:propertyName="pathData">
+  </objectAnimator>
+  <objectAnimator android:duration="@res/0x010e0000" android:valueFrom="M45,107 l36,36  q5,5 10,0 l0,0" android:valueTo="M45,107 l36,36  q5,5 10,0 l80,-80" android:valueType="2" android:propertyName="pathData">
+  </objectAnimator>
+</set>

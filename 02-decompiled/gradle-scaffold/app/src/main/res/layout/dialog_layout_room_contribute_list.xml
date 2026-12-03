@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x50" android:layout_width="-1" android:layout_height="426dp">
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/tv_background" android:layout_width="-1" android:layout_height="-1" app:drawableType="0" app:leftTopRadius="@dimen/dp_16" app:rightTopRadius="@dimen/dp_16">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_title" android:layout_width="-1" android:layout_height="-2" android:src="@mipmap/ic_room_contribute_list_title" android:scaleType="1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_22" android:textStyle="0x1" android:textColor="#ffdd941d" android:id="@id/tv_title" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_20" android:text="@string/contribution_list" android:textDirection="5" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout android:orientation="1" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginTop="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/tv_title">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl_base_refresh" android:layout_width="-1" android:layout_height="-1">
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+      </androidx.recyclerview.widget.RecyclerView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

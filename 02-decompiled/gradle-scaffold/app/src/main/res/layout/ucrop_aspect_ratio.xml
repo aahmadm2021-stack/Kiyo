@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout style="@style/ucrop_WrapperIconState">
+  <com.yalantis.ucrop.view.widget.AspectRatioTextView style="@style/ucrop_TextViewCropAspectRatio">
+  </com.yalantis.ucrop.view.widget.AspectRatioTextView>
+</FrameLayout>

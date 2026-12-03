@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" style="@style/AccountKit.Container">
+  <TextView android:gravity="0x1" android:id="@id/com_accountkit_text" android:layout_width="-1" android:layout_height="-2" style="@style/AccountKit.AgreementText">
+  </TextView>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

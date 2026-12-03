@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar_layout" android:layout_width="-1" android:layout_height="-2" app:elevation="0dp">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?attr/colorPrimary" android:layout_width="-1" android:layout_height="?attr/actionBarSize" app:titleTextAppearance="@style/Toolbar.TitleText">
+    </androidx.appcompat.widget.Toolbar>
+  </com.google.android.material.appbar.AppBarLayout>
+  <ScrollView android:scrollbarStyle="0x2000000" android:background="@color/color_background" android:layout_width="-1" android:layout_height="-1" android:fillViewport="true" style="@style/scroll_view">
+    <LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-1">
+      <com.netease.nim.uikit.team.ui.TeamInfoGridView android:id="@id/team_member_grid" android:background="@color/color_background" android:paddingLeft="12dp" android:paddingTop="16dp" android:paddingRight="12dp" android:paddingBottom="25dp" android:layout_width="-1" android:layout_height="-2" android:verticalSpacing="16dp" android:numColumns="4" style="@style/grid_view">
+      </com.netease.nim.uikit.team.ui.TeamInfoGridView>
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>

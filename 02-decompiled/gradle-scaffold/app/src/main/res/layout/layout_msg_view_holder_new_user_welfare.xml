@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="@dimen/dp_250" android:layout_height="-2">
+  <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_383950" android:id="@id/tv_content" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_4" android:textDirection="5">
+  </TextView>
+  <TextView android:textSize="@dimen/text_size_13" android:textColor="@color/color_FF495C" android:id="@id/tv_car_name" android:layout_width="-2" android:layout_height="-2" android:layout_below="@id/tv_content" android:textDirection="5">
+  </TextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/text_size_10" android:textColor="@color/white" android:id="@id/tv_status" android:paddingTop="@dimen/dp_2" android:paddingBottom="@dimen/dp_2" android:layout_width="-2" android:layout_height="-2" android:layout_below="@id/tv_content" android:textDirection="5" android:paddingStart="@dimen/dp_6" android:paddingEnd="@dimen/dp_6" android:layout_marginStart="@dimen/dp_17" android:layout_toEndOf="@id/tv_car_name" app:d_radius="@dimen/dp_4" app:drawableType="1" app:selectSoildColor="@color/color_FF495C" app:selectState="0" app:solidColor="@color/color_f7f7f7">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</RelativeLayout>

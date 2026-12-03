@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:ellipsize="4" android:gravity="0x13" android:id="@res/0x01020014" android:paddingLeft="@dimen/abc_select_dialog_padding_start_material" android:paddingRight="?attr/dialogPreferredPadding" android:layout_width="-1" android:layout_height="-2" android:minHeight="?attr/listPreferredItemHeightSmall" android:drawablePadding="20dp" android:textAlignment="5" android:paddingStart="@dimen/abc_select_dialog_padding_start_material" android:paddingEnd="?attr/dialogPreferredPadding" app:drawableLeftCompat="?attr/0x01010219" app:drawableStartCompat="?attr/0x01010219">
+</CheckedTextView>

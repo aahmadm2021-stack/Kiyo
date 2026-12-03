@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="@res/0x010a0005" android:duration="300">
+  <scale android:pivotX="1073741872" android:pivotY="0" android:fromXScale="1" android:toXScale="1" android:fromYScale="1" android:toYScale="0">
+  </scale>
+</set>

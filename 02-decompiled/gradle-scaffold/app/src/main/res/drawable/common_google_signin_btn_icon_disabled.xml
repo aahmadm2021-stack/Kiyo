@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+    <shape android:shape="0">
+      <solid android:color="#ffebebeb">
+      </solid>
+      <corners android:radius="2dp">
+      </corners>
+      <padding android:left="7dp" android:top="7dp" android:right="7dp" android:bottom="7dp">
+      </padding>
+    </shape>
+  </item>
+  <item>
+    <bitmap android:gravity="0x11" android:src="@drawable/googleg_disabled_color_18">
+    </bitmap>
+  </item>
+</layer-list>

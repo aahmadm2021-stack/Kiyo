@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x50" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.Group android:id="@id/group_task" android:layout_width="-2" android:layout_height="-2" app:constraint_referenced_ids="blank_task,bg_task,title_task,btn_rule,btn_close,magic_indicator,viewpager">
+  </androidx.constraintlayout.widget.Group>
+  <View android:id="@id/blank_task" android:layout_width="-1" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@id/bg_task" app:layout_constraintTop_toTopOf="0">
+  </View>
+  <View android:id="@id/bg_task" android:background="@drawable/bg_room_level" android:layout_width="-1" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHeight_percent="0.7" app:layout_constraintStart_toStartOf="0">
+  </View>
+  <TextView android:textSize="@dimen/dp_22" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/title_task" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_20" android:text="Room Level" app:layout_constraintTop_toTopOf="@id/bg_task">
+  </TextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/btn_rule" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/room_level_task_all_rule" android:layout_marginStart="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="@id/title_task" app:layout_constraintStart_toStartOf="@id/bg_task">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/btn_close" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/room_level_task_close" android:layout_marginEnd="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="@id/title_task" app:layout_constraintEnd_toEndOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="-2" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_24" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/title_task">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/viewpager" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginTop="@dimen/dp_10" android:overScrollMode="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/magic_indicator">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+  <androidx.constraintlayout.widget.Group android:id="@id/group_rule" android:visibility="2" android:layout_width="-2" android:layout_height="-2" app:constraint_referenced_ids="blank_rule,title_rule,btn_back,content_rule,bg_rule">
+  </androidx.constraintlayout.widget.Group>
+  <View android:id="@id/blank_rule" android:layout_width="-1" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@id/bg_rule" app:layout_constraintTop_toTopOf="0">
+  </View>
+  <View android:id="@id/bg_rule" android:background="@drawable/bg_room_level" android:layout_width="-1" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toTopOf="@id/title_rule">
+  </View>
+  <TextView android:textSize="@dimen/dp_22" android:textStyle="0x1" android:textColor="@color/white" android:gravity="0x11" android:id="@id/title_rule" android:paddingTop="@dimen/dp_20" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_24" android:text="Rule" app:layout_constraintBottom_toTopOf="@id/content_rule">
+  </TextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/btn_back" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/room_level_task_back" android:layout_marginStart="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="@id/title_rule" app:layout_constraintStart_toStartOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <TextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:id="@id/content_rule" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_21" android:text="@string/room_level_task_rule" android:layout_marginHorizontal="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="0">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/image_bg" android:layout_width="-1" android:layout_height="-1" android:src="@mipmap/bg_room_audio_default" android:scaleType="6" android:contentDescription="@res/0x00000000">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.juxiao.androidx.widget.AppToolBar android:id="@id/toolbar" app:barBackColor="@color/transparent" app:hasLine="true" app:hasRightImg="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:leftImgRes="@drawable/arrow_left_white" app:lineColor="@color/white_alpha_10" app:rightImageState="0x0" app:title="@string/music_my_local" app:titleColor="@color/white" app:titleSize="@dimen/dp_18" style="@style/AppToolBar_style">
+  </com.juxiao.androidx.widget.AppToolBar>
+  <androidx.appcompat.widget.AppCompatImageView android:gravity="0x11" android:id="@id/iv_refresh_btn" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginBottom="@dimen/dp_10" android:src="@drawable/icon_music_refresh" android:scaleType="6" android:contentDescription="@res/0x00000000" android:layout_marginEnd="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="@id/toolbar" app:layout_constraintEnd_toEndOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout android:orientation="1" android:layout_width="-1" android:layout_height="@dimen/dp_0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl_base_refresh" android:layout_width="-1" android:layout_height="-1">
+      <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+      </androidx.recyclerview.widget.RecyclerView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

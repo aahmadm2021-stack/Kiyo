@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/layout_widget_minimize_0" android:layout_width="@dimen/dp_104" android:layout_height="@dimen/dp_64">
+  <com.juxiao.androidx.widget.DrawableTextView android:layout_width="@dimen/dp_64" android:layout_height="@dimen/dp_36" app:d_radius="@dimen/dp_32" app:drawableType="0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:solidColor="@color/color_fff2f2f2">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:id="@id/avatar_image" android:padding="@dimen/dp_1" android:layout_width="@dimen/dp_64" android:layout_height="@dimen/dp_64" android:src="@drawable/nim_avatar_default" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="@color/white" app:strokeWidth="@dimen/dp_2">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/tv_avatar_online_background" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:src="@mipmap/iv_avatar_online_background" app:layout_constraintBottom_toBottomOf="@id/avatar_image" app:layout_constraintEnd_toEndOf="@id/avatar_image" app:layout_constraintStart_toStartOf="@id/avatar_image" app:layout_constraintTop_toTopOf="@id/avatar_image">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.opensource.svgaplayer.SVGAImageView android:id="@id/svga_main_floating_state" android:layout_width="@dimen/dp_10" android:layout_height="@dimen/dp_10" android:layout_marginBottom="@dimen/dp_4" app:clearsAfterDetached="true" app:clearsAfterStop="true" app:layout_constraintBottom_toBottomOf="@id/tv_avatar_online_background" app:layout_constraintEnd_toEndOf="@id/tv_avatar_online_background" app:layout_constraintStart_toStartOf="@id/tv_avatar_online_background">
+  </com.opensource.svgaplayer.SVGAImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_room_close" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@mipmap/ic_minimize_close" android:layout_marginEnd="@dimen/dp_6" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+</androidx.constraintlayout.widget.ConstraintLayout>

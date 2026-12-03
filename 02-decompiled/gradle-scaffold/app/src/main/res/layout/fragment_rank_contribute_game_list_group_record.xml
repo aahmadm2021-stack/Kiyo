@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/srl_base_refresh" android:tag="layout/fragment_rank_contribute_game_list_group_record_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.recyclerview.widget.RecyclerView android:orientation="1" android:id="@id/rv_base_list" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="@dimen/dp_40" android:overScrollMode="2">
+  </androidx.recyclerview.widget.RecyclerView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

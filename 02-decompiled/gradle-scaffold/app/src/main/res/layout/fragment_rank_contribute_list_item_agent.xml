@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.kiyo.mobile.ui.home.widget.CustomSwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/srl_base_refresh" android:tag="layout/fragment_rank_contribute_list_item_agent_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/transparent" android:layout_width="-1" android:layout_height="-1">
+    <com.kiyo.mobile.ui.home.widget.RankListAgentView android:id="@id/rl_view" android:layout_width="-1" android:layout_height="@dimen/dp_300" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </com.kiyo.mobile.ui.home.widget.RankListAgentView>
+    <com.juxiao.androidx.widget.DrawableTextView android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" android:layout_marginHorizontal="@dimen/dp_16" app:drawableType="0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/rl_view" app:leftTopRadius="@dimen/dp_10" app:rightTopRadius="@dimen/dp_10" app:solidColor="@color/white_alpha_20">
+    </com.juxiao.androidx.widget.DrawableTextView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_list" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:layout_marginLeft="@dimen/dp_16" android:layout_marginRight="@dimen/dp_16" android:overScrollMode="2" android:layout_marginHorizontal="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@id/rl_view">
+    </androidx.recyclerview.widget.RecyclerView>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</com.kiyo.mobile.ui.home.widget.CustomSwipeRefreshLayout>

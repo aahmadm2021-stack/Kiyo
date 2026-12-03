@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x50" android:background="@mipmap/bg_lian_micro_dialog_apply" android:layout_width="-1" android:layout_height="-2">
+  <TextView android:textSize="@dimen/sp_16" android:textStyle="0x1" android:textColor="@color/white" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="12dp" android:text="@string/connect_to_anchor" android:layout_marginStart="@dimen/dp_25">
+  </TextView>
+  <TextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:id="@id/tv_room_lian_micro_online_num" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="13dp" android:layout_marginEnd="@dimen/dp_26" android:layout_alignParentEnd="true">
+  </TextView>
+  <ImageView android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="57dp" android:src="@mipmap/ic_lian_micro_dialog_apply" android:layout_centerHorizontal="true" android:contentDescription="@res/0x00000000">
+  </ImageView>
+  <TextView android:textSize="13sp" android:textColor="@color/color_999999" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="130dp" android:text="@string/send_connect_apply" android:layout_centerHorizontal="true">
+  </TextView>
+  <LinearLayout android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="162dp" android:layout_centerHorizontal="true">
+    <TextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:gravity="0x11" android:id="@id/btn_room_lian_micro_video" android:background="@mipmap/ic_lian_micro_dialog_apply_btn_video" android:paddingBottom="@dimen/dp_5" android:layout_width="149dp" android:layout_height="@dimen/dp_54" android:text="@string/want_video_line">
+    </TextView>
+    <TextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:gravity="0x11" android:id="@id/btn_room_lian_micro_audio" android:background="@mipmap/ic_lian_micro_dialog_apply_btn_audio" android:paddingBottom="@dimen/dp_5" android:layout_width="149dp" android:layout_height="@dimen/dp_54" android:text="@string/want_audio_line">
+    </TextView>
+  </LinearLayout>
+</RelativeLayout>

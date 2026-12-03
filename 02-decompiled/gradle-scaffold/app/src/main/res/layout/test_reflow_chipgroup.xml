@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.google.android.material.chip.ChipGroup xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/chip_group" android:layout_width="-1" android:layout_height="-2" android:layout_margin="16dp">
+  <com.google.android.material.chip.Chip android:ellipsize="3" android:id="@id/chip1" android:layout_width="-2" android:layout_height="-2" android:text="@string/chip_text" style="@style/Widget.MaterialComponents.Chip.Filter">
+  </com.google.android.material.chip.Chip>
+  <com.google.android.material.chip.Chip android:ellipsize="3" android:id="@id/chip2" android:layout_width="-2" android:layout_height="-2" android:text="@string/chip_text" style="@style/Widget.MaterialComponents.Chip.Filter">
+  </com.google.android.material.chip.Chip>
+  <com.google.android.material.chip.Chip android:ellipsize="3" android:id="@id/chip3" android:layout_width="-2" android:layout_height="-2" android:text="@string/chip_text" style="@style/Widget.MaterialComponents.Chip.Filter">
+  </com.google.android.material.chip.Chip>
+</com.google.android.material.chip.ChipGroup>

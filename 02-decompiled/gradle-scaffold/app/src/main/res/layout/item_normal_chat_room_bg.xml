@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="@dimen/dp_300">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView android:layout_gravity="0x10" android:id="@id/iv_room_bg" android:padding="@dimen/dp_1" android:layout_width="-1" android:layout_height="@dimen/dp_290" android:layout_marginLeft="@dimen/dp_5" android:layout_marginRight="@dimen/dp_5" android:scaleType="6" android:contentDescription="@res/0x00000000" android:layout_marginHorizontal="@dimen/dp_5" app:shapeAppearance="@style/ShapeableImageViewCorner8Style" app:strokeColor="@color/white" app:strokeWidth="@dimen/dp_2">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x800033" android:id="@id/iv_mark" android:visibility="2" android:layout_width="-2" android:layout_height="@dimen/dp_24" android:layout_margin="@dimen/dp_11" android:adjustViewBounds="true">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x800055" android:id="@id/iv_select_icon" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_margin="@dimen/dp_11" android:src="@mipmap/ic_room_select_mark" android:contentDescription="@res/0x00000000">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_10" android:textColor="@color/white" android:layout_gravity="0x800053" android:paddingLeft="@dimen/dp_8" android:paddingTop="@dimen/dp_5" android:paddingRight="@dimen/dp_8" android:paddingBottom="@dimen/dp_5" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_margin="@dimen/dp_11" android:includeFontPadding="false" android:drawablePadding="@dimen/dp_3" android:drawableStart="@mipmap/ic_room_custom_info_time" android:textDirection="5" android:paddingHorizontal="@dimen/dp_8" android:paddingVertical="@dimen/dp_5" app:d_radius="@dimen/dp_10" app:drawableType="0" app:solidColor="@color/black_transparent_40">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</FrameLayout>

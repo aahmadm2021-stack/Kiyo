@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/bg" android:layout_width="0dp" android:layout_height="0dp" android:src="@mipmap/room_level_task_box" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/img" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_9" android:layout_marginStart="@dimen/dp_8" android:layout_marginEnd="@dimen/dp_9" app:layout_constraintBottom_toBottomOf="@id/bg" app:layout_constraintEnd_toEndOf="@id/bg" app:layout_constraintStart_toStartOf="@id/bg" app:layout_constraintTop_toTopOf="@id/bg">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <TextView android:textSize="@dimen/dp_12" android:textColor="@color/color_99FFFFFF" android:gravity="0x11" android:id="@id/name" android:layout_width="-1" android:layout_height="-2" app:layout_constraintTop_toBottomOf="@id/bg">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

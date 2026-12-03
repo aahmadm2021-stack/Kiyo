@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.appcompat.widget.FitWindowsFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/action_bar_root" android:fitsSystemWindows="true" android:layout_width="-1" android:layout_height="-1">
+  <include layout="@layout/abc_screen_content_include">
+  </include>
+  <androidx.appcompat.widget.ViewStubCompat android:id="@id/action_mode_bar_stub" android:layout="@layout/abc_action_mode_bar" android:inflatedId="@id/action_mode_bar" android:layout_width="-1" android:layout_height="-2">
+  </androidx.appcompat.widget.ViewStubCompat>
+</androidx.appcompat.widget.FitWindowsFrameLayout>

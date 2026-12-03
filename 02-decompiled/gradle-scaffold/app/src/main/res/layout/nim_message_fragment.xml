@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@color/color_f8f8f8" android:layout_width="-1" android:layout_height="-1">
+  <FrameLayout android:id="@id/message_activity_list_view_container" android:layout_width="-1" android:layout_height="0dp" android:layout_weight="1">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/messageListView" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" style="@style/recycler_view">
+    </androidx.recyclerview.widget.RecyclerView>
+    <FrameLayout android:layout_gravity="0x11" android:id="@id/layoutPlayAudio" android:background="@drawable/nim_dialog_toast_bg" android:visibility="2" android:layout_width="-2" android:layout_height="-2">
+      <Chronometer android:textSize="45sp" android:textColor="@color/white" android:layout_gravity="0x11" android:id="@id/timer" android:layout_width="-2" android:layout_height="-2" android:text="@string/timer_default">
+      </Chronometer>
+      <LinearLayout android:gravity="0x11" android:layout_gravity="0x50" android:id="@id/timer_tip_container" android:layout_width="200dp" android:layout_height="@dimen/dp_40" android:layout_marginLeft="@dimen/dp_5" android:layout_marginRight="@dimen/dp_5" android:layout_marginHorizontal="@dimen/dp_5">
+        <TextView android:textSize="20sp" android:textColor="@color/white" android:ellipsize="3" android:layout_gravity="0x11" android:id="@id/timer_tip" android:layout_width="-2" android:layout_height="-2" android:text="@string/recording_cancel" android:lines="1">
+        </TextView>
+      </LinearLayout>
+    </FrameLayout>
+  </FrameLayout>
+  <include layout="@layout/nim_message_activity_bottom_layout">
+  </include>
+</LinearLayout>

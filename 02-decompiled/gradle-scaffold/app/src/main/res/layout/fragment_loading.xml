@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:id="@id/loading_container" android:layout_width="-2" android:layout_height="-2">
+    <ProgressBar android:id="@id/loading_progress" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true" style="@style/progress_style">
+    </ProgressBar>
+    <ImageView android:id="@id/loadingIv" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:src="@drawable/loading_spinner" android:scaleType="7" android:layout_centerInParent="true" android:contentDescription="@res/0x00000000">
+    </ImageView>
+  </RelativeLayout>
+  <TextView android:textSize="@dimen/dp_17" android:textColor="@res/0x01060000" android:gravity="0x11" android:id="@id/loading_text" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="8dp" android:text="@string/loading" android:layout_below="@id/loading_container" android:layout_centerInParent="true">
+  </TextView>
+</RelativeLayout>

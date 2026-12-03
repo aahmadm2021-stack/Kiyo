@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-2" android:layout_height="@dimen/dp_28" android:paddingStart="@dimen/dp_0" android:paddingEnd="@dimen/dp_20">
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/tv_tab_title" android:layout_width="-2" android:layout_height="@dimen/dp_16" android:layout_marginTop="@dimen/dp_3" android:includeFontPadding="false" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:layout_gravity="0x1" android:id="@id/tv_item_indicator" android:visibility="2" android:layout_width="@dimen/dp_10" android:layout_height="@dimen/dp_2" android:layout_marginTop="@dimen/dp_5" app:d_radius="@dimen/dp_1" app:drawableType="0">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</LinearLayout>

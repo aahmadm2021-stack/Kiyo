@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x1" android:background="@drawable/bg_lucky_gift_low" android:visibility="2" android:layout_width="@dimen/dp_275" android:layout_height="@dimen/dp_210">
+  <androidx.appcompat.widget.AppCompatImageView android:tag="layout/layout_lucky_gift_view_0" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_20" android:layout_marginBottom="@dimen/dp_5" android:src="@mipmap/ic_lucky_gift_get" android:layout_above="@id/tv_low_output_gold" android:layout_centerHorizontal="true" android:contentDescription="@res/0x00000000">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_18" android:textStyle="0x1" android:textColor="@color/color_ffffee45" android:id="@id/tv_low_output_gold" android:tag="layout/layout_lucky_gift_view_1" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_72" android:includeFontPadding="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_12" android:textStyle="0x1" android:textColor="@color/color_ff0e00b5" android:id="@id/tv_low_proportion" android:tag="layout/layout_lucky_gift_view_2" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_31" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+</merge>

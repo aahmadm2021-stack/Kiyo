@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <FrameLayout android:id="@id/fl_fiexd_view" android:layout_width="-2" android:layout_height="-2">
+  </FrameLayout>
+  <FrameLayout android:layout_gravity="0x800003" android:id="@id/fl_join" android:background="@drawable/bg_live_msg_default" android:padding="@dimen/dp_8" android:layout_width="-2" android:layout_height="@dimen/dp_36">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-2" android:layout_height="-1">
+      <TextView android:textSize="@dimen/sp_12" android:textStyle="0x1" android:textColor="@color/white" android:ellipsize="3" android:id="@id/tv_name" android:layout_width="-2" android:layout_height="-2" android:lines="1" app:layout_constrainedWidth="true" app:layout_constraintEnd_toStartOf="@id/tv_content" app:layout_constraintHorizontal_chainStyle="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+      </TextView>
+      <com.juxiao.androidx.widget.EmojiTextView android:textSize="@dimen/sp_12" android:textStyle="0x1" android:textColor="@color/color_FFA8A8" android:id="@id/tv_content" android:layout_width="-2" android:layout_height="-2" android:lines="1" android:textDirection="5" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@id/tv_name" app:layout_constraintTop_toTopOf="0">
+      </com.juxiao.androidx.widget.EmojiTextView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </FrameLayout>
+</LinearLayout>

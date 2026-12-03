@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="@dimen/dp_86" android:layout_height="@dimen/dp_100" android:paddingHorizontal="@dimen/dp_10">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/item_avatar_riv" android:layout_width="@dimen/dp_48" android:layout_height="@dimen/dp_48" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_chainStyle="2">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/item_avatar_select_iv" android:visibility="2" android:layout_width="@dimen/dp_66" android:layout_height="@dimen/dp_66" android:src="@mipmap/ic_room_sticker_selected" app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv" app:layout_constraintEnd_toEndOf="@id/item_avatar_riv" app:layout_constraintStart_toStartOf="@id/item_avatar_riv" app:layout_constraintTop_toTopOf="@id/item_avatar_riv">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_download" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_22" android:src="@mipmap/ic_room_sticker_download" android:layout_marginEnd="@dimen/dp_4" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progress_circular" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:max="100" android:progress="40" android:min="0" app:indicatorColor="@color/white" app:indicatorInset="@dimen/dp_0" app:indicatorSize="@dimen/dp_25" app:layout_constraintBottom_toBottomOf="@id/item_avatar_riv" app:layout_constraintEnd_toEndOf="@id/item_avatar_riv" app:layout_constraintStart_toStartOf="@id/item_avatar_riv" app:layout_constraintTop_toTopOf="@id/item_avatar_riv" app:trackColor="@color/white_alpha_50">
+  </com.google.android.material.progressindicator.CircularProgressIndicator>
+</androidx.constraintlayout.widget.ConstraintLayout>

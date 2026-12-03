@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/fragment_home_live_pager_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.Guideline android:orientation="0" android:id="@id/gl_bar" android:layout_width="-1" android:layout_height="-2">
+  </androidx.constraintlayout.widget.Guideline>
+  <androidx.appcompat.widget.AppCompatImageView android:layout_width="-1" android:layout_height="386dp" android:scaleType="6" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator android:id="@id/mi_home_indicator" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_13" app:layout_constraintEnd_toStartOf="@id/user_scan_iv" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/gl_bar">
+  </com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator>
+  <androidx.legacy.widget.Space android:id="@id/sp_v" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="@dimen/dp_8" app:layout_constraintBottom_toBottomOf="@id/mi_home_indicator">
+  </androidx.legacy.widget.Space>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/user_scan_iv" android:layout_width="@dimen/dp_26" android:layout_height="@dimen/dp_26" android:src="@mipmap/icon_home_search" android:scaleType="1" android:contentDescription="@res/0x00000000" android:layout_marginEnd="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="@id/iv_start_live" app:layout_constraintEnd_toStartOf="@id/iv_start_live" app:layout_constraintTop_toTopOf="@id/iv_start_live">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_start_live" android:layout_width="@dimen/dp_26" android:layout_height="@dimen/dp_26" android:src="@mipmap/icon_start_live" android:scaleType="1" android:contentDescription="@res/0x00000000" android:layout_marginEnd="@dimen/dp_19" app:layout_constraintBottom_toBottomOf="@id/sp_v" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="@id/mi_home_indicator">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.legacy.widget.Space android:id="@id/space" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_4" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@id/iv_start_live">
+  </androidx.legacy.widget.Space>
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed android:id="@id/vp_home_content" android:layout_width="-1" android:layout_height="@dimen/dp_0" android:overScrollMode="2" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@id/mi_home_indicator">
+  </com.kiyo.mobile.ui.widget.RtlViewPagerFixed>
+</androidx.constraintlayout.widget.ConstraintLayout>

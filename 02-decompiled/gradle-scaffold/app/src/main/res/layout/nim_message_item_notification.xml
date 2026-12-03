@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:textSize="12sp" android:textColor="#ffffffff" android:gravity="0x11" android:id="@id/message_item_notification_label" android:background="@drawable/nim_bg_message_tip" android:paddingLeft="7dp" android:paddingRight="7dp" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="7dp" android:layout_marginRight="7dp" android:textDirection="5" android:layout_marginHorizontal="7dp" android:paddingHorizontal="7dp">
+  </TextView>
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/fragment_room_gift_list_0" android:layout_width="-1" android:layout_height="-1">
+  <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:layout_marginLeft="@dimen/dp_12" android:layout_marginRight="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_17" android:overScrollMode="2" android:layout_marginHorizontal="@dimen/dp_12">
+  </androidx.recyclerview.widget.RecyclerView>
+  <com.kiyo.mobile.room.gift.widget.PageIndicatorView android:layout_gravity="0x50" android:id="@id/piv_gift_page_indicator" android:layout_width="-1" android:layout_height="@dimen/dp_5">
+  </com.kiyo.mobile.room.gift.widget.PageIndicatorView>
+  <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/color_grey_999999" android:layout_gravity="0x11" android:id="@id/tv_gift_empty" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="@string/gift_pack_empty_str" android:drawablePadding="@dimen/dp_5" app:drawableTopCompat="@mipmap/icon_yu_chat_list_empty" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </androidx.appcompat.widget.AppCompatTextView>
+</FrameLayout>

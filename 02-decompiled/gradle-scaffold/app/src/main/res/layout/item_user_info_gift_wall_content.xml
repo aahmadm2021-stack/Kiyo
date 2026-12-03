@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x11" android:orientation="1" android:paddingLeft="@dimen/dp_12" android:paddingTop="@dimen/dp_10" android:paddingRight="@dimen/dp_12" android:paddingBottom="@dimen/dp_4" android:layout_width="-1" android:layout_height="-2" android:paddingHorizontal="@dimen/dp_12">
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/item_pic_iv" android:layout_width="@dimen/dp_66" android:layout_height="@dimen/dp_66" android:layout_marginTop="@dimen/dp_6" android:scaleType="7" android:layout_centerHorizontal="true" android:contentDescription="@res/0x00000000">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.juxiao.androidx.widget.DrawableTextView android:id="@id/tv_hide_background" android:visibility="2" android:layout_width="@dimen/dp_78" android:layout_height="@dimen/dp_78" android:layout_centerHorizontal="true" app:d_radius="@dimen/dp_6" app:drawableType="0" app:solidColor="@color/black_transparent_10">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_lock" android:visibility="2" android:layout_width="@dimen/dp_14" android:layout_height="@dimen/dp_14" android:layout_marginTop="@dimen/dp_25" android:src="@mipmap/ic_gift_wall_item_lock" android:layout_centerHorizontal="true">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_9" android:textStyle="0x1" android:textColor="@color/color_333333" android:ellipsize="3" android:gravity="0x11" android:id="@id/gift_name_tv" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_83" android:lines="1" android:includeFontPadding="false" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_9" android:textColor="@color/color_999999" android:id="@id/gift_num_tv" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_3" android:includeFontPadding="false" android:layout_below="@id/gift_name_tv" android:layout_centerHorizontal="true">
+  </androidx.appcompat.widget.AppCompatTextView>
+</RelativeLayout>

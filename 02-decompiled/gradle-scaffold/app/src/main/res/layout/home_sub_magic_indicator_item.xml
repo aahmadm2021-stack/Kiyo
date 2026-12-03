@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-2" android:layout_height="-2" android:paddingEnd="@dimen/dp_16">
+  <LinearLayout android:gravity="0x11" android:orientation="0" android:id="@id/indicator_bg_ll" android:paddingLeft="@dimen/dp_17" android:paddingRight="@dimen/dp_17" android:layout_width="-2" android:layout_height="@dimen/dp_28" android:paddingHorizontal="@dimen/dp_17">
+    <ImageView android:id="@id/iv_start" android:layout_width="18dp" android:layout_height="18dp">
+    </ImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_14" android:gravity="0x11" android:id="@id/tv_name_ind" android:layout_width="-2" android:layout_height="@dimen/dp_28" android:includeFontPadding="false" android:layout_marginStart="@dimen/dp_1" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    </androidx.appcompat.widget.AppCompatTextView>
+  </LinearLayout>
+</FrameLayout>

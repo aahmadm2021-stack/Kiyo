@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x10" android:orientation="0" android:paddingLeft="@dimen/dp_25" android:paddingRight="@dimen/dp_25" android:layout_width="-1" android:layout_height="@dimen/dp_125" android:animateLayoutChanges="true" android:paddingHorizontal="@dimen/dp_25" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  <RadioButton android:textSize="@dimen/dp_11" android:textColor="@color/selector_seats_colors" android:gravity="0x1" android:id="@id/rb_four" android:background="@color/transparent" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:checked="true" android:button="@res/0x00000000" android:text="@string/live_prepare_four_seats" android:drawableTop="@drawable/selector_seats_four" android:drawablePadding="@dimen/dp_7" android:layout_weight="1" android:textDirection="5">
+  </RadioButton>
+  <RadioButton android:textSize="@dimen/dp_11" android:textColor="@color/selector_seats_colors" android:gravity="0x1" android:id="@id/rb_six" android:background="@color/transparent" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:button="@res/0x00000000" android:text="@string/live_prepare_six_seats" android:drawableTop="@drawable/selector_seats_six" android:drawablePadding="@dimen/dp_7" android:layout_weight="1" android:textDirection="5">
+  </RadioButton>
+  <RadioButton android:textSize="@dimen/dp_11" android:textColor="@color/selector_seats_colors" android:gravity="0x1" android:id="@id/rb_nine" android:background="@color/transparent" android:layout_width="@dimen/dp_0" android:layout_height="-2" android:button="@res/0x00000000" android:text="@string/live_prepare_nine_seats" android:drawableTop="@drawable/selector_seats_nine" android:drawablePadding="@dimen/dp_7" android:layout_weight="1" android:textDirection="5">
+  </RadioButton>
+</merge>

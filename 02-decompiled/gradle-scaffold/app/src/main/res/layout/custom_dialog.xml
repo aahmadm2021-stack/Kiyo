@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <Button android:id="@id/dialog_button" android:layout_width="100px" android:layout_height="-2" android:layout_marginTop="5dp" android:layout_marginRight="5dp" android:text=" Ok ">
+  </Button>
+</RelativeLayout>

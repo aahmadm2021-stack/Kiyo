@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:gravity="0x1" android:orientation="1" android:id="@id/picker_image_folder_loading" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true">
+    <TextView android:textSize="@dimen/dp_16" android:textColor="@color/color_grey_999999" android:id="@id/picker_image_folder_loading_tips" android:layout_width="-2" android:layout_height="-2" android:text="@string/picker_image_album_loading">
+    </TextView>
+    <TextView android:textSize="16sp" android:textColor="@color/color_grey_999999" android:id="@id/picker_image_folder_loading_empty" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="@string/picker_image_album_empty">
+    </TextView>
+  </LinearLayout>
+  <ListView android:id="@id/picker_image_folder_listView" android:scrollbars="0x0" android:layout_width="-1" android:layout_height="-1" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="#11000000" android:dividerHeight="1dp">
+  </ListView>
+</RelativeLayout>

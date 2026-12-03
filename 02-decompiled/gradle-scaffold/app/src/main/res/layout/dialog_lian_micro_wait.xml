@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/transparent" android:layout_width="-1" android:layout_height="-2">
+  <androidx.appcompat.widget.AppCompatImageView android:background="@mipmap/bg_lian_micro_dialog_wait" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="@dimen/dp_25">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/iv_room_lian_micro_avatar" android:layout_width="@dimen/dp_81" android:layout_height="@dimen/dp_81" android:src="@mipmap/ic_default_avatar" android:scaleType="6" android:layout_centerHorizontal="true">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <LinearLayout android:gravity="0x10" android:orientation="0" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="100dp" android:layout_centerHorizontal="true">
+    <com.opensource.svgaplayer.SVGAImageView android:layout_width="14dp" android:layout_height="8dp" android:layout_marginEnd="@dimen/dp_3" app:autoPlay="true" app:clearsAfterDetached="true" app:clearsAfterStop="true" app:loopCount="0" app:source="linkMic/inlianmicroleft.svga">
+    </com.opensource.svgaplayer.SVGAImageView>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="18sp" android:textColor="@color/color_333333" android:id="@id/tv_content" android:layout_width="-2" android:layout_height="-2" android:text="@string/apply_connecting_audio">
+    </androidx.appcompat.widget.AppCompatTextView>
+    <com.opensource.svgaplayer.SVGAImageView android:layout_width="14dp" android:layout_height="8dp" android:layout_marginStart="@dimen/dp_3" app:autoPlay="true" app:clearsAfterDetached="true" app:clearsAfterStop="true" app:loopCount="0" app:source="linkMic/inlianmicroright.svga">
+    </com.opensource.svgaplayer.SVGAImageView>
+  </LinearLayout>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_13" android:textColor="@color/white" android:gravity="0x1" android:id="@id/btn_room_lian_micro_cancel" android:background="@mipmap/ic_lian_micro_dialog_wait_btn" android:paddingTop="@dimen/dp_16" android:layout_width="198dp" android:layout_height="58dp" android:layout_marginTop="145dp" android:text="@string/cancel_apply" android:layout_centerHorizontal="true">
+  </androidx.appcompat.widget.AppCompatTextView>
+</RelativeLayout>

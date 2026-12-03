@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@id/iv_avatar" android:padding="@dimen/dp_half" android:layout_width="@dimen/dp_20" android:layout_height="@dimen/dp_20" app:shapeAppearance="@style/ShapeableImageViewCircleStyle" app:strokeColor="@color/white" app:strokeWidth="@dimen/dp_1">
+</com.tongdaxing.erban.libcommon.widget.image.RecycledShapeableImageView>

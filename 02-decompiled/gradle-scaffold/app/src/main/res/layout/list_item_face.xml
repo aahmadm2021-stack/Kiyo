@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:orientation="1" android:tag="layout/list_item_face_0" android:layout_width="-1" android:layout_height="-1" android:layout_marginBottom="@dimen/dp_10" android:layoutDirection="0">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/face_image" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_12" android:textColor="@color/white" android:ellipsize="3" android:gravity="0x1" android:id="@id/face_name" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/dp_5" android:lines="1" android:includeFontPadding="false" android:textDirection="5">
+  </androidx.appcompat.widget.AppCompatTextView>
+</LinearLayout>

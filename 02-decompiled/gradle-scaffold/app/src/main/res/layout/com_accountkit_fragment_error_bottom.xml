@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<com.facebook.accountkit.ui.ConstrainedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/AccountKit.Container">
+  <Button android:id="@id/com_accountkit_start_over_button" android:layout_width="-1" android:layout_height="-2" android:text="@string/com_accountkit_button_start_over" style="@style/AccountKit.Button">
+  </Button>
+</com.facebook.accountkit.ui.ConstrainedLinearLayout>

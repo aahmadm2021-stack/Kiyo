@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="0x10" android:layout_width="-2" android:layout_height="-2">
+  <TextView android:textSize="@dimen/text_size_13" android:textStyle="0x1" android:textColor="@color/color_black_b3000000" android:gravity="0x800013" android:id="@id/nim_message_item_text_body" android:layout_width="-2" android:layout_height="-2" android:maxWidth="@dimen/max_text_bubble_width" android:includeFontPadding="false" android:lineSpacingExtra="3dp" android:textDirection="5">
+  </TextView>
+</LinearLayout>

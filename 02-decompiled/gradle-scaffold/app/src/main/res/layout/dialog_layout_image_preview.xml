@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:tag="layout/dialog_layout_image_preview_0" android:layout_width="-1" android:layout_height="-1" android:animateLayoutChanges="true">
+  <com.github.chrisbanes.photoview.PhotoView android:id="@id/photo_view" android:layout_width="-1" android:layout_height="-1">
+  </com.github.chrisbanes.photoview.PhotoView>
+  <com.juxiao.androidx.widget.DrawableTextView android:layout_gravity="0x50" android:id="@id/tv_preview_bg" android:layout_width="-1" android:layout_height="@dimen/dp_80" app:angle="90" app:drawableType="0" app:endColor="@color/black_transparent_0" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:startColor="@color/black_transparent_30">
+  </com.juxiao.androidx.widget.DrawableTextView>
+  <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_17" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_cancel" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="-2" android:layout_height="@dimen/dp_40" android:text="@string/cancel" android:textDirection="5" android:layout_marginStart="@dimen/dp_15" android:paddingHorizontal="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="@id/tv_preview_bg" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="@id/tv_preview_bg">
+  </androidx.appcompat.widget.AppCompatTextView>
+  <com.juxiao.androidx.widget.DrawableTextView android:textSize="@dimen/dp_17" android:textColor="@color/white" android:gravity="0x11" android:id="@id/tv_confirm" android:paddingLeft="@dimen/dp_10" android:paddingRight="@dimen/dp_10" android:layout_width="-2" android:layout_height="@dimen/dp_40" android:text="@string/complete" android:textDirection="5" android:layout_marginEnd="@dimen/dp_15" android:paddingHorizontal="@dimen/dp_10" app:d_radius="@dimen/dp_20" app:drawableType="0" app:endColor="@color/color_ffff5284" app:layout_constraintBottom_toBottomOf="@id/tv_preview_bg" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="@id/tv_preview_bg" app:startColor="@color/color_ffff7e73">
+  </com.juxiao.androidx.widget.DrawableTextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

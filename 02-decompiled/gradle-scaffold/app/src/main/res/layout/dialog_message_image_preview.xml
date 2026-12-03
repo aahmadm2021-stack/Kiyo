@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <com.netease.nim.uikit.common.widget.CustomViewPager android:orientation="0" android:id="@id/ivs" android:layout_width="-1" android:layout_height="-1" android:overScrollMode="2">
+  </com.netease.nim.uikit.common.widget.CustomViewPager>
+  <TextView android:textSize="@dimen/dp_14" android:textColor="@color/white" android:id="@id/save" android:padding="@dimen/dp_20" android:layout_width="-2" android:layout_height="-2" android:text="@string/save" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-2" android:layout_height="-2">
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="11sp" android:textColor="@color/ps_color_white" android:gravity="0x11" android:id="@id/ps_tv_select_num" android:background="@drawable/ps_num_oval" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginEnd="5dp">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+  <com.luck.picture.lib.widget.MediumBoldTextView android:textSize="14sp" android:textColor="@color/ps_color_9b" android:gravity="0x11" android:id="@id/ps_tv_complete" android:layout_width="-2" android:layout_height="-2" android:text="@string/ps_please_select" android:includeFontPadding="false">
+  </com.luck.picture.lib.widget.MediumBoldTextView>
+</merge>

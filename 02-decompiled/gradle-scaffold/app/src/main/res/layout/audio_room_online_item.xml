@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_32" android:layout_marginLeft="@dimen/dp_2" android:layout_marginRight="@dimen/dp_2" android:layout_marginHorizontal="@dimen/dp_2">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:layout_gravity="0x51" android:id="@id/iv_avatar" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:layout_marginBottom="@dimen/dp_1">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView android:id="@id/item_avatar_ranking_iv" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_32" android:contentDescription="@res/0x00000000">
+  </com.tongdaxing.erban.libcommon.widget.image.RecycledImageView>
+</FrameLayout>

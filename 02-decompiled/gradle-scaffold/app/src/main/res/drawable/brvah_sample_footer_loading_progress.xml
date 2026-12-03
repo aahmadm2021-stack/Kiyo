@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Decoded locally from Binary AXML -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item>
+    <rotate android:duration="500" android:drawable="@drawable/brvah_sample_footer_loading" android:fromDegrees="0" android:toDegrees="360" android:pivotX="1073741872" android:pivotY="1073741872">
+    </rotate>
+  </item>
+</layer-list>
