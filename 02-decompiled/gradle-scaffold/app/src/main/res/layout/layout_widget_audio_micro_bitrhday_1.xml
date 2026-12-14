@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicView
+      android:id="@id/amv2"
+      android:layout_width="@dimen/dp_80"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_16"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicView
+      android:id="@id/amv1"
+      android:layout_width="@dimen/dp_107"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_25"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/amv2" />
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicView
+      android:id="@id/amv3"
+      android:layout_width="@dimen/dp_80"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_16"
+      android:layout_marginEnd="@dimen/dp_32"
+      app:layout_constraintBottom_toBottomOf="@id/amv1"
+      app:layout_constraintEnd_toStartOf="@id/amv1"
+      app:layout_constraintTop_toTopOf="@id/amv1" />
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicView
+      android:id="@id/amv4"
+      android:layout_width="@dimen/dp_80"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_16"
+      android:layout_marginStart="@dimen/dp_32"
+      app:layout_constraintBottom_toBottomOf="@id/amv1"
+      app:layout_constraintStart_toEndOf="@id/amv1"
+      app:layout_constraintTop_toTopOf="@id/amv1" />
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicView
+      android:id="@id/amv5"
+      android:layout_width="@dimen/dp_80"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_25"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/amv1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,1561 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [n-s] (part 4)
+
+// ============================================================================
+// ORIGINAL PATH: sa/k.java
+// ============================================================================
+package sa;
+
+import android.content.Context;
+import android.graphics.Typeface;
+import android.util.SparseArray;
+import android.view.View;
+import android.widget.ImageView;
+import androidx.appcompat.widget.AppCompatTextView;
+import com.juxiao.library_utils.log.LogUtil;
+import com.netease.nimlib.amazonaws.services.s3.model.InstructionFileId;
+import com.tongdaxing.erban.libcommon.ext.v;
+import com.tongdaxing.xchat_core.bean.home.TabInfo;
+import java.util.List;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.jvm.internal.MutablePropertyReference1Impl;
+import kotlin.jvm.internal.r;
+import kotlin.jvm.internal.u;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public final class k extends sc.a {
+    static final /* synthetic */ kotlin.reflect.j[] h = {u.f(new MutablePropertyReference1Impl(k.class, "_delegate", "get_delegate()Lcom/kiyo/mobile/ui/home/adpater/HomeSubMagicIndicatorAdapterDelegate;", 0))};
+    private final List b;
+    private int c;
+    private final v d;
+    private final int e;
+    private final int f;
+    private final kotlin.f g;
+
+    public static final class a implements vc.c.b {
+        final /* synthetic */ View a;
+        final /* synthetic */ AppCompatTextView b;
+        final /* synthetic */ k c;
+
+        a(View view, AppCompatTextView appCompatTextView, k kVar) {
+            this.a = view;
+            this.b = appCompatTextView;
+            this.c = kVar;
+        }
+
+        @Override // vc.c.b
+        public void a(int i, int i2) {
+            this.a.setBackgroundResource(2131230833);
+            this.b.setTypeface(Typeface.defaultFromStyle(0));
+        }
+
+        @Override // vc.c.b
+        public void b(int i, int i2, float f, boolean z) {
+            this.b.setTextColor(qc.a.a(f, this.c.f, this.c.f));
+        }
+
+        @Override // vc.c.b
+        public void c(int i, int i2) {
+            this.a.setBackgroundResource(2131230834);
+            this.b.setTypeface(Typeface.defaultFromStyle(1));
+            this.c.c = i;
+        }
+
+        @Override // vc.c.b
+        public void d(int i, int i2, float f, boolean z) {
+            this.b.setTextColor(qc.a.a(f, this.c.e, this.c.e));
+        }
+    }
+
+    public k(Context context, List list) {
+        r.h(context, "context");
+        r.h(list, "titleList");
+        this.b = list;
+        this.c = 1;
+        this.d = new v();
+        this.e = androidx.core.content.a.getColor(context, 2131099818);
+        this.f = androidx.core.content.a.getColor(context, 2131099771);
+        this.g = kotlin.g.a(LazyThreadSafetyMode.NONE, new vh.a() { // from class: sa.i
+            public final Object invoke() {
+                return k.m();
+            }
+        });
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final SparseArray m() {
+        return new SparseArray(0);
+    }
+
+    private final SparseArray n() {
+        return (SparseArray) this.g.getValue();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void o(k kVar, int i, TabInfo tabInfo, View view) {
+        if (kVar.c == i && tabInfo.getId() == -1) {
+            l lVarP = kVar.p();
+            if (lVarP != null) {
+                lVarP.e();
+            }
+            LogUtil.d("HomeMagicIndicatorAdapter", "tabInfo0 : " + tabInfo + " ; index : " + i + " ; currentPosition : " + kVar.c + InstructionFileId.DOT);
+        } else {
+            LogUtil.d("HomeMagicIndicatorAdapter", "tabInfo1 : " + tabInfo + " ; index : " + i + " ; currentPosition : " + kVar.c + InstructionFileId.DOT);
+            l lVarP2 = kVar.p();
+            if (lVarP2 != null) {
+                lVarP2.i(i);
+            }
+        }
+        kVar.c = i;
+    }
+
+    @Override // sc.a
+    public int a() {
+        return this.b.size();
+    }
+
+    @Override // sc.a
+    public sc.c b(Context context) {
+        return null;
+    }
+
+    @Override // sc.a
+    public sc.d c(Context context, final int i) {
+        r.h(context, "context");
+        final TabInfo tabInfo = (TabInfo) this.b.get(i);
+        vc.c cVar = new vc.c(context);
+        cVar.setContentView(2131493186);
+        AppCompatTextView appCompatTextViewFindViewById = cVar.findViewById(2131298860);
+        ImageView imageViewFindViewById = cVar.findViewById(2131297684);
+        View viewFindViewById = cVar.findViewById(2131297390);
+        imageViewFindViewById.setImageResource(tabInfo.getId() == 25 ? 2131624826 : 2131624825);
+        appCompatTextViewFindViewById.setText(tabInfo.getName());
+        cVar.setOnPagerTitleChangeListener(new a(viewFindViewById, appCompatTextViewFindViewById, this));
+        cVar.findViewById(2131297390).setOnClickListener(new View.OnClickListener() { // from class: sa.j
+            public final void onClick(View view) {
+                k.o(this.a, i, tabInfo, view);
+            }
+        });
+        n().put(tabInfo.getId(), cVar);
+        return cVar;
+    }
+
+    public final l p() {
+        return (l) this.d.a(this, h[0]);
+    }
+
+    public final void q(l lVar) {
+        this.d.b(this, h[0], lVar);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sa/l.java
+// ============================================================================
+package sa;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public interface l {
+    void e();
+
+    void i(int i);
+}
+
+// ============================================================================
+// ORIGINAL PATH: sa/o.java
+// ============================================================================
+package sa;
+
+import android.content.Context;
+import android.graphics.Typeface;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import com.juxiao.library_utils.log.LogUtil;
+import com.netease.nim.uikit.R;
+import com.tongdaxing.xchat_core.bean.home.TabInfo;
+import java.util.List;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public class o extends sc.a {
+    private final List b;
+    private b c;
+
+    public interface b {
+        void a(int i);
+    }
+
+    public o(List list) {
+        this.b = list;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void i(int i, View view) {
+        b bVar = this.c;
+        if (bVar != null) {
+            bVar.a(i);
+        }
+    }
+
+    @Override // sc.a
+    public int a() {
+        List list = this.b;
+        if (list == null) {
+            return 0;
+        }
+        return list.size();
+    }
+
+    @Override // sc.a
+    public sc.c b(Context context) {
+        return null;
+    }
+
+    @Override // sc.a
+    public sc.d c(Context context, final int i) {
+        vc.c cVar = new vc.c(context);
+        TextView textView = new TextView(context);
+        textView.setGravity(17);
+        textView.setTextSize(12.0f);
+        textView.setTextColor(androidx.core.content.a.getColor(context, R.color.white));
+        textView.setTypeface(Typeface.defaultFromStyle(0));
+        textView.setText(((TabInfo) this.b.get(i)).getName());
+        textView.setBackgroundResource(0);
+        FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, -1);
+        layoutParams.gravity = 17;
+        cVar.e(textView, layoutParams);
+        cVar.setOnClickListener(new View.OnClickListener() { // from class: sa.n
+            public final void onClick(View view) {
+                this.a.i(i, view);
+            }
+        });
+        cVar.setOnPagerTitleChangeListener(new a(textView, context));
+        return cVar;
+    }
+
+    public void j(b bVar) {
+        this.c = bVar;
+    }
+
+    class a implements vc.c.b {
+        final /* synthetic */ TextView a;
+        final /* synthetic */ Context b;
+
+        a(TextView textView, Context context) {
+            this.a = textView;
+            this.b = context;
+        }
+
+        @Override // vc.c.b
+        public void a(int i, int i2) {
+            LogUtil.d("onDeselected");
+            this.a.setTextColor(androidx.core.content.a.getColor(this.b, R.color.white));
+            this.a.setTypeface(Typeface.defaultFromStyle(0));
+            this.a.setBackgroundResource(0);
+        }
+
+        @Override // vc.c.b
+        public void c(int i, int i2) {
+            LogUtil.d("onSelected");
+            this.a.setTextColor(androidx.core.content.a.getColor(this.b, R.color.color_1A1A1A));
+            this.a.setTypeface(Typeface.defaultFromStyle(1));
+            this.a.setBackgroundResource(2131624064);
+        }
+
+        @Override // vc.c.b
+        public void b(int i, int i2, float f, boolean z) {
+        }
+
+        @Override // vc.c.b
+        public void d(int i, int i2, float f, boolean z) {
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sa/p.java
+// ============================================================================
+package sa;
+
+import com.netease.nim.uikit.R;
+import com.tongdaxing.xchat_core.bean.redpacket.ActionDialogInfo;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public final class p extends com.zhpan.bannerview.b {
+    public int getLayoutId(int i) {
+        return 2131493616;
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    /* JADX INFO: renamed from: n, reason: merged with bridge method [inline-methods] */
+    public void f(gg.d dVar, ActionDialogInfo actionDialogInfo, int i, int i2) {
+        of.h.R(dVar != null ? dVar.b(2131297486) : null, actionDialogInfo != null ? actionDialogInfo.getAlertWinPic() : null, R.dimen.dp_5, 100, 100);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sb/a.java
+// ============================================================================
+package sb;
+
+import com.kiyo.mobile.ui.me.model.UserMvpModel;
+import com.kiyo.mobile.ui.me.viewmodels.MedalViewModel;
+import dagger.internal.f;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class a implements f {
+    public static MedalViewModel a(UserMvpModel userMvpModel) {
+        return new MedalViewModel(userMvpModel);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sb/b.java
+// ============================================================================
+package sb;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class b {
+    public static boolean a() {
+        return true;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sb/c.java
+// ============================================================================
+package sb;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class c {
+    public static String a = "com.kiyo.mobile.ui.me.viewmodels.MedalViewModel";
+}
+
+// ============================================================================
+// ORIGINAL PATH: sb/d.java
+// ============================================================================
+package sb;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class d {
+    public static String a = "com.kiyo.mobile.ui.me.viewmodels.MedalViewModel";
+}
+
+// ============================================================================
+// ORIGINAL PATH: sb/e.java
+// ============================================================================
+package sb;
+
+import com.kiyo.mobile.ui.me.viewmodels.MedalViewModel;
+import com.tongdaxing.xchat_core.state.UiState;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class e implements rg.a {
+    public static void a(MedalViewModel medalViewModel, UiState uiState) {
+        medalViewModel.b = uiState;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sc/a.java
+// ============================================================================
+package sc;
+
+import android.content.Context;
+import android.database.DataSetObservable;
+import android.database.DataSetObserver;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class a {
+    private DataSetObservable a = new DataSetObservable();
+
+    public abstract int a();
+
+    public abstract c b(Context context);
+
+    public abstract d c(Context context, int i);
+
+    public float d(Context context, int i) {
+        return 1.0f;
+    }
+
+    public final void e() {
+        this.a.notifyChanged();
+    }
+
+    public final void f(DataSetObserver dataSetObserver) {
+        this.a.registerObserver(dataSetObserver);
+    }
+
+    public final void g(DataSetObserver dataSetObserver) {
+        this.a.unregisterObserver(dataSetObserver);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sc/b.java
+// ============================================================================
+package sc;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public interface b extends d {
+    int getContentBottom();
+
+    int getContentLeft();
+
+    int getContentRight();
+
+    int getContentTop();
+}
+
+// ============================================================================
+// ORIGINAL PATH: sc/c.java
+// ============================================================================
+package sc;
+
+import java.util.List;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public interface c {
+    void a(List list);
+
+    void onPageScrollStateChanged(int i);
+
+    void onPageScrolled(int i, float f, int i2);
+
+    void onPageSelected(int i);
+}
+
+// ============================================================================
+// ORIGINAL PATH: sc/d.java
+// ============================================================================
+package sc;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public interface d {
+    void a(int i, int i2);
+
+    void b(int i, int i2, float f, boolean z);
+
+    void c(int i, int i2);
+
+    void d(int i, int i2, float f, boolean z);
+}
+
+// ============================================================================
+// ORIGINAL PATH: sd/a.java
+// ============================================================================
+package sd;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class a {
+    public static final int a = 2131755009;
+}
+
+// ============================================================================
+// ORIGINAL PATH: sd/b.java
+// ============================================================================
+package sd;
+
+import com.netease.nim.uikit.R;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes4.dex */
+public abstract class b {
+    public static final int[] a = {R.attr.autoPlay, 2130969099, 2130969230, 2130970122};
+    public static final int b = 0;
+    public static final int c = 1;
+    public static final int d = 2;
+    public static final int e = 3;
+}
+
+// ============================================================================
+// ORIGINAL PATH: se/a.java
+// ============================================================================
+package se;
+
+import android.text.TextUtils;
+import com.tencent.msdk.dns.core.LookupResult;
+import ge.d;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes2.dex */
+public final class a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private final Map f٨١١٣a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private final te.a f٨١١٤b;
+
+    private static final class b {
+
+        /* JADX INFO: renamed from: a, reason: collision with root package name */
+        static final a f٨١١٥a = new a();
+    }
+
+    private boolean f() {
+        return d.l().s;
+    }
+
+    public static a g() {
+        return b.f٨١١٥a;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public void a(String str, LookupResult lookupResult) throws IllegalArgumentException {
+        if (TextUtils.isEmpty(str)) {
+            throw new IllegalArgumentException("hostname".concat(" can not be empty"));
+        }
+        if (lookupResult == null) {
+            throw new IllegalArgumentException("lookupResult".concat(" can not be null"));
+        }
+        me.b.c("Cache %s for %s", lookupResult, str);
+        this.f٨١١٣a.put(str, lookupResult);
+        if (f()) {
+            this.f٨١١٤b.w(new te.b(str, lookupResult));
+        }
+    }
+
+    public void b() {
+        this.f٨١١٣a.clear();
+        if (f()) {
+            this.f٨١١٤b.b();
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public void c(String str) throws IllegalArgumentException {
+        if (TextUtils.isEmpty(str)) {
+            b.f٨١١٥a.b();
+            return;
+        }
+        String[] strArrSplit = str.split(",");
+        if (strArrSplit.length <= 1) {
+            b.f٨١١٥a.d(str);
+            return;
+        }
+        for (String str2 : strArrSplit) {
+            b.f٨١١٥a.d(str2);
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public void d(String str) throws IllegalArgumentException {
+        if (TextUtils.isEmpty(str)) {
+            throw new IllegalArgumentException("hostname".concat(" can not be empty"));
+        }
+        this.f٨١١٣a.remove(str);
+        if (f()) {
+            this.f٨١١٤b.d(str);
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public LookupResult e(String str) throws IllegalArgumentException {
+        if (TextUtils.isEmpty(str)) {
+            throw new IllegalArgumentException("hostname".concat(" can not be empty"));
+        }
+        return (LookupResult) this.f٨١١٣a.get(str);
+    }
+
+    public void h() {
+        if (f()) {
+            List<te.b> listL = this.f٨١١٤b.l();
+            ArrayList arrayList = new ArrayList();
+            for (te.b bVar : listL) {
+                this.f٨١١٣a.put(bVar.a, bVar.b);
+                if (bVar.a()) {
+                    arrayList.add(bVar.a);
+                }
+            }
+            this.f٨١١٤b.j((String[]) arrayList.toArray(new String[arrayList.size()]));
+        }
+    }
+
+    private a() {
+        this.f٨١١٣a = new ConcurrentHashMap();
+        this.f٨١١٤b = new te.a(d.k());
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/a.java
+// ============================================================================
+package sf;
+
+import android.content.Context;
+import android.widget.ImageView;
+import com.bumptech.glide.load.resource.bitmap.e0;
+import com.bumptech.glide.load.resource.bitmap.l;
+import com.luck.picture.lib.engine.ImageEngine;
+import com.luck.picture.lib.utils.ActivityCompatHelper;
+import io.agora.rtc2.Constants;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class a implements ImageEngine {
+
+    /* JADX INFO: renamed from: sf.a$a, reason: collision with other inner class name */
+    private static final class C٠٠٣٢a {
+        static final a a = new a();
+    }
+
+    public static a a() {
+        return C٠٠٣٢a.a;
+    }
+
+    public void loadAlbumCover(Context context, String str, ImageView imageView) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).b().P0(str).c0(Constants.VIDEO_ORIENTATION_180, Constants.VIDEO_ORIENTATION_180).n0(0.5f).v0(new i3.h[]{new l(), new e0(8)}).J0(imageView);
+        }
+    }
+
+    public void loadGridImage(Context context, String str, ImageView imageView) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).n(str).c0(200, 200).e().J0(imageView);
+        }
+    }
+
+    public void loadImage(Context context, String str, ImageView imageView) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).n(str).J0(imageView);
+        }
+    }
+
+    public void pauseRequests(Context context) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).q();
+        }
+    }
+
+    public void resumeRequests(Context context) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).r();
+        }
+    }
+
+    private a() {
+    }
+
+    public void loadImage(Context context, ImageView imageView, String str, int i, int i2) {
+        if (ActivityCompatHelper.assertValidRequest(context)) {
+            com.bumptech.glide.c.u(context).n(str).c0(i, i2).J0(imageView);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/c.java
+// ============================================================================
+package sf;
+
+import android.content.ContentResolver;
+import android.content.Context;
+import android.net.Uri;
+import com.luck.picture.lib.config.PictureMimeType;
+import com.luck.picture.lib.engine.CompressFileEngine;
+import com.luck.picture.lib.interfaces.OnKeyValueResultCallbackListener;
+import java.io.File;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class c implements CompressFileEngine {
+
+    private static final class b {
+        static final c a = new c();
+    }
+
+    public static c a() {
+        return b.a;
+    }
+
+    public void onStartCompress(Context context, ArrayList arrayList, OnKeyValueResultCallbackListener onKeyValueResultCallbackListener) {
+        ContentResolver contentResolver = context.getContentResolver();
+        List arrayList2 = new ArrayList();
+        ArrayList arrayList3 = new ArrayList();
+        String strOfGIF = PictureMimeType.ofGIF();
+        for (int i = 0; i < arrayList.size(); i++) {
+            String type = contentResolver.getType((Uri) arrayList.get(i));
+            if (type == null || !type.equals(strOfGIF)) {
+                arrayList2.add((Uri) arrayList.get(i));
+            } else {
+                arrayList3.add((Uri) arrayList.get(i));
+            }
+        }
+        top.zibin.luban.e.j(context).q(arrayList2).l(100).r(new a(onKeyValueResultCallbackListener)).m();
+    }
+
+    private c() {
+    }
+
+    class a implements top.zibin.luban.h {
+        final /* synthetic */ OnKeyValueResultCallbackListener a;
+
+        a(OnKeyValueResultCallbackListener onKeyValueResultCallbackListener) {
+            this.a = onKeyValueResultCallbackListener;
+        }
+
+        @Override // top.zibin.luban.h
+        public void a(String str, Throwable th2) {
+            OnKeyValueResultCallbackListener onKeyValueResultCallbackListener = this.a;
+            if (onKeyValueResultCallbackListener != null) {
+                onKeyValueResultCallbackListener.onCallback(str, (String) null);
+            }
+        }
+
+        @Override // top.zibin.luban.h
+        public void b(String str, File file) {
+            OnKeyValueResultCallbackListener onKeyValueResultCallbackListener = this.a;
+            if (onKeyValueResultCallbackListener != null) {
+                onKeyValueResultCallbackListener.onCallback(str, file.getAbsolutePath());
+            }
+        }
+
+        @Override // top.zibin.luban.h
+        public void onStart() {
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/e.java
+// ============================================================================
+package sf;
+
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.Color;
+import android.graphics.drawable.Drawable;
+import android.net.Uri;
+import android.widget.ImageView;
+import androidx.fragment.app.Fragment;
+import com.juxiao.library_utils.storage.StorageType;
+import com.juxiao.library_utils.storage.StorageUtil;
+import com.luck.picture.lib.config.PictureMimeType;
+import com.luck.picture.lib.engine.CropFileEngine;
+import com.yalantis.ucrop.UCrop;
+import com.yalantis.ucrop.UCropImageEngine;
+import io.agora.rtc2.Constants;
+import java.io.File;
+import java.util.ArrayList;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class e implements CropFileEngine {
+    private int a;
+    private int b;
+
+    private static final class b {
+        static final e a = new e();
+    }
+
+    private UCrop.Options a(Context context) {
+        UCrop.Options options = new UCrop.Options();
+        options.setHideBottomControls(true);
+        options.setFreeStyleCropEnabled(false);
+        options.setShowCropFrame(true);
+        options.setShowCropGrid(true);
+        options.setCircleDimmedLayer(false);
+        options.withAspectRatio(this.a, this.b);
+        options.setCropOutputPathDir(c(context));
+        options.isCropDragSmoothToCenter(false);
+        options.setSkipCropMimeType(PictureMimeType.ofGIF(), PictureMimeType.ofWEBP());
+        options.isForbidCropGifWebp(false);
+        options.isForbidSkipMultipleCrop(true);
+        options.setMaxScaleMultiplier(100.0f);
+        options.setStatusBarColor(Color.argb(255, 57, 58, 62));
+        options.setToolbarColor(Color.argb(255, 57, 58, 62));
+        options.setToolbarWidgetColor(Color.argb(255, 255, 255, 255));
+        return options;
+    }
+
+    public static e b() {
+        return b.a;
+    }
+
+    private String c(Context context) {
+        File externalFilesDir = context.getExternalFilesDir("");
+        if (externalFilesDir == null) {
+            return StorageUtil.getDirectoryByDirType(StorageType.TYPE_TEMP) + "Sandbox/";
+        }
+        File file = new File(externalFilesDir.getAbsolutePath(), "Sandbox");
+        if (!file.exists()) {
+            file.mkdirs();
+        }
+        return file.getAbsolutePath() + File.separator;
+    }
+
+    public void d(int i, int i2) {
+        this.a = i;
+        this.b = i2;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.NullPointerException */
+    public void onStartCrop(Fragment fragment, Uri uri, Uri uri2, ArrayList arrayList, int i) throws IllegalArgumentException, NullPointerException {
+        UCrop.Options optionsA = a(fragment.requireContext());
+        UCrop uCropOf = UCrop.of(uri, uri2, arrayList);
+        uCropOf.withOptions(optionsA);
+        uCropOf.setImageEngine(new a());
+        uCropOf.start(fragment.requireActivity(), fragment, i);
+    }
+
+    class a implements UCropImageEngine {
+
+        /* JADX INFO: renamed from: sf.e$a$a, reason: collision with other inner class name */
+        class C٠٠٣٣a extends x3.c {
+            final /* synthetic */ UCropImageEngine.OnCallbackListener a;
+
+            C٠٠٣٣a(UCropImageEngine.OnCallbackListener onCallbackListener) {
+                this.a = onCallbackListener;
+            }
+
+            public void onLoadCleared(Drawable drawable) {
+                UCropImageEngine.OnCallbackListener onCallbackListener = this.a;
+                if (onCallbackListener != null) {
+                    onCallbackListener.onCall(null);
+                }
+            }
+
+            public void onResourceReady(Bitmap bitmap, y3.d dVar) {
+                UCropImageEngine.OnCallbackListener onCallbackListener = this.a;
+                if (onCallbackListener != null) {
+                    onCallbackListener.onCall(bitmap);
+                }
+            }
+        }
+
+        a() {
+        }
+
+        @Override // com.yalantis.ucrop.UCropImageEngine
+        public void loadImage(Context context, String str, ImageView imageView) {
+            if (g.a(context)) {
+                com.bumptech.glide.c.u(context).n(str).c0(Constants.VIDEO_ORIENTATION_180, Constants.VIDEO_ORIENTATION_180).J0(imageView);
+            }
+        }
+
+        @Override // com.yalantis.ucrop.UCropImageEngine
+        public void loadImage(Context context, Uri uri, int i, int i2, UCropImageEngine.OnCallbackListener onCallbackListener) {
+            com.bumptech.glide.c.u(context).b().L0(uri).c0(i, i2).G0(new C٠٠٣٣a(onCallbackListener));
+        }
+    }
+
+    private e() {
+        this.a = 1;
+        this.b = 1;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/g.java
+// ============================================================================
+package sf;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class g {
+    public static boolean a(Context context) {
+        if (context instanceof Activity) {
+            return !b((Activity) context);
+        }
+        if (context instanceof ContextWrapper) {
+            ContextWrapper contextWrapper = (ContextWrapper) context;
+            if (contextWrapper.getBaseContext() instanceof Activity) {
+                return !b(contextWrapper.getBaseContext());
+            }
+        }
+        return true;
+    }
+
+    private static boolean b(Activity activity) {
+        return activity == null || activity.isFinishing() || activity.isDestroyed();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/h.java
+// ============================================================================
+package sf;
+
+import android.content.Context;
+import com.juxiao.androidx.international.utils.LanguageUtils;
+import com.tongdaxing.xchat_framework.util.util.StringUtils;
+import kotlin.jvm.internal.r;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class h {
+    public static final int a(Context context) {
+        r.h(context, "context");
+        String strA = com.juxiao.androidx.international.utils.b.a(context);
+        if (StringUtils.isEmpty(strA)) {
+            strA = LanguageUtils.i();
+        }
+        if (r.c(strA, h6.b.c.b.a())) {
+            return 2;
+        }
+        if (r.c(strA, h6.b.a.b.a())) {
+            return 10;
+        }
+        if (r.c(strA, h6.b.l.b.a())) {
+            return 7;
+        }
+        if (r.c(strA, h6.b.g.b.a())) {
+            return 15;
+        }
+        if (r.c(strA, h6.b.d.b.a())) {
+            return 8;
+        }
+        if (r.c(strA, h6.b.h.b.a())) {
+            return 9;
+        }
+        if (r.c(strA, h6.b.i.b.a())) {
+            return 14;
+        }
+        if (r.c(strA, h6.b.j.b.a())) {
+            return 16;
+        }
+        if (r.c(strA, h6.b.b.b.a())) {
+            return 0;
+        }
+        return r.c(strA, h6.b.k.b.a()) ? 1 : -2;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sf/i.java
+// ============================================================================
+package sf;
+
+import android.content.Context;
+import com.luck.picture.lib.engine.UriToFileTransformEngine;
+import com.luck.picture.lib.interfaces.OnKeyValueResultCallbackListener;
+import com.luck.picture.lib.utils.SandboxTransformUtils;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class i implements UriToFileTransformEngine {
+
+    private static final class a {
+        static final i a = new i();
+    }
+
+    public static i a() {
+        return a.a;
+    }
+
+    public void onUriToFileAsyncTransform(Context context, String str, String str2, OnKeyValueResultCallbackListener onKeyValueResultCallbackListener) {
+        if (onKeyValueResultCallbackListener != null) {
+            onKeyValueResultCallbackListener.onCallback(str, SandboxTransformUtils.copyPathToSandbox(context, str, str2));
+        }
+    }
+
+    private i() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sg/a.java
+// ============================================================================
+package sg;
+
+import ah.b;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes2.dex */
+public abstract class a {
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalStateException */
+    public static Object a(Object obj, Class cls) throws IllegalStateException {
+        if (obj instanceof ah.a) {
+            return cls.cast(obj);
+        }
+        if (obj instanceof b) {
+            return a(((b) obj).T(), cls);
+        }
+        throw new IllegalStateException(String.format("Given component holder %s does not implement %s or %s", new Object[]{obj.getClass(), ah.a.class, b.class}));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sh/a$b.java
+// ============================================================================
+package sh;
+
+import kotlin.time.a;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public final class a$b implements a {
+    a$b() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sh/a$c.java
+// ============================================================================
+package sh;
+
+import kotlin.time.a;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public final class a$c implements a {
+    a$c() {
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: sh/a.java
+// ============================================================================
+package sh;
+
+import kotlin.random.Random;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes2.dex */
+public class a extends rh.a {
+
+    /* JADX INFO: renamed from: sh.a$a, reason: collision with other inner class name */
+    private static final class C٠١٥١a {
+
+        /* JADX INFO: renamed from: a, reason: collision with root package name */
+        public static final C٠١٥١a f٨١١٦a = new C٠١٥١a();
+
+        /* JADX INFO: renamed from: b, reason: collision with root package name */
+        public static final Integer f٨١١٧b;
+
+        static {
+            Integer num;
+            Integer num2 = null;
+            try {
+                Object obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get((Object) null);
+                num = obj instanceof Integer ? (Integer) obj : null;
+            } catch (Throwable unused) {
+            }
+            if (num != null && num.intValue() > 0) {
+                num2 = num;
+            }
+            f٨١١٧b = num2;
+        }
+
+        private C٠١٥١a() {
+        }
+    }
+
+    private final boolean d(int i) {
+        Integer num = C٠١٥١a.f٨١١٧b;
+        return num == null || num.intValue() >= i;
+    }
+
+    @Override // qh.a
+    public Random b() {
+        return d(34) ? new zh.a() : super.b();
+    }
+
+    @Override // qh.a
+    public kotlin.time.a c() {
+        return d(26) ? new b() : new c();
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: si/a.java
+// ============================================================================
+package si;
+
+import com.tongdaxing.xchat_framework.coremanager.CoreError;
+import java.io.ByteArrayOutputStream;
+import java.io.FilterOutputStream;
+import java.io.IOException;
+import java.io.OutputStream;
+import java.io.UnsupportedEncodingException;
+import java.util.zip.GZIPOutputStream;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class a {
+    private static final byte[] a = {65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 43, 47};
+    private static final byte[] b = {-9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -5, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, 62, -9, -9, -9, 63, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, -9, -9, -9, -1, -9, -9, -9, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, -9, -9, -9, -9, -9, -9, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9};
+    private static final byte[] c = {65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 45, 95};
+    private static final byte[] d = {-9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -5, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, 62, -9, -9, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, -9, -9, -9, -1, -9, -9, -9, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, -9, -9, -9, -9, 63, -9, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9};
+    private static final byte[] e = {45, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 95, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122};
+    private static final byte[] f = {-9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -5, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -5, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, 0, -9, -9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, -9, -9, -9, -1, -9, -9, -9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, -9, -9, -9, -9, 37, -9, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9, -9};
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public static int d(byte[] bArr, int i, byte[] bArr2, int i2, int i3) throws IllegalArgumentException {
+        int i4;
+        int i5;
+        if (bArr == null) {
+            throw new IllegalArgumentException("Source array was null.");
+        }
+        if (bArr2 == null) {
+            throw new IllegalArgumentException("Destination array was null.");
+        }
+        if (i < 0 || (i4 = i + 3) >= bArr.length) {
+            throw new IllegalArgumentException(String.format("Source array with length %d cannot have offset of %d and still process four bytes.", new Object[]{Integer.valueOf(bArr.length), Integer.valueOf(i)}));
+        }
+        if (i2 < 0 || (i5 = i2 + 2) >= bArr2.length) {
+            throw new IllegalArgumentException(String.format("Destination array with length %d cannot have offset of %d and still store three bytes.", new Object[]{Integer.valueOf(bArr2.length), Integer.valueOf(i2)}));
+        }
+        byte[] bArrK = k(i3);
+        byte b2 = bArr[i + 2];
+        if (b2 == 61) {
+            bArr2[i2] = (byte) ((((bArrK[bArr[i + 1]] & 255) << 12) | ((bArrK[bArr[i]] & 255) << 18)) >>> 16);
+            return 1;
+        }
+        byte b3 = bArr[i4];
+        if (b3 == 61) {
+            int i6 = ((bArrK[bArr[i + 1]] & 255) << 12) | ((bArrK[bArr[i]] & 255) << 18) | ((bArrK[b2] & 255) << 6);
+            bArr2[i2] = (byte) (i6 >>> 16);
+            bArr2[i2 + 1] = (byte) (i6 >>> 8);
+            return 2;
+        }
+        int i7 = ((bArrK[bArr[i + 1]] & 255) << 12) | ((bArrK[bArr[i]] & 255) << 18) | ((bArrK[b2] & 255) << 6) | (bArrK[b3] & 255);
+        bArr2[i2] = (byte) (i7 >> 16);
+        bArr2[i2 + 1] = (byte) (i7 >> 8);
+        bArr2[i5] = (byte) i7;
+        return 3;
+    }
+
+    private static byte[] e(byte[] bArr, int i, int i2, byte[] bArr2, int i3, int i4) {
+        byte[] bArrJ = j(i4);
+        int i5 = (i2 > 0 ? (bArr[i] << 24) >>> 8 : 0) | (i2 > 1 ? (bArr[i + 1] << 24) >>> 16 : 0) | (i2 > 2 ? (bArr[i + 2] << 24) >>> 24 : 0);
+        if (i2 == 1) {
+            bArr2[i3] = bArrJ[i5 >>> 18];
+            bArr2[i3 + 1] = bArrJ[(i5 >>> 12) & 63];
+            bArr2[i3 + 2] = 61;
+            bArr2[i3 + 3] = 61;
+            return bArr2;
+        }
+        if (i2 == 2) {
+            bArr2[i3] = bArrJ[i5 >>> 18];
+            bArr2[i3 + 1] = bArrJ[(i5 >>> 12) & 63];
+            bArr2[i3 + 2] = bArrJ[(i5 >>> 6) & 63];
+            bArr2[i3 + 3] = 61;
+            return bArr2;
+        }
+        if (i2 != 3) {
+            return bArr2;
+        }
+        bArr2[i3] = bArrJ[i5 >>> 18];
+        bArr2[i3 + 1] = bArrJ[(i5 >>> 12) & 63];
+        bArr2[i3 + 2] = bArrJ[(i5 >>> 6) & 63];
+        bArr2[i3 + 3] = bArrJ[i5 & 63];
+        return bArr2;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static byte[] f(byte[] bArr, byte[] bArr2, int i, int i2) {
+        e(bArr2, 0, i, bArr, 0, i2);
+        return bArr;
+    }
+
+    public static String g(byte[] bArr) {
+        try {
+            return h(bArr, 0, bArr.length, 0);
+        } catch (IOException unused) {
+            return null;
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.Throwable */
+    public static String h(byte[] bArr, int i, int i2, int i3) throws Throwable {
+        byte[] bArrI = i(bArr, i, i2, i3);
+        try {
+            return new String(bArrI, "US-ASCII");
+        } catch (UnsupportedEncodingException unused) {
+            return new String(bArrI);
+        }
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.Throwable */
+    /* JADX WARN: Code duplicated, block: B:112:? A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:92:0x005b A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:96:0x0065 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:98:0x0060 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    public static byte[] i(byte[] bArr, int i, int i2, int i3) throws Throwable {
+        GZIPOutputStream byteArrayOutputStream;
+        C٠٠٣٤a r3;
+        GZIPOutputStream gZIPOutputStream;
+        byte[] bArr2 = bArr;
+        if (bArr2 == null) {
+            throw new IllegalArgumentException("Cannot serialize a null array.");
+        }
+        if (i < 0) {
+            throw new IllegalArgumentException("Cannot have negative offset: " + i);
+        }
+        if (i2 < 0) {
+            throw new IllegalArgumentException("Cannot have length offset: " + i2);
+        }
+        if (i + i2 > bArr2.length) {
+            throw new IllegalArgumentException(String.format("Cannot have offset of %d and length of %d with array of length %d", new Object[]{Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(bArr2.length)}));
+        }
+        if ((i3 & 2) == 0) {
+            boolean z = (i3 & 8) != 0;
+            int i4 = ((i2 / 3) * 4) + (i2 % 3 > 0 ? 4 : 0);
+            if (z) {
+                i4 += i4 / 76;
+            }
+            int i5 = i4;
+            byte[] bArr3 = new byte[i5];
+            int i6 = i2 - 2;
+            int i7 = 0;
+            int i8 = 0;
+            int i9 = 0;
+            while (i8 < i6) {
+                e(bArr2, i8 + i, 3, bArr3, i7, i3);
+                i9 += 4;
+                if (z && i9 >= 76) {
+                    bArr3[i7 + 4] = 10;
+                    i7++;
+                    i9 = 0;
+                }
+                i8 += 3;
+                i7 += 4;
+                bArr2 = bArr;
+            }
+            if (i8 < i2) {
+                e(bArr, i8 + i, i2 - i8, bArr3, i7, i3);
+                i7 += 4;
+            }
+            if (i7 > i5 - 1) {
+                return bArr3;
+            }
+            byte[] bArr4 = new byte[i7];
+            System.arraycopy(bArr3, 0, bArr4, 0, i7);
+            return bArr4;
+        }
+        GZIPOutputStream gZIPOutputStream2 = null;
+        try {
+            byteArrayOutputStream = new ByteArrayOutputStream();
+            try {
+                r3 = new C٠٠٣٤a(byteArrayOutputStream, i3 | 1);
+                try {
+                    gZIPOutputStream = new GZIPOutputStream(r3);
+                    try {
+                        gZIPOutputStream.write(bArr2, i, i2);
+                        gZIPOutputStream.close();
+                        try {
+                            gZIPOutputStream.close();
+                        } catch (Exception unused) {
+                        }
+                        try {
+                            r3.close();
+                        } catch (Exception unused2) {
+                        }
+                        try {
+                            byteArrayOutputStream.close();
+                        } catch (Exception unused3) {
+                        }
+                        return byteArrayOutputStream.toByteArray();
+                    } catch (IOException e2) {
+                        e = e2;
+                        gZIPOutputStream2 = byteArrayOutputStream;
+                        try {
+                            throw e;
+                        } catch (Throwable th2) {
+                            th = th2;
+                            byteArrayOutputStream = gZIPOutputStream2;
+                            gZIPOutputStream2 = gZIPOutputStream;
+                            if (gZIPOutputStream2 != null) {
+                                try {
+                                    gZIPOutputStream2.close();
+                                } catch (Exception unused4) {
+                                }
+                            }
+                            if (r3 != null) {
+                                try {
+                                    r3.close();
+                                } catch (Exception unused5) {
+                                }
+                            }
+                            if (byteArrayOutputStream == null) {
+                                throw th;
+                            }
+                            try {
+                                byteArrayOutputStream.close();
+                                throw th;
+                            } catch (Exception unused6) {
+                                throw th;
+                            }
+                        }
+                    } catch (Throwable th3) {
+                        th = th3;
+                        gZIPOutputStream2 = gZIPOutputStream;
+                        if (gZIPOutputStream2 != null) {
+                            gZIPOutputStream2.close();
+                        }
+                        if (r3 != null) {
+                            r3.close();
+                        }
+                        if (byteArrayOutputStream == null) {
+                            throw th;
+                        }
+                        byteArrayOutputStream.close();
+                        throw th;
+                    }
+                } catch (IOException e3) {
+                    e = e3;
+                    gZIPOutputStream = null;
+                } catch (Throwable th4) {
+                    th = th4;
+                    if (gZIPOutputStream2 != null) {
+                        gZIPOutputStream2.close();
+                    }
+                    if (r3 != null) {
+                        r3.close();
+                    }
+                    if (byteArrayOutputStream == null) {
+                        throw th;
+                    }
+                    byteArrayOutputStream.close();
+                    throw th;
+                }
+            } catch (IOException e4) {
+                e = e4;
+                r3 = null;
+                gZIPOutputStream = null;
+            } catch (Throwable th5) {
+                th = th5;
+                r3 = null;
+            }
+        } catch (IOException e5) {
+            e = e5;
+            r3 = null;
+            gZIPOutputStream = null;
+        } catch (Throwable th6) {
+            th = th6;
+            byteArrayOutputStream = null;
+            r3 = null;
+        }
+    }
+
+    private static final byte[] j(int i) {
+        if ((i & 16) == 16) {
+            return c;
+        }
+        return (i & 32) == 32 ? e : a;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final byte[] k(int i) {
+        if ((i & 16) == 16) {
+            return d;
+        }
+        return (i & 32) == 32 ? f : b;
+    }
+
+    /* JADX INFO: renamed from: si.a$a, reason: collision with other inner class name */
+    public static class C٠٠٣٤a extends FilterOutputStream {
+        private boolean a;
+        private int b;
+        private byte[] c;
+        private int d;
+        private int e;
+        private boolean f;
+        private byte[] g;
+        private boolean h;
+        private int i;
+        private byte[] j;
+
+        public C٠٠٣٤a(OutputStream outputStream, int i) {
+            super(outputStream);
+            this.f = (i & 8) != 0;
+            boolean z = (i & 1) != 0;
+            this.a = z;
+            int i2 = z ? 3 : 4;
+            this.d = i2;
+            this.c = new byte[i2];
+            this.b = 0;
+            this.e = 0;
+            this.h = false;
+            this.g = new byte[4];
+            this.i = i;
+            this.j = a.k(i);
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+        public void b() throws IOException {
+            int i = this.b;
+            if (i > 0) {
+                if (!this.a) {
+                    throw new IOException("Base64 input not properly padded.");
+                }
+                ((FilterOutputStream) this).out.write(a.f(this.g, this.c, i, this.i));
+                this.b = 0;
+            }
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+        public void close() throws IOException {
+            b();
+            super.close();
+            this.c = null;
+            ((FilterOutputStream) this).out = null;
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+        public void write(int i) throws IOException, IllegalArgumentException {
+            if (this.h) {
+                ((FilterOutputStream) this).out.write(i);
+                return;
+            }
+            if (!this.a) {
+                byte b = this.j[i & CoreError.UNSUPPORTED_TICKET_ISSUE_TYPE];
+                if (b <= -5) {
+                    if (b != -5) {
+                        throw new IOException("Invalid character in Base64 data.");
+                    }
+                    return;
+                }
+                byte[] bArr = this.c;
+                int i2 = this.b;
+                int i3 = i2 + 1;
+                this.b = i3;
+                bArr[i2] = (byte) i;
+                if (i3 >= this.d) {
+                    ((FilterOutputStream) this).out.write(this.g, 0, a.d(bArr, 0, this.g, 0, this.i));
+                    this.b = 0;
+                    return;
+                }
+                return;
+            }
+            byte[] bArr2 = this.c;
+            int i4 = this.b;
+            int i5 = i4 + 1;
+            this.b = i5;
+            bArr2[i4] = (byte) i;
+            int i6 = this.d;
+            if (i5 >= i6) {
+                ((FilterOutputStream) this).out.write(a.f(this.g, bArr2, i6, this.i));
+                int i7 = this.e + 4;
+                this.e = i7;
+                if (this.f && i7 >= 76) {
+                    ((FilterOutputStream) this).out.write(10);
+                    this.e = 0;
+                }
+                this.b = 0;
+            }
+        }
+
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+        /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+        public void write(byte[] bArr, int i, int i2) throws IOException, IllegalArgumentException {
+            if (this.h) {
+                ((FilterOutputStream) this).out.write(bArr, i, i2);
+                return;
+            }
+            for (int i3 = 0; i3 < i2; i3++) {
+                write(bArr[i + i3]);
+            }
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: si/b.java
+// ============================================================================
+package si;
+
+import java.nio.ByteBuffer;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class b {
+    public static ByteBuffer a() {
+        return ByteBuffer.allocate(0);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: si/c.java
+// ============================================================================
+package si;
+
+import java.nio.ByteBuffer;
+import java.nio.charset.CharacterCodingException;
+import java.nio.charset.CharsetDecoder;
+import java.nio.charset.CodingErrorAction;
+import java.nio.charset.StandardCharsets;
+import org.java_websocket.exceptions.InvalidDataException;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public abstract class c {
+    private static final CodingErrorAction a = CodingErrorAction.REPORT;
+    private static final int[] b = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 10, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 11, 6, 6, 6, 5, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 0, 1, 2, 3, 5, 8, 7, 1, 1, 1, 4, 6, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 3, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 3, 1, 3, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1};
+
+    public static byte[] a(String str) {
+        return str.getBytes(StandardCharsets.US_ASCII);
+    }
+
+    public static boolean b(ByteBuffer byteBuffer) {
+        return c(byteBuffer, 0);
+    }
+
+    public static boolean c(ByteBuffer byteBuffer, int i) {
+        int iRemaining = byteBuffer.remaining();
+        if (iRemaining < i) {
+            return false;
+        }
+        int i2 = 0;
+        while (i < iRemaining) {
+            int[] iArr = b;
+            i2 = iArr[(i2 << 4) + 256 + iArr[byteBuffer.get(i) & 255]];
+            if (i2 == 1) {
+                return false;
+            }
+            i++;
+        }
+        return true;
+    }
+
+    public static String d(byte[] bArr, int i, int i2) {
+        return new String(bArr, i, i2, StandardCharsets.US_ASCII);
+    }
+
+    public static String e(ByteBuffer byteBuffer) throws InvalidDataException {
+        CharsetDecoder charsetDecoderNewDecoder = StandardCharsets.UTF_8.newDecoder();
+        CodingErrorAction codingErrorAction = a;
+        charsetDecoderNewDecoder.onMalformedInput(codingErrorAction);
+        charsetDecoderNewDecoder.onUnmappableCharacter(codingErrorAction);
+        try {
+            byteBuffer.mark();
+            String string = charsetDecoderNewDecoder.decode(byteBuffer).toString();
+            byteBuffer.reset();
+            return string;
+        } catch (CharacterCodingException e) {
+            throw new InvalidDataException(1007, (Throwable) e);
+        }
+    }
+
+    public static byte[] f(String str) {
+        return str.getBytes(StandardCharsets.UTF_8);
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: si/d.java
+// ============================================================================
+package si;
+
+import java.util.concurrent.Executors;
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class d implements ThreadFactory {
+    private final ThreadFactory a = Executors.defaultThreadFactory();
+    private final AtomicInteger b = new AtomicInteger(1);
+    private final String c;
+
+    public d(String str) {
+        this.c = str;
+    }
+
+    public Thread newThread(Runnable runnable) {
+        Thread threadNewThread = this.a.newThread(runnable);
+        threadNewThread.setName(this.c + "-" + this.b);
+        return threadNewThread;
+    }
+}

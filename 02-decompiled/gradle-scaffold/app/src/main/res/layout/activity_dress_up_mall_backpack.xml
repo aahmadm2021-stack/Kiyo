@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_dress_up_mall_backpack_0"
+    android:background="@color/color_FF130500">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:83"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:barBackColor="@color/transparent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:leftImgRes="@drawable/bitmap_icon_arrow_left_white"
+      app:title="@string/shop_mine"
+      app:titleColor="@color/white" />
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/mi_dress_type"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_32"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/bg" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/m_left"
+      android:layout_width="@dimen/dp_12"
+      android:layout_height="@dimen/dp_32"
+      app:angle="LEFT_RIGHT"
+      app:drawableType="gradient"
+      app:endColor="@color/transparent"
+      app:layout_constraintBottom_toBottomOf="@id/mi_dress_type"
+      app:layout_constraintLeft_toLeftOf="parent"
+      app:layout_constraintTop_toTopOf="@id/mi_dress_type"
+      app:startColor="@color/color_FF130500" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/m_right"
+      android:layout_width="@dimen/dp_12"
+      android:layout_height="@dimen/dp_32"
+      app:angle="RIGHT_LEFT"
+      app:drawableType="gradient"
+      app:endColor="@color/transparent"
+      app:layout_constraintBottom_toBottomOf="@id/mi_dress_type"
+      app:layout_constraintRight_toRightOf="parent"
+      app:layout_constraintTop_toTopOf="@id/mi_dress_type"
+      app:startColor="@color/color_FF130500" />
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/vp_shop"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      android:overScrollMode="never"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/mi_dress_type" />
+  <com.kiyo.mobile.ui.widget.AnimationPlayerView
+      android:id="@id/animate_imageview"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone"
+      app:animateClearsAfterDetached="true"
+      app:animateClearsAfterStop="true"
+      app:loops="1"
+      app:scaleType="centerCrop" />
+</androidx.constraintlayout.widget.ConstraintLayout>

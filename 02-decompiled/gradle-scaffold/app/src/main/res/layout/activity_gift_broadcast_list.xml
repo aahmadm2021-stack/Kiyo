@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_gift_broadcast_list_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:hasRightImg="true"
+      app:ivRightImgRes="@mipmap/ic_gift_broadcast_record"
+      app:rightImageState="visible"
+      app:title="@string/find_title_discoveries_list_title" />
+  <com.kiyo.mobile.ui.widget.magicindicator.MagicIndicator
+      android:id="@id/indicator"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_40"
+      android:layout_marginBottom="@dimen/dp_6" />
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_half"
+      android:background="@color/color_f5f5f5" />
+  <com.kiyo.mobile.ui.widget.RtlViewPagerFixed
+      android:id="@id/vp_gift_broadcast"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+</LinearLayout>

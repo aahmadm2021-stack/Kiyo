@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AndroidManifest.xml Security Patch Diff for com.kiyo.mobile -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.kiyo.mobile">
+    <application
+        android:allowBackup="false"
+        android:debuggable="false"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules">
+        <!-- Fix [CWE-926] com.kiyo.mobile.room.gift.activity.SendGiftActivity: set android:exported="false" or enforce signature permission -->
+        <!-- Fix [CWE-926] com.kiyo.mobile.ui.RoomNotificationActivity: set android:exported="false" or enforce signature permission -->
+        <!-- Fix [CWE-926] com.kiyo.mobile.ui.launch.activity.SplashActivity: set android:exported="false" or enforce signature permission -->
+        <!-- Fix [CWE-926] com.facebook.FacebookContentProvider: set android:exported="false" or enforce signature permission -->
+        <!-- Fix [CWE-926] com.kiyo.mobile.service.DaemonService: set android:exported="false" or enforce signature permission -->
+        <!-- Fix [CWE-926] com.kiyo.mobile.ui.wallet.activity.WalletHalfScreenActivity: set android:exported="false" or enforce signature permission -->
+    </application>
+</manifest>

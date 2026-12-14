@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiyo — VIP & Levels</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #121024; color: #f8fafc; padding: 16px; }
+    .card { background: #1e1b38; border: 1px solid #332e59; border-radius: 16px; padding: 16px; margin-bottom: 14px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #7c3aed; font-size: 12px; font-weight: 700; }
+    button { background: linear-gradient(90deg, #f59e0b, #ec4899); border: 0; color: #fff; font-weight: 700; padding: 10px 18px; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge" id="vipBadge">VIP Loading...</span>
+    <h2 id="userTitle">Kiyo Member Center</h2>
+    <p id="levels">Wealth Lv.1 · Charm Lv.1 · Coins: 0</p>
+    <button onclick="buyVip(3)">Upgrade VIP 3</button>
+  </div>
+  <div class="card">
+    <h3>Live Room Leaderboard</h3>
+    <ul id="rankList"></ul>
+  </div>
+  <script>
+    async function load() {
+      const uid = new URLSearchParams(location.search).get('uid') || '1';
+      const uRes = await fetch('/api/user/profile?uid=' + uid);
+      const u = await uRes.json();
+      if (u.data) {
+        document.getElementById('vipBadge').textContent = 'VIP ' + u.data.vip_grade;
+        document.getElementById('userTitle').textContent = u.data.nickname;
+        document.getElementById('levels').textContent =
+          'Wealth Lv.' + u.data.wealth_level + ' · Charm Lv.' + u.data.charm_level + ' · Coins: ' + u.data.coins;
+      }
+      const rRes = await fetch('/api/rank/rooms');
+      const r = await rRes.json();
+      const ul = document.getElementById('rankList');
+      (r.data || []).forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = item.title + ' (Room Lv.' + item.room_level + ')';
+        ul.appendChild(li);
+      });
+    }
+    function buyVip(grade) {
+      if (window.androidJsObj && window.androidJsObj.openVipDialog) {
+        window.androidJsObj.openVipDialog(grade);
+      } else {
+        fetch('/api/vip/buy', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ grade })
+        }).then(() => load());
+      }
+    }
+    load();
+  </script>
+</body>
+</html>

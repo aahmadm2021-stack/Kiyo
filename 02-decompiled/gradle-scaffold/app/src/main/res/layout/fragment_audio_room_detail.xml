@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kiyo.mobile.room.avroom.widget.room.RoomConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_master_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_room_bg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="visible"
+      android:src="@mipmap/bg_room_audio_default"
+      android:scaleType="fitCenter"
+      android:contentDescription="@null"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.ui.widget.AnimationPlayerView
+      android:id="@id/animate_room_bg"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone"
+      android:contentDescription="@null"
+      app:iconAsPlaceholder="true"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:loops="0"
+      app:scaleType="fitXY" />
+  <androidx.legacy.widget.Space
+      android:id="@id/space_top"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.room.avroom.widget.micro.AudioMicroView
+      android:id="@id/micro_container"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toTopOf="@id/message_view"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.movie.YoutubeView
+      android:id="@id/youtube"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_top_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_9"
+      android:textColor="@color/white"
+      android:gravity="end"
+      android:paddingLeft="@dimen/dp_5"
+      android:paddingRight="@dimen/dp_5"
+      android:alpha="0.4"
+      android:textDirection="locale"
+      android:layout_marginEnd="@dimen/dp_8"
+      android:paddingHorizontal="@dimen/dp_5"
+      app:d_radius="@dimen/dp_5"
+      app:drawableType="shape"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top"
+      app:solidColor="@color/black_transparent_40" />
+  <com.kiyo.mobile.room.avroom.widget.bottom.AudioBottomView
+      android:id="@id/bottom_view"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_55"
+      android:layout_marginBottom="@dimen/dp_10"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/gline_center"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      app:layout_constraintGuide_percent="0.4" />
+  <View
+      android:id="@id/sp_msg_blank"
+      android:layout_width="match_parent"
+      android:layout_height="1dp"
+      android:background="@color/color_red_ccfa3c55"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="@id/gline_center" />
+  <View
+      android:id="@id/sp_msg_top"
+      android:layout_width="match_parent"
+      android:layout_height="1dp"
+      app:layout_constraintBottom_toBottomOf="@id/micro_container"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.legacy.widget.Space
+      android:id="@id/sp_msg_bottom"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toTopOf="@id/bottom_view"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.constraintlayout.widget.Barrier
+      android:id="@id/b_msg_top"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:barrierDirection="top"
+      app:constraint_referenced_ids="sp_msg_blank,sp_msg_top" />
+  <com.kiyo.mobile.room.avroom.widget.room.AudioRoomSlideLayout
+      android:id="@id/slide_layout"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:paddingBottom="@dimen/dp_10"
+      android:layout_marginTop="118dp"
+      app:layout_constraintBottom_toTopOf="@id/bottom_view"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.msg.MessageView
+      android:id="@id/message_view"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/dp_10"
+      android:layout_marginBottom="@dimen/dp_10"
+      android:layout_marginStart="@dimen/dp_8"
+      android:layout_marginVertical="@dimen/dp_10"
+      app:layout_constraintBottom_toBottomOf="@id/sp_msg_bottom"
+      app:layout_constraintTop_toBottomOf="@id/micro_container" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_right_view"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toTopOf="@id/bottom_view"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.kiyo.mobile.room.avroom.widget.audioPk.AudioPkFloatView
+        android:id="@id/audio_pk_float_view"
+        android:layout_width="@dimen/dp_50"
+        android:layout_height="@dimen/dp_65"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/dp_5"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:layout_marginEnd="@dimen/dp_15"
+        app:layout_constraintBottom_toTopOf="@id/ludo_game"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.game.LudoGameFloatView
+        android:id="@id/ludo_game"
+        android:layout_width="@dimen/dp_55"
+        android:layout_height="@dimen/dp_55"
+        android:padding="@dimen/dp_5"
+        android:visibility="gone"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:layout_marginStart="@dimen/dp_15"
+        android:layout_marginEnd="@dimen/dp_6"
+        app:layout_constraintBottom_toTopOf="@id/lucky_bag"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.redpackage.LuckyBagFloatView
+        android:id="@id/lucky_bag"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:visibility="gone"
+        android:layout_marginEnd="@dimen/dp_8"
+        app:layout_constraintBottom_toTopOf="@id/turntable"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.turntable.TurntableFloatView
+        android:id="@id/turntable"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginEnd="@dimen/dp_5"
+        app:layout_constraintBottom_toTopOf="@id/lucky_pound"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.lucky.LuckyPoundView
+        android:id="@id/lucky_pound"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_80"
+        android:visibility="gone"
+        android:layout_marginEnd="@dimen/dp_5"
+        app:layout_constraintBottom_toTopOf="@id/room_level_task"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.level.RoomLevelTaskFloatView
+        android:id="@id/room_level_task"
+        android:layout_width="@dimen/dp_64"
+        android:layout_height="@dimen/dp_64"
+        android:visibility="gone"
+        android:layout_marginEnd="@dimen/dp_5"
+        app:layout_constraintBottom_toTopOf="@id/ic_room_banner"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <com.kiyo.mobile.room.avroom.widget.room.RoomBannerViewPager
+        android:id="@id/ic_room_banner"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:visibility="gone"
+        android:layout_marginEnd="@dimen/dp_16"
+        app:bvp_indicator_radius="@dimen/dp_5"
+        app:bvp_indicator_slide_mode="worm"
+        app:bvp_indicator_style="circle"
+        app:bvp_page_style="multi_page_scale"
+        app:bvp_scroll_duration="450"
+        app:layout_constraintBottom_toTopOf="@id/ic_room_youxi"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/ic_room_youxi"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:visibility="gone"
+        android:src="@mipmap/ic_room_youxi"
+        android:layout_marginEnd="@dimen/dp_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.kiyo.mobile.room.avroom.widget.audioPk.AudioPkPanelView
+      android:id="@id/audio_pk_panel_view"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:scaleType="fitCenter"
+      android:contentDescription="@null"
+      android:layout_marginEnd="@dimen/dp_6"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.room.avroom.widget.msg.MessageOperationView
+      android:id="@id/message_operation_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+  <com.kiyo.mobile.room.avroom.widget.enter.ComingMsgView
+      android:id="@id/cmv_msg"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.room.avroom.widget.gift.GiftLazyView
+      android:id="@id/gift_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftBarView
+      android:id="@id/lucky_gift_bar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/message_view" />
+  <com.kiyo.mobile.room.avroom.widget.redpackage.LuckyBagBannerView
+      android:id="@id/lucky_bag_banner"
+      android:layout_width="@dimen/dp_345"
+      android:layout_height="@dimen/dp_44"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_48"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.couple.CoupleBannerView
+      android:id="@id/couple_banner_view"
+      android:layout_width="@dimen/dp_345"
+      android:layout_height="@dimen/dp_50"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_56"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftFullTipView
+      android:id="@id/svga_lucky_gift_full_tip"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:visibility="visible"
+      android:translationZ="1dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.lucky.LuckyPoundBannerView
+      android:id="@id/lucky_pound_banner"
+      android:layout_width="345dp"
+      android:layout_height="@dimen/dp_45"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_80"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.game.GameFullTipBannerRoomView
+      android:id="@id/game_full_tip"
+      android:layout_width="@dimen/dp_345"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_80"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainBannerView
+      android:id="@id/coin_rain_banner"
+      android:layout_width="@dimen/dp_341"
+      android:layout_height="@dimen/dp_55"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_48"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftView
+      android:id="@id/lgLuckyView"
+      android:layout_width="@dimen/dp_275"
+      android:layout_height="258dp"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_64"
+      android:translationZ="2dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/space_top" />
+  <com.kiyo.mobile.room.avroom.widget.room.RoomMissionUpdateView
+      android:id="@id/room_mission_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone"
+      android:scaleType="centerCrop"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:loopCount="1" />
+  <com.kiyo.mobile.room.avroom.widget.game.LudoGameView
+      android:id="@id/ludo_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.kiyo.mobile.room.audio.widget.MusicPlayerView
+      android:id="@id/music_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+  <com.kiyo.mobile.room.gift.widget.GiftPagerSelector
+      android:id="@id/giftSelector"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:pager_selector_type="AudioRoom" />
+  <com.kiyo.mobile.room.avroom.widget.msg.InputMsgView
+      android:id="@id/input_layout"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+  <com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainView
+      android:id="@id/coin_rain_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainSuccessView
+      android:id="@id/coin_rain_success_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+</com.kiyo.mobile.room.avroom.widget.room.RoomConstraintLayout>

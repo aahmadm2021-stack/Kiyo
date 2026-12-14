@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/dp_12"
+    android:paddingRight="@dimen/dp_12"
+    android:paddingBottom="@dimen/dp_14"
+    android:animateLayoutChanges="true"
+    android:paddingHorizontal="@dimen/dp_12">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/item_pic_iv"
+      android:layout_width="@dimen/dp_52"
+      android:layout_height="@dimen/dp_52"
+      android:layout_marginTop="@dimen/dp_5"
+      android:scaleType="centerInside"
+      android:layout_centerHorizontal="true"
+      android:contentDescription="@null" />
+  <com.juxiao.androidx.widget.DrawableTextView
+      android:id="@id/tv_hide_background"
+      android:layout_width="@dimen/dp_64"
+      android:layout_height="@dimen/dp_64"
+      android:visibility="gone"
+      android:layout_centerHorizontal="true"
+      app:d_radius="@dimen/dp_6"
+      app:drawableType="shape"
+      app:solidColor="@color/black_transparent_10" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_lock"
+      android:layout_width="@dimen/dp_14"
+      android:layout_height="@dimen/dp_14"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/dp_25"
+      android:src="@mipmap/ic_gift_wall_item_lock"
+      android:layout_centerHorizontal="true" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/gift_name_tv"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_9"
+      android:textStyle="bold"
+      android:textColor="@color/selector_gift_wall_edit_gift_name"
+      android:ellipsize="end"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/dp_70"
+      android:lines="1"
+      android:textDirection="locale" />
+  <androidx.appcompat.widget.AppCompatCheckBox
+      android:id="@id/ck_hide_state"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:background="@null"
+      android:padding="@dimen/dp_0"
+      android:clickable="false"
+      android:layout_marginBottom="-11dp"
+      android:button="@drawable/selector_gift_wall_edit_check"
+      android:layout_alignBottom="@id/item_pic_iv"
+      android:layout_marginEnd="-7dp"
+      android:layout_alignEnd="@id/item_pic_iv" />
+</RelativeLayout>

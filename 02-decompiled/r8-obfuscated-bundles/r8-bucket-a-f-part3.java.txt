@@ -1,0 +1,30 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [a-f] (part 3)
+
+// ============================================================================
+// ORIGINAL PATH: fi/h.java
+// ============================================================================
+package fi;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.net.Uri;
+import android.os.Bundle;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797219079302/_staging/jadx_dex_extract_0/classes5.dex */
+public class h implements ei.a {
+    private final Uri a = Uri.parse("content://com.android.badge/badge");
+
+    @Override // ei.a
+    public List a() {
+        return Collections.singletonList("com.zui.launcher");
+    }
+
+    @Override // ei.a
+    public void b(Context context, ComponentName componentName, int i) {
+        Bundle bundle = new Bundle();
+        bundle.putInt("app_badge_count", i);
+        context.getContentResolver().call(this.a, "setAppBadgeCount", (String) null, bundle);
+    }
+}

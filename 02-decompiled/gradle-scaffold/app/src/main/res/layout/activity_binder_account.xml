@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_binder_account_0"
+    android:background="@color/white">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:hasLine="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:title="@string/account_tip" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_title_phone"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_16"
+      android:textColor="@color/color_333333"
+      android:gravity="center_vertical"
+      android:text="@string/phone"
+      android:drawablePadding="@dimen/dp_8"
+      android:layout_weight="1"
+      android:drawableStart="@mipmap/ic_bind_account_phone"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintEnd_toStartOf="@id/tv_phone"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/toolbar" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_phone"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_14"
+      android:textColor="@color/color_FFBCBCBC"
+      android:gravity="center_vertical"
+      android:text="@string/un_bind"
+      android:layout_marginEnd="@dimen/dp_18"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_phone"
+      app:layout_constraintEnd_toStartOf="@id/ic_phone"
+      app:layout_constraintTop_toTopOf="@id/tv_title_phone" />
+  <ImageView
+      android:id="@id/ic_phone"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@drawable/bitmap_icon_arrow_right"
+      android:layout_marginEnd="@dimen/dp_15"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_phone"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_title_phone" />
+  <View
+      android:id="@id/phone_line"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_half"
+      android:background="@color/line_color"
+      app:layout_constraintBottom_toBottomOf="@id/tv_phone" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_title_google"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_16"
+      android:textColor="@color/color_333333"
+      android:gravity="center_vertical"
+      android:text="@string/google"
+      android:drawablePadding="@dimen/dp_8"
+      android:layout_weight="1"
+      android:drawableStart="@mipmap/ic_bind_account_google"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintEnd_toStartOf="@id/tv_google"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/phone_line" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_google"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_14"
+      android:textColor="@color/color_FFBCBCBC"
+      android:gravity="center_vertical"
+      android:text="@string/un_bind"
+      android:layout_marginEnd="@dimen/dp_18"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_google"
+      app:layout_constraintEnd_toStartOf="@id/ic_google"
+      app:layout_constraintTop_toTopOf="@id/tv_title_google" />
+  <ImageView
+      android:id="@id/ic_google"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@drawable/bitmap_icon_arrow_right"
+      android:layout_marginEnd="@dimen/dp_15"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_google"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_title_google" />
+  <View
+      android:id="@id/google_line"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_half"
+      android:background="@color/line_color"
+      app:layout_constraintBottom_toBottomOf="@id/tv_google" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_title_facebook"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_16"
+      android:textColor="@color/color_333333"
+      android:gravity="center_vertical"
+      android:text="@string/facebook"
+      android:drawablePadding="@dimen/dp_8"
+      android:layout_weight="1"
+      android:drawableStart="@mipmap/ic_bind_account_facebook"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintEnd_toStartOf="@id/tv_facebook"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/google_line" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_facebook"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/dp_60"
+      android:textSize="@dimen/dp_14"
+      android:textColor="@color/color_FFBCBCBC"
+      android:gravity="center_vertical"
+      android:text="@string/un_bind"
+      android:layout_marginEnd="@dimen/dp_18"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_facebook"
+      app:layout_constraintEnd_toStartOf="@id/ic_facebook"
+      app:layout_constraintTop_toTopOf="@id/tv_title_facebook" />
+  <ImageView
+      android:id="@id/ic_facebook"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@drawable/bitmap_icon_arrow_right"
+      android:layout_marginEnd="@dimen/dp_15"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_facebook"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_title_facebook" />
+  <View
+      android:id="@id/facebook_line"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_half"
+      android:background="@color/line_color"
+      app:layout_constraintBottom_toBottomOf="@id/tv_facebook" />
+  <View
+      android:id="@id/btn_phone"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_phone"
+      app:layout_constraintTop_toTopOf="@id/tv_title_phone" />
+  <View
+      android:id="@id/btn_google"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_google"
+      app:layout_constraintTop_toTopOf="@id/tv_title_google" />
+  <View
+      android:id="@id/btn_facebook"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title_facebook"
+      app:layout_constraintTop_toTopOf="@id/tv_title_facebook" />
+</androidx.constraintlayout.widget.ConstraintLayout>

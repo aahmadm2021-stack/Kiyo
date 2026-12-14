@@ -1,0 +1,1060 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1020801"
+    android:versionName="1.2.8.1"
+    android:installLocation="0"
+    android:compileSdkVersion="35"
+    android:compileSdkVersionCodename="15"
+    android:requiredSplitTypes="base__abi,base__density"
+    android:splitTypes=""
+    package="com.kiyo.mobile"
+    platformBuildVersionCode="35"
+    platformBuildVersionName="15">
+  <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35" />
+  <queries>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+      <data android:mimeType="image/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.PICK" />
+      <data android:mimeType="image/*" />
+    </intent>
+    <provider android:authorities="com.facebook.katana.provider.PlatformProvider" />
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+  </queries>
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
+  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.GET_TASKS" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.FLASHLIGHT" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+  <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+  <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.BROADCAST_STICKY" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <uses-feature android:name="android.hardware.camera" />
+  <uses-feature android:name="android.hardware.camera.front" />
+  <uses-feature android:name="android.hardware.camera.autofocus" />
+  <uses-feature android:glEsVersion="0x20000" android:required="true" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+  <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+  <permission android:name="com.kiyo.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x2" />
+  <uses-permission android:name="com.kiyo.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" />
+  <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" />
+  <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+  <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" />
+  <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" />
+  <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" />
+  <uses-permission android:name="android.permission.READ_APP_BADGE" />
+  <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" />
+  <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+  <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+  <meta-data android:name="com.juxiao.jni.test" android:value="ca-app-pub-3940256099942544~3347511713" />
+  <application
+      android:name="com.kiyo.mobile.KiyoLiveApplication"
+      android:theme="@style/MyMaterialTheme"
+      android:label="@string/app_name"
+      android:icon="@mipmap/ic_launcher"
+      android:allowBackup="true"
+      android:largeHeap="true"
+      android:supportsRtl="true"
+      android:extractNativeLibs="false"
+      android:fullBackupContent="@xml/appsflyer_backup_rules"
+      android:usesCleartextTraffic="true"
+      android:networkSecurityConfig="@xml/network_security_config"
+      android:roundIcon="@mipmap/ic_launcher_round"
+      android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+      android:requestLegacyExternalStorage="true"
+      android:allowCrossUidActivitySwitchFromBelow="false">
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true" />
+    <uses-library android:name="org.apache.http.legacy" android:required="false" />
+    <service android:name="com.netease.nimlib.mixpush.fcm.FCMTokenService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/black" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@mipmap/ic_launcher" />
+    <receiver android:name="com.appsflyer.MultipleInstallBroadcastReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="io.branch.sdk.BranchKey" android:value="key_live_pf3sFf2wGM4LyGg1Jcsy7ocmBqo3vsRx" />
+    <meta-data android:name="io.branch.sdk.BranchKey.test" android:value="key_test_ebZqtj6tPJ9GvJoZPlJzDpmdEra9ryLP" />
+    <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id" />
+    <meta-data android:name="com.facebook.accountkit.ApplicationName" android:value="@string/app_name" />
+    <meta-data android:name="com.facebook.accountkit.ClientToken" android:value="@string/facebook_app_secret" />
+    <activity
+        android:name="com.facebook.accountkit.ui.AccountKitActivity"
+        android:theme="@style/Theme.AccountKit"
+        android:label="@string/com_accountkit_button_log_in"
+        android:launchMode="singleTop"
+        android:windowSoftInputMode="adjustResize" />
+    <activity
+        android:name="com.facebook.FacebookActivity"
+        android:theme="@style/com_facebook_activity_theme"
+        android:label="@string/app_name"
+        android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:name="com.facebook.CustomTabActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="@string/fb_login_protocol_scheme" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="fbconnect" android:host="cct.com.kiyo.mobile" />
+      </intent-filter>
+    </activity>
+    <service android:name="com.kiyo.mobile.service.FirebaseMessageService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.netease.nimlib.service.NimService" android:process=":core" />
+    <service android:name="com.netease.nimlib.service.NimService$Aux" android:process=":core" />
+    <service
+        android:name="com.netease.nimlib.job.NIMJobService"
+        android:permission="android.permission.BIND_JOB_SERVICE"
+        android:exported="true"
+        android:process=":core" />
+    <receiver
+        android:name="com.netease.nimlib.service.NimReceiver"
+        android:exported="false"
+        android:process=":core">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.netease.nimlib.service.ResponseReceiver" />
+    <service android:name="com.netease.nimlib.service.ResponseService" />
+    <receiver android:name="com.kiyo.mobile.reciever.IncomingCallReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.PHONE_STATE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.kiyo.mobile.reciever.NotificationClickReceiver" />
+    <activity
+        android:name="com.kiyo.mobile.room.gift.activity.SendGiftActivity"
+        android:theme="@style/AppTheme.NoActionBar.Transparent"
+        android:exported="true"
+        android:launchMode="standard"
+        android:configChanges="keyboardHidden|orientation|screenSize">
+      <intent-filter>
+        <action android:name="com.kiyo.mobile.ui.EmptyActivity" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity
+        android:name="com.kiyo.mobile.ui.RoomNotificationActivity"
+        android:theme="@style/AppTheme.NoActionBar.Transparent"
+        android:exported="true"
+        android:launchMode="standard"
+        android:configChanges="keyboardHidden|orientation|screenSize">
+      <intent-filter>
+        <action android:name="com.kiyo.mobile.ui.EmptyActivity" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity
+        android:name="com.kiyo.mobile.ui.launch.activity.SplashActivity"
+        android:theme="@style/SplashTheme"
+        android:label="@string/app_name"
+        android:exported="true"
+        android:screenOrientation="portrait">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juxiao" />
+        <data android:host="kiyolive.app" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juxiao" />
+        <data android:host="17zkc.app.link" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juxiao" />
+        <data android:host="17zkc-alternate.app.link" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" android:host="kiyolive.app" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="17zkc.app.link" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="17zkc-alternate.app.link" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data
+            android:scheme="https"
+            android:host="res.kiyolive.com"
+            android:pathPrefix="/front/share/share.html" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data
+            android:scheme="https"
+            android:host="kiyo.vchat-onlie.com"
+            android:pathPrefix="/front/share/share.html" />
+      </intent-filter>
+    </activity>
+    <activity
+        android:name="com.soundcloud.android.crop.CropImageActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:screenOrientation="portrait" />
+    <provider
+        android:name="androidx.startup.InitializationProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup" />
+    </provider>
+    <provider
+        android:name="androidx.core.content.FileProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.fileprovider"
+        android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+    </provider>
+    <provider
+        android:name="com.netease.nimlib.ipc.NIMContentProvider"
+        android:exported="false"
+        android:process=":core"
+        android:authorities="com.kiyo.mobile.ipc.provider" />
+    <provider
+        android:name="com.facebook.FacebookContentProvider"
+        android:exported="true"
+        android:authorities="com.facebook.app.FacebookContentProvider588226492866039" />
+    <service
+        android:name="com.kiyo.mobile.service.DaemonService"
+        android:enabled="true"
+        android:exported="true"
+        android:foregroundServiceType="0x2" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.VerificationLoginAuthActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.example.verify.VerificationLoginAuthDebugActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.PasswordLoginActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.search.SearchActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.MainActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation|screenSize"
+        android:windowSoftInputMode="adjustPan" />
+    <activity
+        android:name="com.kiyo.mobile.ui.launch.activity.NimMiddleProcessActivity"
+        android:screenOrientation="portrait"
+        android:noHistory="true" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomSettingsActivity"
+        android:theme="@style/MyDefaultMaterialTheme"
+        android:label="房间设置"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomSettingsByAudienceActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="房间设置"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomManagerListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="管理员"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.AudioRoomBlackListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="黑名单"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.audio.activity.MusicPlayerListActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:label="我的播放器"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.audio.activity.ScanLocalMusicListActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:label="本地音乐"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.ForgetPasswordActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="找回密码"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.ModifyUserInfoActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="修改界面"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.wallet.activity.WalletActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="兑换金币"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.wallet.activity.WalletHalfScreenActivity"
+        android:theme="@style/AppTheme.NoActionBar.Transparent"
+        android:exported="true"
+        android:launchMode="standard"
+        android:configChanges="keyboardHidden|orientation|screenSize">
+      <intent-filter>
+        <action android:name="com.kiyo.mobile.ui.EmptyActivity" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity
+        android:name="com.kiyo.mobile.ui.me.setting.activity.SettingActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.ResetBindPhoneActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.ResetPwdActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.AttentionListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.FriendsListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.setting.activity.AboutActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.BinderPhoneActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.setting.activity.FeedbackActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.web.activity.CommonWebViewActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|screenSize"
+        android:windowSoftInputMode="adjustPan" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomInviteActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="抱人上麦用户列表"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.shopping.activity.DressUpMallActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.shopping.activity.DressUpMallBackpackActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomTopicActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTop"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.bills.activity.BillsActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.shopping.activity.GiveAwayGoodsActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomPlayTipActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.BlackListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="黑名单界面"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.rank.activity.RankingChatListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:label="用户礼物排行"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomPersonalChatDialog"
+        android:theme="@style/RoomChatDialog"
+        android:label=""
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait"
+        android:windowSoftInputMode="adjustPan" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.LoginActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.RoomFrameActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomFinishedActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.CompleteInfoActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:launchMode="singleTask"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.SelectCountryActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.MedalListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.UserInvitationActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.InvitationDivisionActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.InvitationPeopleActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.UserInfoActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.UserInfoModifyActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomSelectBackgroundActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.rank.activity.VideoRankListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.home.activity.RankListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.setting.activity.LanguageActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.redpackage.RoomLuckyBagRecordActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.WatchLiveListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.CustomRoomBackgroundActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.ShareToFriendsActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.ShareToFansActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.FansListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.example.DebugToolActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.example.lazyFragment.DebugLazyFragmentActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.VideoRoomMasterFinishedActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.GiftWallStateEditActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.MessageSettingActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.room.avroom.activity.RoomChoosePhotoActivity"
+        android:theme="@style/MyTranslucentTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.message.activity.VisitorsListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.user.activity.UserJoinAgencyActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.find.activity.FindExerciseActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.find.activity.GiftBroadcastListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.find.activity.GiftBroadcastRecordListActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.me.setting.activity.TestDomainActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.ThemePreViewActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.kiyo.mobile.ui.login.activity.BinderAccountActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.session.activity.PersonalChatActivity"
+        android:theme="@style/AppTheme.NewNoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.NormalTeamInfoActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamInfoActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamMemberActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamAnnounceActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamMemberInfoActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamNicknameActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.AdvancedTeamCreateAnnounceActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.team.activity.TeamPropertySettingActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.contact_selector.activity.ContactSelectActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:label="@string/contact_selector"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustPan" />
+    <activity
+        android:name="com.netease.nim.uikit.ait.selector.AitContactSelectorActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.PickImageActivity"
+        android:theme="@style/MyTranslucentTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.CropImageActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.PickerAlbumActivity"
+        android:theme="@style/MyWhiteMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.PickerAlbumPreviewActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:screenOrientation="portrait" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.PreviewImageFromLocalActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.common.media.picker.activity.PreviewImageFromCameraActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:label="@string/input_panel_take"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.session.activity.CaptureVideoActivity"
+        android:theme="@style/AppTheme.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation"
+        android:windowSoftInputMode="stateHidden|adjustResize" />
+    <activity
+        android:name="com.netease.nim.uikit.session.activity.WatchVideoActivity"
+        android:theme="@style/DarkTheme"
+        android:label="@string/video_play"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity
+        android:name="com.netease.nim.uikit.session.activity.WatchMessagePictureActivity"
+        android:theme="@style/MyBlackMaterialTheme"
+        android:configChanges="keyboardHidden" />
+    <provider
+        android:name="com.netease.nim.uikit.common.media.picker.model.GenericFileProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.generic.file.provider"
+        android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths" />
+    </provider>
+    <meta-data android:name="com.huawei.hms.client.appid" android:value="appid=106785379" />
+    <meta-data android:name="com.huawei.hms.client.cpid" android:value="cpid=30086000596310428" />
+    <provider
+        android:name="com.luck.picture.lib.basic.PictureFileProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.luckProvider"
+        android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/ps_file_paths" />
+    </provider>
+    <service
+        android:name="com.luck.picture.lib.service.ForegroundService"
+        android:enabled="true"
+        android:foregroundServiceType="0x8" />
+    <activity
+        android:name="com.luck.picture.lib.basic.PictureSelectorSupporterActivity"
+        android:theme="@style/Base.Theme.NoActionBar"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity
+        android:name="com.luck.picture.lib.basic.PictureSelectorTransparentActivity"
+        android:theme="@style/Picture.Theme.Translucent"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity
+        android:name="com.yalantis.ucrop.UCropActivity"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity
+        android:name="com.yalantis.ucrop.UCropMultipleActivity"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:screenOrientation="portrait"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+    <receiver
+        android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+        android:permission="com.google.android.c2dm.permission.SEND"
+        android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true" />
+    </receiver>
+    <service
+        android:name="com.google.firebase.messaging.FirebaseMessagingService"
+        android:exported="false"
+        android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service
+        android:name="com.google.firebase.components.ComponentDiscoveryService"
+        android:exported="false"
+        android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.playintegrity.FirebaseAppCheckPlayIntegrityRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <activity
+        android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="true"
+        android:excludeFromRecents="true"
+        android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data
+            android:scheme="genericidp"
+            android:host="firebase.auth"
+            android:path="/" />
+      </intent-filter>
+    </activity>
+    <activity
+        android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="true"
+        android:excludeFromRecents="true"
+        android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data
+            android:scheme="recaptcha"
+            android:host="firebase.auth"
+            android:path="/" />
+      </intent-filter>
+    </activity>
+    <service
+        android:name="com.google.firebase.sessions.SessionLifecycleService"
+        android:enabled="true"
+        android:exported="false" />
+    <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.3.0" />
+    <activity
+        android:name="com.android.billingclient.api.ProxyBillingActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false"
+        android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity
+        android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false"
+        android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct" />
+    </service>
+    <uses-library android:name="android.test.runner" android:required="false" />
+    <service android:name="com.netease.nimlib.push.net.HeartbeatService" android:process=":core" />
+    <provider
+        android:name="com.netease.nimlib.ipc.cp.provider.PreferenceContentProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.ipc.provider.preference" />
+    <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule" />
+    <service
+        android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+        android:enabled="true"
+        android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity
+        android:name="androidx.credentials.playservices.HiddenActivity"
+        android:theme="@style/Theme.Hidden"
+        android:enabled="true"
+        android:exported="false"
+        android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+        android:fitsSystemWindows="true" />
+    <activity
+        android:name="com.blankj.utilcode.util.UtilsTransActivity4MainProcess"
+        android:theme="@style/ActivityTranslucent"
+        android:exported="false"
+        android:configChanges="keyboardHidden|orientation|screenSize"
+        android:windowSoftInputMode="stateAlwaysHidden" />
+    <activity
+        android:name="com.blankj.utilcode.util.UtilsTransActivity"
+        android:theme="@style/ActivityTranslucent"
+        android:exported="false"
+        android:multiprocess="true"
+        android:configChanges="keyboardHidden|orientation|screenSize"
+        android:windowSoftInputMode="stateAlwaysHidden" />
+    <provider
+        android:name="com.blankj.utilcode.util.UtilsFileProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.utilcode.fileprovider"
+        android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/util_code_provider_paths" />
+    </provider>
+    <service android:name="com.blankj.utilcode.util.MessengerUtils$ServerService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.kiyo.mobile.messenger" />
+      </intent-filter>
+    </service>
+    <provider
+        android:name="com.google.firebase.provider.FirebaseInitProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.firebaseinitprovider"
+        android:initOrder="100"
+        android:directBootAware="true" />
+    <activity
+        android:name="com.facebook.accountkit.ui.AccountKitEmailRedirectActivity"
+        android:exported="true"
+        android:noHistory="true" />
+    <provider
+        android:name="com.facebook.accountkit.internal.AccountKitInitProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.AccountKitInitialization" />
+    <activity android:name="com.facebook.CustomTabMainActivity" />
+    <receiver
+        android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+        android:enabled="true"
+        android:exported="false" />
+    <service
+        android:name="com.google.android.gms.measurement.AppMeasurementService"
+        android:enabled="true"
+        android:exported="false" />
+    <service
+        android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+        android:permission="android.permission.BIND_JOB_SERVICE"
+        android:enabled="true"
+        android:exported="false" />
+    <provider
+        android:name="com.facebook.internal.FacebookInitProvider"
+        android:exported="false"
+        android:authorities="com.kiyo.mobile.FacebookInitProvider" />
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <activity
+        android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false"
+        android:excludeFromRecents="true" />
+    <service
+        android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+        android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+        android:exported="true"
+        android:visibleToInstantApps="true" />
+    <activity
+        android:name="com.google.android.gms.common.api.GoogleApiActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false" />
+    <service
+        android:name="androidx.work.impl.background.systemjob.SystemJobService"
+        android:permission="android.permission.BIND_JOB_SERVICE"
+        android:enabled="@bool/enable_system_job_service_default"
+        android:exported="true"
+        android:directBootAware="false" />
+    <service
+        android:name="androidx.work.impl.foreground.SystemForegroundService"
+        android:enabled="@bool/enable_system_foreground_service_default"
+        android:exported="false"
+        android:directBootAware="false" />
+    <receiver
+        android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+        android:enabled="true"
+        android:exported="false"
+        android:directBootAware="false" />
+    <receiver
+        android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+        android:enabled="false"
+        android:exported="false"
+        android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver
+        android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+        android:permission="android.permission.DUMP"
+        android:enabled="true"
+        android:exported="true"
+        android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.work.multiprocess.RemoteWorkManagerService" android:exported="false" />
+    <service
+        android:name="androidx.room.MultiInstanceInvalidationService"
+        android:exported="false"
+        android:directBootAware="true" />
+    <receiver
+        android:name="androidx.profileinstaller.ProfileInstallReceiver"
+        android:permission="android.permission.DUMP"
+        android:enabled="true"
+        android:exported="true"
+        android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
+    <service
+        android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+        android:permission="android.permission.BIND_JOB_SERVICE"
+        android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" android:exported="false" />
+    <activity
+        android:name="com.jakewharton.processphoenix.ProcessPhoenix"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false"
+        android:process=":phoenix" />
+    <activity
+        android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+        android:theme="@style/Theme.PlayCore.Transparent"
+        android:exported="false"
+        android:stateNotNeeded="true" />
+    <meta-data android:name="com.android.vending.splits.required" android:value="true" />
+    <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id" android:value="4" />
+  </application>
+</manifest>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="bottom"
+    android:tag="layout/dialog_audio_micro_apply_list_0">
+  <View
+      android:id="@id/blank_close"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_0"
+      app:layout_constraintBottom_toTopOf="@id/bg"
+      app:layout_constraintTop_toTopOf="parent" />
+  <View
+      android:id="@id/bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@drawable/bg_micro_apply_list"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_title" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_title"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/dp_18"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:gravity="center"
+      android:paddingTop="@dimen/dp_20"
+      android:paddingBottom="@dimen/dp_20"
+      android:layout_marginLeft="@dimen/dp_32"
+      android:layout_marginRight="@dimen/dp_32"
+      android:layout_marginBottom="@dimen/dp_20"
+      android:text="@string/audio_micro_apply_list_title"
+      android:singleLine="true"
+      android:layout_marginHorizontal="@dimen/dp_32"
+      android:paddingVertical="@dimen/dp_20"
+      app:layout_constraintBottom_toTopOf="@id/tv_num"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintWidth_max="wrap" />
+  <ImageView
+      android:id="@id/ic_rule"
+      android:layout_width="@dimen/dp_32"
+      android:layout_height="@dimen/dp_32"
+      android:padding="@dimen/dp_8"
+      android:src="@mipmap/icon_room_audio_micro_apply_rule"
+      app:layout_constraintBottom_toBottomOf="@id/tv_title"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintStart_toEndOf="@id/tv_title"
+      app:layout_constraintTop_toTopOf="@id/tv_title" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:id="@id/tv_num"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="15sp"
+      android:textColor="#ff333333"
+      android:layout_marginBottom="@dimen/dp_312"
+      android:text="@string/link_to_micro_member_count"
+      android:layout_marginStart="@dimen/dp_20"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/switch_micro"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/dp_3"
+      android:src="@mipmap/ic_multi_free_micro_close"
+      android:layout_marginEnd="@dimen/dp_15"
+      app:layout_constraintBottom_toBottomOf="@id/tv_num"
+      app:layout_constraintEnd_toEndOf="parent" />
+  <androidx.appcompat.widget.AppCompatTextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="13sp"
+      android:textColor="#ff333333"
+      android:text="@string/link_to_micro"
+      android:layout_marginEnd="8dp"
+      app:layout_constraintBottom_toBottomOf="@id/switch_micro"
+      app:layout_constraintEnd_toStartOf="@id/switch_micro"
+      app:layout_constraintTop_toTopOf="@id/switch_micro" />
+  <com.tongdaxing.erban.libcommon.common.widget.StatusLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_300"
+      android:orientation="vertical"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@id/srl_base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_base_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scrollbars="0x0"
+          android:overScrollMode="never" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  </com.tongdaxing.erban.libcommon.common.widget.StatusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

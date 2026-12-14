@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:tag="layout/activity_debug_tool_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:title="@string/app_name" />
+  <androidx.appcompat.widget.AppCompatButton
+      android:id="@id/showGiftView"
+      android:layout_width="@dimen/dp_100"
+      android:layout_height="@dimen/dp_50"
+      android:text="@string/open"
+      android:textAllCaps="false"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/toolbar" />
+  <androidx.appcompat.widget.AppCompatButton
+      android:id="@id/showLazyFragment"
+      android:layout_width="@dimen/dp_100"
+      android:layout_height="@dimen/dp_50"
+      android:text="lazyFragment"
+      android:textAllCaps="false"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/showGiftView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/layout_coordinator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:tag="layout/activity_modify_info_0">
+  <com.juxiao.androidx.widget.AppToolBar
+      android:id="@id/toolbar"
+      style="@style/AppToolBar_style"
+      app:hasLine="true"
+      app:hasRightTitle="true"
+      app:rightTitle="@string/save"
+      app:rightTitleColor="@color/color_999999"
+      app:rightTitleSize="@dimen/text_size_16"
+      app:title="@string/signature" />
+  <androidx.cardview.widget.CardView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_margin="8dp"
+      app:cardCornerRadius="8dp"
+      app:cardElevation="3dp">
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@id/et_content"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_100"
+        android:textSize="@dimen/text_size_14"
+        android:textColor="@color/color_333333"
+        android:gravity="start"
+        android:background="@color/white"
+        android:paddingLeft="@dimen/dp_20"
+        android:paddingTop="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_20"
+        android:paddingBottom="@dimen/dp_10"
+        android:maxLength="200"
+        android:textDirection="locale"
+        android:textAlignment="viewStart"
+        android:paddingHorizontal="@dimen/dp_20"
+        android:paddingVertical="@dimen/dp_10" />
+  </androidx.cardview.widget.CardView>
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/dp_1"
+      android:background="@color/common_divider_color" />
+</LinearLayout>

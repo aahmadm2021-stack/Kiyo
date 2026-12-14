@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_24"
+    android:layout_height="@dimen/dp_32"
+    android:layout_marginLeft="@dimen/dp_2"
+    android:layout_marginRight="@dimen/dp_2"
+    android:layout_marginHorizontal="@dimen/dp_2">
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_24"
+      android:layout_gravity="bottom|center_horizontal"
+      android:layout_marginBottom="@dimen/dp_1" />
+  <com.tongdaxing.erban.libcommon.widget.image.RecycledImageView
+      android:id="@id/item_avatar_ranking_iv"
+      android:layout_width="@dimen/dp_24"
+      android:layout_height="@dimen/dp_32"
+      android:contentDescription="@null" />
+</FrameLayout>

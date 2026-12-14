@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extracted from resources.arsc (values-zh: 5 strings, 13422 R.* symbols mapped) -->
+<resources>
+  <string name="app_name">Kiyo</string>
+  <string name="brvah_load_end">No more data</string>
+  <string name="brvah_load_failed">load more failed</string>
+  <string name="brvah_loading">Loading…</string>
+  <string name="default_content">标题</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themes extracted from resources.arsc (values-v25: 2 entries) -->
+<resources>
+  <style name="Platform.V25.AppCompat" parent="android:Theme.Material.Light.NoActionBar">
+  </style>
+  <style name="Platform.V25.AppCompat.Light" parent="android:Theme.Material.Light.NoActionBar">
+  </style>
+</resources>

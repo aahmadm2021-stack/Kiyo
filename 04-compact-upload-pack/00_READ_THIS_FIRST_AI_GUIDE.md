@@ -1,0 +1,332 @@
+# 00 — MANDATORY AI BUILD & SOURCE MAP (READ THIS FIRST!)
+
+> **STOP — READ THIS ENTIRE FILE BEFORE WRITING ANY CODE.**
+> You are working on an **existing JADX-decompiled Android application**: `com.kiyo.mobile`.
+> Files are **UI-FIRST ordered** so screens, layouts, colors, and Activities appear right at the top.
+> **STRICT ANTI-MIXING RULE**: Never swap tabs, child Fragments, Dialogs, Room types (Audio/Voice Mic-Grid vs Video Live Camera), or Role screens (`Master` vs `Slave`, `MineCenter`/Self vs `UserInfo`/Visitor). Follow Sections 2 & 3 below 1-to-1!
+
+## 1. Exact App Identity & Entry Points
+- **Package / ApplicationId**: `com.kiyo.mobile`
+- **App Label**: `Kiyo`
+- **Version**: `1.2.8.1` (`minSdk=24`, `targetSdk=35`)
+- **Application Class**: `com.kiyo.mobile.KiyoLiveApplication`
+- **Launcher Activity**: `com.kiyo.mobile.ui.launch.activity.SplashActivity`
+- **Declared Activities (114)**:
+  - `com.kiyo.mobile.ui.launch.activity.SplashActivity`
+  - `com.kiyo.mobile.room.RoomFrameActivity`
+  - `com.kiyo.mobile.room.audio.activity.MusicPlayerListActivity`
+  - `com.kiyo.mobile.room.audio.activity.ScanLocalMusicListActivity`
+  - `com.kiyo.mobile.room.avroom.activity.AudioRoomBlackListActivity`
+  - `com.kiyo.mobile.room.avroom.activity.CustomRoomBackgroundActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomChoosePhotoActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomFinishedActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomInviteActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomManagerListActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomPersonalChatDialog`
+  - `com.kiyo.mobile.room.avroom.activity.RoomPlayTipActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomSelectBackgroundActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomSettingsActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomSettingsByAudienceActivity`
+  - `com.kiyo.mobile.room.avroom.activity.RoomTopicActivity`
+  - `com.kiyo.mobile.room.avroom.activity.VideoRoomMasterFinishedActivity`
+  - `com.kiyo.mobile.room.avroom.activity.redpackage.RoomLuckyBagRecordActivity`
+  - `com.kiyo.mobile.room.gift.activity.SendGiftActivity`
+  - `com.kiyo.mobile.ui.MainActivity`
+  - `com.kiyo.mobile.ui.RoomNotificationActivity`
+  - `com.kiyo.mobile.ui.ThemePreViewActivity`
+  - `com.kiyo.mobile.ui.example.DebugToolActivity`
+  - `com.kiyo.mobile.ui.example.lazyFragment.DebugLazyFragmentActivity`
+  - `com.kiyo.mobile.ui.example.verify.VerificationLoginAuthDebugActivity`
+
+## 2. Exact Screen Hierarchy Tree (Parent Activity -> Tabs / Fragments -> Dialogs)
+- **`BaseMvpActivity`**
+  - Hosted Tabs / Child Fragments: `NetworkErrorFragment`
+- **`CommonWebViewActivity`**
+  - Owned Dialogs / BottomSheets: `ShareDialog`
+- **`InvitationPeopleActivity`**
+  - Owned Dialogs / BottomSheets: `ShareDialog`
+- **`UserInvitationActivity`**
+  - Owned Dialogs / BottomSheets: `ShareDialog`
+- **`PersonalChatFragment`**
+  - Hosted Tabs / Child Fragments: `MessageFragment`
+- **`RecentListFragment`**
+  - Hosted Tabs / Child Fragments: `RecentContactsFragment`
+- **`AudioPkCreatePkDialogFragment`**
+  - Owned Dialogs / BottomSheets: `AudioPkRankListInDialogAdapter`
+- **`AudioRoomDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+- **`BillBaseMvpFragment`**
+  - Owned Dialogs / BottomSheets: `BillFilterPopupItemAdapter`
+- **`MessageListFragment`**
+  - Owned Dialogs / BottomSheets: `CustomAlertDialog`
+- **`RoomGameDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+- **`VideoRoomMasterDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+- **`VideoRoomMasterMultiDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+- **`VideoRoomSlaveDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+- **`VideoRoomSlaveMultiDetailFragment`**
+  - Owned Dialogs / BottomSheets: `RoomFunctionDialog`
+
+### Room Types (Audio vs Video), VIP, Bombs & SVGA Placement Lock
+- **Audio/Voice Rooms vs Video Rooms**: Audio (`27` classes: mic seats/audio-only) MUST NOT be merged with Video Live (`46` classes: camera Master/Slave/PK/PaidLive).
+  - Audio Room Screens: `AudioRoomBlackListActivity`, `AudioRoomBlackAdapter`, `MultiMicroApplyAdapter`, `MultiMicroApplyMasterDialog`, `MultiMicroApplySettingsDialog`, `MultiMicroApplyListFragment`
+  - Video Room Screens: `VideoRoomMasterFinishedActivity`, `PaidLiveDetailAdapter`, `PaidLiveListDetailAdapter`, `PaidLivePrepareAdapter`, `VideoRoomClosedAdapter`, `VideoRoomOnlineUserAdapter`
+- **VIP System (`45` classes, `60` assets)**: Separate VIP Buyer/Sender, VIP Holder (badge/mount/frame/stealth), and Non-VIP upsell.
+- **Frames & Entrances Store (`58` classes, `63` assets)**: Preview in Mall -> Buy/Gift to Friend (`buyProp`/`giveProp`) -> Equip in Bag/Wardrobe (`wear`/`takeOff`) -> Render Frame around Avatar & Play Entrance Mount `.svga` on Room Join.
+- **Bombs / LuckyBox / RedPacket (`40` classes)**: Launch trigger -> Room Countdown Broadcast -> Claim/Grab payout -> SVGA explosion overlay.
+- **Gifts & `.svga` Playback (`216` gift classes, `150` `.svga`/anim refs)**: Gift Tray/Backpack -> sends gift -> Room `SVGAImageView` overlay plays gift/entrance/bomb animation. Full map in `02-decompiled/LIVE_VIP_GIFTS_BOMBS_ROOMS_MAP.md` & `02_ARCHITECTURE_API_AND_NAVIGATION.md`.
+- **Audio/Voice Room Complete Blueprint (`57` screens/dialogs, `67` XML layouts, `119` icons/drawables, `34` settings)**: Follow `02-decompiled/AUDIO_VOICE_ROOM_BLUEPRINT.md` and the Audio/Voice Room section in `03_RESOURCES_VALUES_AND_LAYOUTS.md` for exact mic-grid `spanCount`, boss seat vs guest seats, top/bottom bars, settings controls, and slot-by-slot icons.
+- **Backend & H5 Reconstruction (`184` endpoints, `324` DTOs, `126` switch dispatchers, `74` JSBridge methods)**: Do NOT guess API paths or JSON fields; inspect `02-decompiled/BACKEND_AND_H5_BLUEPRINT.md`, `05-real-backend-starter/`, & `API_AND_STORAGE_MAP.md` for every `UriProvider`/Retrofit endpoint, DTO/`JSONObject` schema, WebSocket `Attachment`/`switch` opcode, and `WebView` `@JavascriptInterface` contract.
+
+## 3. Exact Screen -> Layout -> Labels Wireframe Map (Build These Screens Without Swapping!)
+- `SplashActivity` -> Layout: `res/layout/activity_main_splash.xml`
+- `MainActivity` -> Layout: `res/layout/activity_main.xml`
+- `LoginActivity` -> Layout: `res/layout/activity_login_main.xml` · Labels: ["Contact us", "Google", "Facebook", "OR", "By signing up, you agree to our"]
+- `PasswordLoginActivity` -> Layout: `res/layout/activity_pwd_login.xml` · Labels: ["点我切换环境", "Please enter phone number", "Please enter password", "SMS Login", "Contact us", "Forget password"]
+- `RoomFrameActivity` -> Layout: `res/layout/activity_room.xml`
+- `MusicPlayerListActivity` -> Layout: `res/layout/activity_music_player_list.xml` · Labels: ["Cancel", "Enter song name"]
+- `ScanLocalMusicListActivity` -> Layout: `res/layout/activity_scan_local_music_list.xml`
+- `AudioRoomBlackListActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `CustomRoomBackgroundActivity` -> Layout: `res/layout/activity_custom_room_background.xml` · Labels: ["Choose your theme", "Upload", "How to upload theme", "Choose Image", "Please choose the image you wish to upload", "Upload Image"]
+- `RoomChoosePhotoActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomFinishedActivity` -> Layout: `res/layout/activity_room_finished.xml` · Labels: ["-Live broadcast is over-", "+ Follow", "Visit homepage", "Close", "More recommendations"]
+- `RoomInviteActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomManagerListActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomPlayTipActivity` -> Layout: `res/layout/activity_room_play_tip.xml` · Labels: ["tips: The user can see this tip after entering the room", "Please enter content"]
+- `RoomSelectBackgroundActivity` -> Layout: `res/layout/activity_room_seelct_background.xml` · Labels: ["Customize"]
+- `RoomSettingsActivity` -> Layout: `res/layout/activity_room_setting.xml` · Labels: ["Room name", "Please set the room title", "Password", "Please set the room password", "Theme", "Cover Photo of the Room"]
+- `RoomSettingsByAudienceActivity` -> Layout: `res/layout/activity_room_settings_by_audience.xml` · Labels: ["All notifications", "Lucky Gift Notification", "Gift Announcement", "Room entry information", "Including room entry barrage, room entry banner and car special effects.", "Gift special effects"]
+- `RoomTopicActivity` -> Layout: `res/layout/room_topic_edit.xml` · Labels: ["Please set the room title", "Please enter a subject", "Please enter content"]
+- `VideoRoomMasterFinishedActivity` -> Layout: `res/layout/activity_video_room_master_finished.xml` · Labels: ["Finish", "Live Achievements", "Live Time", "Live Income", "Live Audience", "New Fans"]
+- `RoomLuckyBagRecordActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `SendGiftActivity` -> Layout: `res/layout/activity_send_gift.xml`
+- `RoomNotificationActivity` -> Layout: `res/layout/layout_transparent.xml`
+- `ThemePreViewActivity` -> Layout: `res/layout/activity_preview_theme.xml` · Labels: ["Cancel", "Buy", "Previewing"]
+- `DebugToolActivity` -> Layout: `res/layout/activity_debug_tool.xml` · Labels: ["Open", "lazyFragment"]
+- `DebugLazyFragmentActivity` -> Layout: `res/layout/activity_debug_lazy_fragment.xml`
+- `VerificationLoginAuthDebugActivity` -> Layout: `res/layout/activity_verify_login.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Password login", "Contact us", "Log in"]
+- `FindExerciseActivity` -> Layout: `res/layout/activity_find_activity.xml`
+- `GiftBroadcastListActivity` -> Layout: `res/layout/activity_gift_broadcast_list.xml`
+- `GiftBroadcastRecordListActivity` -> Layout: `res/layout/activity_gift_broadcast_record_list.xml`
+- `RankListActivity` -> Layout: `res/layout/dialog_layout_rank_contribute_area.xml`
+- `NimMiddleProcessActivity` -> Layout: `res/layout/layout_transparent.xml`
+- `BinderAccountActivity` -> Layout: `res/layout/activity_binder_account.xml` · Labels: ["Phone", "Not bound", "Google", "Not bound", "Facebook", "Not bound"]
+- `BinderPhoneActivity` -> Layout: `res/layout/activity_binder_phone_number.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Confirm binding"]
+- `CompleteInfoActivity` -> Layout: `res/layout/activity_complete_info.xml` · Labels: ["Nickname", "male", "female", "Confirm"]
+- `ForgetPasswordActivity` -> Layout: `res/layout/activity_forget_psw.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Please input new password", "Enter your password again", "Reset Password"]
+- `ResetBindPhoneActivity` -> Layout: `res/layout/activity_binder_phone_number.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Confirm binding"]
+- `ResetPwdActivity` -> Layout: `res/layout/activity_reset_pwd.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Set password", "Input password", "Confirm"]
+- `SelectCountryActivity` -> Layout: `res/layout/activity_layout_select_country.xml` · Labels: ["Search country", "Search"]
+- `VerificationLoginAuthActivity` -> Layout: `res/layout/activity_verify_login.xml` · Labels: ["Please enter phone number", "Please enter code", "Send", "Password login", "Contact us", "Log in"]
+- `BillsActivity` -> Layout: `res/layout/activity_bill.xml`
+- `AboutActivity` -> Layout: `res/layout/activity_about.xml` · Labels: ["KIYO", "Time Online Information Technology Co.,Ltd"]
+- `FeedbackActivity` -> Layout: `res/layout/activity_feedback.xml` · Labels: ["Feedback content", "Please describe your problem and situation in detail, thank you for your valuable comments..", "Submit"]
+- `LanguageActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `SettingActivity` -> Layout: `res/layout/activity_settings.xml` · Labels: ["Language", "Account", "Reset Password", "Clear Cache", "About Us", "User Agreement"]
+- `TestDomainActivity` -> Layout: `res/layout/activity_test_domain.xml`
+- `NetworkErrorFragment` [Inside: `BaseMvpActivity`] -> Layout: `res/layout/fragment_network_error.xml` · Labels: ["Network abnormal, please check the network and click refresh"]
+- `MultiMicroApplyListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `MultiMicroInviteListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `AudioRoomDetailFragment` -> Layout: `res/layout/fragment_audio_room_detail.xml`
+- `RoomLevelContributerRankFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLevelInfoFragment` -> Layout: `res/layout/fragment_layout_room_level_info.xml` · Labels: ["Contribution Ranking"]
+- `RoomLevelManagerFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `RoomLevelRewardFragment` -> Layout: `res/layout/fragment_layout_room_level_reward.xml` · Labels: ["View reward details>"]
+- `RoomLevelTaskFragment` -> Layout: `res/layout/fragment_layout_room_level_task.xml`
+- `PkPreparedStartFriendItemFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePreviewFragment` -> Layout: `res/layout/fragment_live_preview.xml` · Labels: ["Guest live", "charge cover", "Live title", "0/15", "Write a live title", "Video multi-person room rules"]
+- `RoomLuckyBagFragment` -> Layout: `res/layout/fragment_room_lucky_bag.xml` · Labels: ["Coins", "*This amount includes handling fees, and the actual amount issued is %d coins", "Quantity", "Send", "Anyone who opens the luck bag may get coins"]
+- `WorldLuckyBagFragment` -> Layout: `res/layout/fragment_world_lucky_bag.xml` · Labels: ["Coins", "*This amount includes handling fees, and the actual amount issued is %d coins", "super lucky bag will be displayed in all rooms!", "Send", "Anyone who opens the luck bag may get coins"]
+- `RoomGameDetailFragment` -> Layout: `res/layout/fragment_game_room_detail.xml` · Labels: ["0", "50+"]
+- `VideoRoomDetailFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `VideoRoomMasterDetailFragment` -> Layout: `res/layout/fragment_video_master_room_detail.xml` · Labels: ["50+", "0"]
+- `VideoRoomMasterMultiDetailFragment` -> Layout: `res/layout/fragment_video_master_multi_room_detail.xml` · Labels: ["0", "50+"]
+- `VideoRoomSlaveDetailFragment` -> Layout: `res/layout/fragment_video_slave_room_detail.xml` · Labels: ["0", "50+"]
+- `VideoRoomSlaveMultiDetailFragment` -> Layout: `res/layout/fragment_video_slave_multi_room_detail.xml` · Labels: ["0", "50+"]
+- `InputPwdDialogFragment` -> Layout: `res/layout/layout_pic_login_dialog.xml` · Labels: ["Room has been locked", "Please input room password", "Password error, please input it again", "Cancel", "Confirm"]
+- `PersonalChatFragment` -> Layout: `res/layout/fragment_private_chat.xml` · Labels: ["Follow each other and become friends, do you follow?", "Follow"]
+- `AudioPkCreatePkDialogFragment` -> Layout: `res/layout/fragment_no_data.xml` · Labels: ["No data"]
+- `MyPlantRewordFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `PlantRankListFragment` -> Layout: `res/layout/layout_egg_rank_list.xml` · Labels: ["Today", "Yesterday", "Weekly"]
+- `PlantRewardListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `PlantRuleListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `GiftRvPagerFragment` -> Layout: `res/layout/fragment_room_gift_list.xml` · Labels: ["No data temporarily~ >_<"]
+- `RankFirstVisibilityFragment` -> Layout: `res/layout/fragment_debug_lazy_item.xml`
+- `RankSecondVisibilityFragment` -> Layout: `res/layout/fragment_debug_lazy_item.xml`
+- `FindInfomationFragment` -> Layout: `res/layout/fragment_find_infomation.xml` · Labels: ["Discover", "Not found yet", "Event", "more>>", "Limited-time event", "Permanent event"]
+- `GiftBroadcastListFragment` -> Layout: `res/layout/fragment_gift_broadcast_list.xml`
+- `GiftBroadcastRecordListFragment` -> Layout: `res/layout/fragment_gift_broadcast_list.xml`
+- `ContinentsDetailInfoFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePagerAttentionStreamFragment` -> Layout: `res/layout/fragment_home_attention.xml`
+- `LivePagerFragment` -> Layout: `res/layout/fragment_home_live_pager.xml`
+- `LivePagerMainStreamFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePagerNationStreamFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePagerSubRoomListFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LivePagerTagStreamFragment` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `LiveSubPagerFragment` -> Layout: `res/layout/fragment_home_popular_pager.xml`
+- `RoomFunctionDialog` [Inside: `AudioRoomDetailFragment`, `RoomGameDetailFragment`] -> Layout: `res/layout/dialog_room_function.xml` · Labels: ["Entertainment tools", "Basic tools"]
+- `ShareDialog` [Inside: `InvitationPeopleActivity`, `UserInvitationActivity`] -> Layout: `res/layout/dialog_share.xml` · Labels: ["Facebook", "Line", "WhatsApp", "Copy link", "Friend", "Fans"]
+- `RoomPersonalChatDialog` -> Layout: `res/layout/activity_room_chat.xml`
+- `CocosWebViewGameDialog` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `InviteUpMicroWaitingDialog` -> Layout: `res/layout/layout_dialog_invite_up_micro_waiting.xml` · Labels: ["You were invited to live, do you agree to join Multi-live?", "Reject", "Connect"]
+- `LianMicroApplyDialog` -> Layout: `res/layout/dialog_lian_micro_apply.xml` · Labels: ["Video Living", "Voice Living", "Request Mic"]
+- `LianMicroCloseDialog` -> Layout: `res/layout/dialog_lian_micro_close.xml`
+- `LianMicroWaitDialog` -> Layout: `res/layout/dialog_lian_micro_wait.xml` · Labels: ["Cancel"]
+- `MicroApplyListDialog` -> Layout: `res/layout/dialog_micro_apply_list.xml` · Labels: ["Guest live", "Apply member: %d", "Guest live"]
+- `MicroAudioApplyListDialog` -> Layout: `res/layout/dialog_audio_micro_apply_list.xml` · Labels: ["Application List", "Apply member: %d", "Guest live"]
+- `MultiMicroApplyMasterDialog` -> Layout: `res/layout/layout_dialog_multi_micro_apply.xml`
+- `MultiMicroApplySettingsDialog` -> Layout: `res/layout/layout_dialog_multi_micro_settings.xml` · Labels: ["Setting", "Save", "4 seats", "6 seats", "9 seats", "Room Seat"]
+- `ImagePreviewDialog` -> Layout: `res/layout/dialog_layout_image_preview.xml` · Labels: ["Cancel", "Completed"]
+- `RoomSelectBackgroundDialog` -> Layout: `res/layout/dialog_room_seelct_background.xml` · Labels: ["Theme", "Customize", "Save"]
+- `UploadCustomRoomBackgroundDialog` -> Layout: `res/layout/dialog_layout_upload_custom_room_background.xml` · Labels: ["Upload success", "Confirm"]
+- `LiveCheckWarnDialog` -> Layout: `res/layout/layout_dialog_live_check_warn.xml` · Labels: ["System Warning", "Back to live"]
+- `RoomExceptionUserDialog` -> Layout: `res/layout/item_room_exception_user.xml`
+- `RoomContributeListDialog` -> Layout: `res/layout/dialog_layout_room_contribute_list.xml` · Labels: ["Contribution list"]
+- `RoomCommonTipDialog` -> Layout: `res/layout/dialog_layout_room_master_background.xml` · Labels: ["Confirm", "Live reminder", "Switching to the background will stop the living, and audience can't watch your living normally"]
+- `VideoRoomMasterExitDialog` -> Layout: `res/layout/dialog_video_room_master_exit.xml` · Labels: ["End broadcast?", "End broadcast", "Cancel"]
+
+## 4. Files in This Flat Upload Pack (14 files, zero subfolders)
+- `00_READ_THIS_FIRST_AI_GUIDE.md`
+- `01_PROJECT_AND_MANIFEST.md`
+- `02_ARCHITECTURE_API_AND_NAVIGATION.md`
+- `03_RESOURCES_VALUES_AND_LAYOUTS.md`
+- `04_APP_SOURCE_PART_01.java.txt`
+- `04_APP_SOURCE_PART_02.java.txt`
+- `04_APP_SOURCE_PART_03.java.txt`
+- `04_APP_SOURCE_PART_04.java.txt`
+- `04_APP_SOURCE_PART_05.java.txt`
+- `04_APP_SOURCE_PART_06.java.txt`
+- `04_APP_SOURCE_PART_07.java.txt`
+- `04_APP_SOURCE_PART_08.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_01.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_02.java.txt`
+
+## 5. Ground-Truth Code & UI Inventory
+- **UI-First JADX App Classes (2421 total, top UI classes)**:
+  - `com/kiyo/mobile/ui/launch/activity/SplashActivity.java`
+  - `com/kiyo/mobile/ui/MainActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/LoginActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/PasswordLoginActivity.java`
+  - `com/kiyo/mobile/room/RoomFrameActivity.java`
+  - `com/kiyo/mobile/room/audio/activity/MusicPlayerListActivity.java`
+  - `com/kiyo/mobile/room/audio/activity/ScanLocalMusicListActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/AudioRoomBlackListActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/CustomRoomBackgroundActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomChoosePhotoActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomFinishedActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomInviteActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomManagerListActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomPersonalChatDialog.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomPlayTipActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomSelectBackgroundActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomSettingsActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomSettingsByAudienceActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/RoomTopicActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/VideoRoomMasterFinishedActivity.java`
+  - `com/kiyo/mobile/room/avroom/activity/redpackage/RoomLuckyBagRecordActivity.java`
+  - `com/kiyo/mobile/room/gift/activity/SendGiftActivity.java`
+  - `com/kiyo/mobile/ui/RoomNotificationActivity.java`
+  - `com/kiyo/mobile/ui/ThemePreViewActivity.java`
+  - `com/kiyo/mobile/ui/example/DebugToolActivity.java`
+  - `com/kiyo/mobile/ui/example/lazyFragment/DebugLazyFragmentActivity.java`
+  - `com/kiyo/mobile/ui/example/verify/VerificationLoginAuthDebugActivity.java`
+  - `com/kiyo/mobile/ui/find/activity/FindExerciseActivity.java`
+  - `com/kiyo/mobile/ui/find/activity/GiftBroadcastListActivity.java`
+  - `com/kiyo/mobile/ui/find/activity/GiftBroadcastRecordListActivity.java`
+  - `com/kiyo/mobile/ui/home/activity/RankListActivity.java`
+  - `com/kiyo/mobile/ui/launch/activity/NimMiddleProcessActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/BinderAccountActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/BinderPhoneActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/CompleteInfoActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/ForgetPasswordActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/ResetBindPhoneActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/ResetPwdActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/SelectCountryActivity.java`
+  - `com/kiyo/mobile/ui/login/activity/VerificationLoginAuthActivity.java`
+- **High-Signal R8 Logic Classes (20 sampled)**:
+  - `b/d.java`
+  - `b/f.java`
+  - `b/g.java`
+  - `b/h.java`
+  - `b/i.java`
+  - `l/d.java`
+  - `ae/d.java`
+  - `ae/g.java`
+  - `ae/j.java`
+  - `d4/c.java`
+  - `d4/e.java`
+  - `d4/t.java`
+  - `db/a.java`
+  - `db/c.java`
+  - `df/a.java`
+  - `df/c.java`
+  - `dh/a.java`
+  - `e4/b.java`
+  - `e4/f.java`
+  - `ec/c.java`
+- **XML Layouts (30 prioritized)**:
+  - `res/layout/activity_login_main.xml`
+  - `res/layout/activity_main.xml`
+  - `res/layout/activity_main_splash.xml`
+  - `res/layout/activity_dress_up_mall.xml`
+  - `res/layout/activity_dress_up_mall_backpack.xml`
+  - `res/layout/activity_lucky_bag_record_list_item.xml`
+  - `res/layout/activity_lucky_bag_record_list_item_header.xml`
+  - `res/layout/activity_modify_info.xml`
+  - `res/layout/activity_room_setting.xml`
+  - `res/layout/activity_room_settings_by_audience.xml`
+  - `res/layout/activity_send_gift.xml`
+  - `res/layout/activity_user_info.xml`
+  - `res/layout/activity_user_info_modify.xml`
+  - `res/layout/audio_room_online_item.xml`
+  - `res/layout/dialog_audio_micro_apply_list.xml`
+  - `res/layout/dialog_dress_up_preview_enter.xml`
+  - `res/layout/dialog_dress_up_preview_room_chat_bg.xml`
+  - `res/layout/dialog_layout_room_lucky_bag.xml`
+  - `res/layout/dialog_lian_micro_apply.xml`
+  - `res/layout/dialog_lucky_bag_receive.xml`
+  - `res/layout/dialog_lucky_bag_receive_detail.xml`
+  - `res/layout/dialog_micro_apply_list.xml`
+  - `res/layout/dialog_user_info.xml`
+  - `res/layout/dialog_user_info_preview.xml`
+  - `res/layout/dress_up_magic_indicator_item.xml`
+  - `res/layout/fragment_audio_room_detail.xml`
+  - `res/layout/fragment_dress_up_mall.xml`
+  - `res/layout/fragment_dress_up_mall_list_item.xml`
+  - `res/layout/fragment_room_lucky_bag.xml`
+  - `res/layout/fragment_video_master_multi_room_detail.xml`
+- **Detected API URLs**:
+  - `https://kiyo-bd32a-default-rtdb.firebaseio.com`
+  - `https://pic.vchat-onlie.com/country/flag/ic_pakistan.png`
+  - `https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails&id=`
+  - `https://www.baidu.com/`
+  - `https://res.kiyolive.com/`
+  - `https://api.kiyolive.com/`
+  - `wss://im.kiyolive.com/`
+  - `https://game-res.kiyolive.com/kiyo`
+  - `https://hule.games.kiyolive.com`
+  - `https://beta.kiyo.wooyavip.com/`
+  - `https://kiyo.res.wooyavip.com/`
+  - `wss://kiyo.im.wooyavip.com/`
+  - `https://beta.games.shijianline.cn/kiyo/`
+  - `https://kiyo.game.wooyavip.com`
+  - `https://profile.csdnimg.cn/F/7/B/1_hmily_lcq`
+  - `https://hule.games.kiyolive.com/kiyo-web/betslots/?ver=1.0.2`
+  - `https://res.kiyolive.com/config/ai_face_processor3.bundle`
+  - `https://res.kiyolive.com/config/face_beautification3.bundle`
+  - `https://res.kiyolive.com/gift/`
+  - `https://h.trace.qq.com/kv?attaid=0f500064192&token=4725229671&carrier=`
+
+## 6. Ready-to-Use Arabic Prompt (Copy & Paste into Google AI Studio / AI IDE)
+```text
+اقرأ أولاً ملف 00_READ_THIS_FIRST_AI_GUIDE.md ثم 02_ARCHITECTURE_API_AND_NAVIGATION.md (شجرة الشاشات + جدول الأدوار + أنظمة الغرف/VIP/القنابل/متجر الإطارات والدخوليات/الهدايا) ثم افتح 03_RESOURCES_VALUES_AND_LAYOUTS.md و04_APP_SOURCE_PART_01.java.txt.
+أنت تعمل على التطبيق الفعلي (com.kiyo.mobile) انطلاقاً من شاشة البداية (com.kiyo.mobile.ui.launch.activity.SplashActivity).
+قواعد صارمة لمنع الخلط:
+1) التزم بشجرة الاحتواء (القسم 2): كل تبويب/Fragment وDialog يبقى داخل شاشته الأب المحددة فقط، ولا تنقل محتوى شاشة إلى مكان شاشة أخرى.
+2) افصل تماماً بين الغرف الصوتية (مقاعد مايك وصوت فقط: التزم بشاشاتها وإعداداتها وأيقوناتها من `AUDIO_VOICE_ROOM_BLUEPRINT.md` وقسم Audio/Voice Room في `03_RESOURCES_VALUES_AND_LAYOUTS.md`) وغرف الفيديو (كاميرا Master/Slave وبث مدفوع وPK)، ولا تدمج واجهاتهما.
+3) التزم بجدول الشاشات والأدوار: افصل بين شاشات المالك والزائر، المضيف Master مقابل المساعد Slave، وإدارة العائلة/النادي مقابل الأعضاء، مع الالتزام بمكان وتشغيل ملفات .svga للهدايا والـ VIP والقنابل وإطارات ودخوليات المتجر.
+4) قبل كتابة أي كود، اذكر لي اسم الحزمة، وشاشة البداية، وشجرة التبويبات الرئيسية و5 شاشات/ملفات layout حقيقية قرأتها.
+```
