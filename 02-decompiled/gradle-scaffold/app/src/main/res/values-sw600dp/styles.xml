@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Styles extracted from resources.arsc (values-sw600dp: 1 entries) -->
-<resources>
-  <style name="Widget.Design.TabLayout" parent="Base.Widget.Design.TabLayout">
-    <item name="tabGravity">center</item>
-    <item name="tabMode">fixed</item>
-  </style>
-</resources>

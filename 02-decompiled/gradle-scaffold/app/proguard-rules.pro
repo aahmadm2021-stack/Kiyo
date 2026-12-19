@@ -1,3 +1,0 @@
--keep class com.kiyo.mobile.** { *; }
--dontwarn kotlin.**
--dontwarn kotlinx.**
